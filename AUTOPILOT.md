@@ -2,6 +2,12 @@
 
 Each run is a fresh session. Read `CLAUDE.md` first, all of it: the brief, the format and the reading rules.
 
+**Where the scheduled task's stored prompt and this file differ, this file is right** (2026-11-30). The prompt was
+written on 2026-11-13 and may still name commit e4db85e and speak of four steps: the pinned commit is **6a14af6**
+(`data/pin_commit.txt`), which is what `tools/setup.sh` must print, and the work now is **step 5, the Khuddaka**. A run
+has work to do as long as `python3 tools/work.py list 5` shows entries to read; the log's older entries headed
+"finished" are about steps 1–4 only.
+
 1. Check out the branch `autopilot` (create it from `main` if it does not exist). Run `bash tools/setup.sh`, export the
    `APZ_SRC` it prints and note `COMMIT` (it must be the commit in `data/pin_commit.txt`, 6a14af6 since 2026-11-17: the maintainer asked
    on #158 for the batches against that commit; if it is anything else, stop and tell the owner). Run `python3 tools/analyse.py` and then
