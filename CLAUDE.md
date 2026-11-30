@@ -30,6 +30,8 @@ have not read in the Pāli entry, never invent a reading, and when in doubt put 
   same rows); the run-together rows written as "step 6" (`batches/step6_6a14af6.tsv`, 26 rows, 4 unsure). The DN and
   MN step-1 verdicts are applied upstream: never rebuild `dn-step1` or `mn-step1`.
 
+- 2026-11-30 (conversation with the owner): the Khuddaka set up as step 5 (below, "The Khuddaka").
+
 ## The maintainer's brief (2026-11-12): what counts, and what to send
 
 **Only confirmed errors.** The BJT Pāli decides, not de Zoysa: the model often corrected de Zoysa, and those corrections
@@ -112,6 +114,28 @@ against one commit: the pinned one (`data/pin_commit.txt`; 6a14af6 since 2026-11
 - Do not leave a sure error out, or in the unsure file, because the reader could work the sense out from the
   sentence beside it (2026-11-13).
 
+## The Khuddaka (step 5, set up 2026-11-30)
+
+The twelve Khuddaka books text-apz has (`kn-dhp`, `kn-ud`, `kn-khp`, `kn-iti`, `kn-snp`, `kn-vv`, `kn-pv`, `kn-thag`,
+`kn-thig`, `kn-ap`, `kn-bv`, `kn-jat`; 31 files), read in that order, the Dhammapada and Udāna first as the maintainer
+asked, against 6a14af6. The reading list (`tools/work.py list 5`, 3,144 entries on 2026-11-30) is, per book, the body
+entries under 90% de Zoysa's words together with the entries the comparison lists as `duplicate`, `length-long`,
+`moved`, `dropped` or `pali-words`, without the entries flagged `ai` at the pinned commit. (The maintainer's flagging
+of 2026-11-12 did not reach the Khuddaka: the Dhammapada has one flag for 154 entries under 90%. The 574 flags there
+are his own, so they are left to him as in step 1. The flags at 974bd90 could not be fetched to confirm this.)
+Each book is one collection: `batches/<book>-step5_6a14af6.tsv`, its `_unsure.tsv` and `<book>-step5_ISSUE.md`; the
+owner posts it. The brief, the format and the reading rules are the same. For verse:
+- Most entries are one verse. Read every line (pāda) of the Pāli verse; a missing line, a wrong subject, a reversed
+  negation or a verse translated under its neighbour's number are the errors to find.
+- The words in brackets are the commentary's glosses, de Zoysa's or carried over from BJT's Sinhala. They are not
+  additions to report unless one contradicts the verse.
+- A verse number such as “11.(31)” stays as it is; an entry whose number differs in form from the Pāli's (“4.” for
+  “4.(4)”) is not a row.
+- text-apz writes out de Zoysa's cross-references (“as in verse N”); read the written-out text against this entry's
+  Pāli, not the other verse's.
+- Compare near-twin verses with each other (Dhammapada 44–45, 47–48 and the like): one copied under the other's
+  number is a row.
+
 ## Tools
 
 - `bash tools/setup.sh` fetches the sources into `../apz-sources` (or `$APZ_SRC`), moves to the latest commit and prints
@@ -121,7 +145,7 @@ against one commit: the pinned one (`data/pin_commit.txt`; 6a14af6 since 2026-11
   `kn-khp kn-dhp kn-ud kn-iti kn-snp kn-vv kn-pv kn-thag kn-thig kn-ap kn-bv kn-jat`. Run both after every setup: the
   text changes upstream.
 - `python3 tools/work.py list <step> [nik]`, `show <step> <file> [start] [n]`, `done <step> <file> <pi>:<ei> …`,
-  `batch <name> <file> …`, `status`. Entries read are recorded in `data/read.json`; findings in
+  `batch <name> <file> … [--step N]`, `status`. Step 5 is the Khuddaka (`list 5`, `show 5 kn-dhp`). Entries read are recorded in `data/read.json`; findings in
   `verdicts/<file>.json` (format in `tools/work.py`); batches in `batches/`.
 - `data/ai_flagged_at_974bd90.json`: the entries flagged `ai` before the maintainer flagged ours (outside step 1).
 

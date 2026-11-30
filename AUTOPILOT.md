@@ -4,10 +4,15 @@ Each run is a fresh session. Read `CLAUDE.md` first, all of it: the brief, the f
 
 1. Check out the branch `autopilot` (create it from `main` if it does not exist). Run `bash tools/setup.sh`, export the
    `APZ_SRC` it prints and note `COMMIT` (it must be the commit in `data/pin_commit.txt`, 6a14af6 since 2026-11-17: the maintainer asked
-   on #158 for the batches against that commit; if it is anything else, stop and tell the owner). Run `python3 tools/analyse.py dn mn sn an` and
-   `python3 tools/findings.py dn mn sn an` (a few minutes). Read `$APZ_SRC/tipitaka.lk/dev/apz-trans/prompt-v2.md`.
-2. `python3 tools/work.py status`. Work on the lowest step that has entries to read, and in it the first file with
-   entries to read (the order `work.py list` gives: DN, MN, SN, AN).
+   on #158 for the batches against that commit; if it is anything else, stop and tell the owner). Run `python3 tools/analyse.py` and then
+   `python3 tools/findings.py`, each with the twelve Khuddaka books `kn-dhp kn-ud kn-khp kn-iti kn-snp kn-vv kn-pv
+   kn-thag kn-thig kn-ap kn-bv kn-jat` (a few seconds; the four Nikāyas are done and need no rebuild). Read `$APZ_SRC/tipitaka.lk/dev/apz-trans/prompt-v2.md`.
+2. Steps 1–4 and 6 (the four Nikāyas) are complete: never rebuild their batches. The work is **step 5, the
+   Khuddaka** (set up 2026-11-30): `python3 tools/work.py list 5`. Work on the first file with entries to read, in
+   the order it gives (Dhammapada, Udāna, Khuddakapāṭha, Itivuttaka, Suttanipāta, Vimānavatthu, Petavatthu,
+   Theragāthā, Therīgāthā, Apadāna, Buddhavaṃsa, Jātaka). Use step number 5 in `show` and `done`
+   (`python3 tools/work.py show 5 kn-dhp 0 12`), and give every finding `"step": 5`. Verses are short: read about
+   150 entries in a run where they are verses, about 100 where they are prose. Read `CLAUDE.md`, "The Khuddaka".
 3. Read entries with `python3 tools/work.py show <step> <file> 0 12`, twelve at a time, each in full against its Pāli
    as `CLAUDE.md` says. After each twelve: add any findings to `verdicts/<file>.json` (edits, not retyped text; mark
    `"unsure": true` only when you doubt the reading; a sure omission, error, reversal or left-in Pāli goes in the main
@@ -16,7 +21,12 @@ Each run is a fresh session. Read `CLAUDE.md` first, all of it: the brief, the f
    Read about 100 entries in a run, fewer if they are long; stop at a file's end when near that number.
 4. When a file is finished in the step, run `python3 tools/work.py batch <file> <file>`; it must refuse nothing. Fix a
    refused finding by reading the entry again, never by forcing it.
-5. When a whole Nikāya is finished in step 1 (DN, then MN, SN, AN), also build its batch for the owner:
+   In step 5 a **book** is the collection: when a book's last file is read, run
+   `python3 tools/work.py batch <book>-step5 <all its files> --step 5` (`kn-dhp-step5`; the Suttanipāta's five
+   files, the Apadāna's eight, and so on, as `list 5` names them), write `batches/<book>-step5_ISSUE.md` (the commit,
+   the entries read, the rows by kind, the unsure file attached separately) and notify the owner at once, naming the
+   book. A book with no rows still gets its issue text saying so, and a notification.
+5. (Steps 1–4, complete.) When a whole Nikāya is finished in step 1 (DN, then MN, SN, AN), also build its batch for the owner:
    `python3 tools/work.py batch <nik>-step1 <all its files>`, and write `batches/<nik>-step1_ISSUE.md`: a short issue
    text for pathnirvana/tipitaka.lk naming the commit, the number of entries read, the number of rows by kind, and that
    the unsure file is attached separately (the DN issue text also asks the one open question on සො ධම්මං දෙසෙති,
@@ -27,10 +37,9 @@ Each run is a fresh session. Read `CLAUDE.md` first, all of it: the brief, the f
    page:entry, kind, sure or unsure), and anything the owner should know (an entry that changed upstream after it was
    read, a doubt about the rules). Commit everything with a plain-English message and push the branch `autopilot`.
    Never push to `main`. Never post, comment or open anything on pathnirvana/tipitaka.lk.
-7. When step 4 is finished, stop: write "finished" in the log, do nothing more in later runs, and tell the owner. The
-   Khuddaka (step 5): the maintainer asked for it after AN (2026-11-13), book by book; `tools/work.py` has no step for
-   it yet, so say in the notification that it is next and needs setting up in a conversation with the owner.
+7. When the last book of step 5 (the Jātaka) is read and its batch built, stop: head the log entry "finished", do
+   nothing more in later runs, and tell the owner. Until then no log entry's heading may say "finished".
 
 The owner is not watching: do not ask questions. Where the rules do not settle a case, leave the entry out of the main
-file (unsure, with the doubt said in the reason) and note it in the log. Notify the owner only when a Nikāya's batch is
-ready to post, when all four steps are finished, or when a run could not do its work.
+file (unsure, with the doubt said in the reason) and note it in the log. Notify the owner only when a book's batch is
+ready to post, when step 5 is complete, or when a run could not do its work.

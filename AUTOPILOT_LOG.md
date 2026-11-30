@@ -2683,3 +2683,24 @@ with its `_unsure.tsv` and `_ISSUE.md`).
 
 The four steps stay **finished**; the hourly task does nothing and can be switched off. Next: the Khuddaka, against
 6a14af6, to be set up in a conversation.
+
+## 2026-11-30, conversation with the owner: step 5, the Khuddaka, set up (open; 3,144 entries to read)
+
+Not an autopilot run. The owner asked for the Khuddaka step to be set up.
+
+- `tools/work.py` has step 5 (`list 5`, `show 5 <file>`, `done 5 …`, `batch <book>-step5 … --step 5`): per book the
+  body entries under 90% de Zoysa's words and the entries listed as duplicate, length-long, moved, dropped or
+  pali-words, without those flagged `ai` at 6a14af6. 3,144 entries in 31 files: Dhammapada 157, Udāna 305,
+  Khuddakapāṭha 14, Itivuttaka 280, Suttanipāta 251, Vimānavatthu 92, Petavatthu 65, Theragāthā 270, Therīgāthā 95,
+  Apadāna 610, Buddhavaṃsa 107, Jātaka 898.
+- The flags: at 6a14af6 the Khuddaka files hold 574 `ai` flags (Apadāna 402, Jātaka 130), nearly all on entries under
+  90%; the entries under 90% without a flag are 3,056. So the maintainer's flagging of our list (2026-11-12) did not
+  reach the Khuddaka, and the flags there are his own: left out, as in step 1. Commit 974bd90 could not be fetched
+  by its short id to confirm it.
+- `AUTOPILOT.md` and `CLAUDE.md` ("The Khuddaka") say how a run goes on: one book is one collection, the owner is
+  notified as each book's batch is ready.
+- `analyse.py` and `findings.py` ran on the twelve books at 6a14af6 without change to either tool. `work.py show 5
+  kn-dhp` was tried; nothing has been read or marked yet.
+
+Steps 1–4 and 6 are complete and their batches wait for the owner to post (SN, AN, steps 2, 3, 4, 6). **Step 5 is
+open: the next run starts with the Dhammapada.**

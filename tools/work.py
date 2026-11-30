@@ -9,6 +9,10 @@
 
 Steps (the maintainer's order, 2026-11-12): 1 = model-written or partly rewritten entries (under 90% de Zoysa);
 2 = duplicate, length-long, moved; 3 = dropped; 4 = pali-words.
+5 = the Khuddaka, a book at a time (`list 5`, `show 5 kn-dhp`, `batch kn-dhp-step5 kn-dhp --step 5`): the entries under 90%
+de Zoysa's words and those the comparison lists as duplicate, length-long, moved, dropped or pali-words, without the
+entries flagged `ai` at the pinned commit (the maintainer's own; he did not flag ours in the Khuddaka). Books in the
+order KN below. A finding of step 5 carries "step": 5.
 6 = the rows the maintainer asked for on issue #158 (ධම්මං දෙසෙති … බ්රහ්මචරියං පකාසෙති run together); found by a
 search of the Pāli, not listed by `list`/`show`: only `batch … --step 6` knows it.  Run tools/analyse.py <nik> first: it writes out/<nik>.json.
 
@@ -24,6 +28,8 @@ from apzlib import APZ, BJT, ROOT, words
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BODY = ('paragraph', 'gatha', 'unindented')
 NIKS = ('dn', 'mn', 'sn', 'an')
+# the Khuddaka books text-apz has, in the order they are read: the maintainer asked for the Dhammapada and Udāna first
+KN = ('kn-dhp', 'kn-ud', 'kn-khp', 'kn-iti', 'kn-snp', 'kn-vv', 'kn-pv', 'kn-thag', 'kn-thig', 'kn-ap', 'kn-bv', 'kn-jat')
 POS = os.path.join(HERE, 'data', 'read.json')
 
 def commit():
@@ -33,6 +39,8 @@ def read():
     return json.load(open(POS)) if os.path.exists(POS) else {}
 
 def nik_of(f):
+    m = re.match(r'kn-[a-z]+', f)
+    if m: return m.group(0)
     return f if not re.match(r'(dn|mn|sn|an)-', f) else f.split('-')[0]
 
 def entries(nik):
@@ -47,6 +55,11 @@ def step_list(step, nik):
         old = json.load(open(os.path.join(HERE, 'data', 'ai_flagged_at_974bd90.json')))
         return [r for r in R if r['ptype'] in BODY and r['n'] >= 6 and r['cov'] is not None and r['cov'] < 0.9
                 and key(r) not in old.get(r['file'], [])]
+    if step == 5:
+        rows = list(csv.reader(open(os.path.join(HERE, 'findings', f'{nik}.tsv'), encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE, escapechar='\\'))[1:]
+        want = {(x[0], int(x[1]), int(x[2])) for x in rows if x[5] in ('duplicate', 'length-long', 'moved', 'dropped', 'pali-words')}
+        return [r for r in R if not r['ai'] and ((r['file'], r['pi'], r['ei']) in want or
+                (r['ptype'] in BODY and r['n'] >= 6 and r['cov'] is not None and r['cov'] < 0.9))]
     rows = list(csv.reader(open(os.path.join(HERE, 'findings', f'{nik}.tsv'), encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE, escapechar='\\'))[1:]
     kinds = {2: ('duplicate', 'length-long', 'moved'), 3: ('dropped',), 4: ('pali-words',)}[step]
     want = {(x[0], int(x[1]), int(x[2])) for x in rows if x[5] in kinds}
@@ -119,7 +132,7 @@ def cmd_batch(name, files, step=None):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a[0] == 'list': cmd_list(int(a[1]), a[2:] or NIKS)
+    if a[0] == 'list': cmd_list(int(a[1]), a[2:] or (KN if a[1] == '5' else NIKS))
     elif a[0] == 'show': cmd_show(int(a[1]), a[2], int(a[3]) if len(a) > 3 else 0, int(a[4]) if len(a) > 4 else 12)
     elif a[0] == 'done': cmd_done(int(a[1]), a[2], a[3:])
     elif a[0] == 'batch':
@@ -130,3 +143,5 @@ if __name__ == '__main__':
         for s in (1, 2, 3, 4):
             try: cmd_list(s, NIKS)
             except FileNotFoundError as e: print('step', s, 'needs', e.filename)
+        try: cmd_list(5, KN)
+        except FileNotFoundError as e: print('step 5 needs', e.filename)
