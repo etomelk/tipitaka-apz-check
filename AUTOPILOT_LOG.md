@@ -2704,3 +2704,17 @@ Not an autopilot run. The owner asked for the Khuddaka step to be set up.
 
 Steps 1–4 and 6 are complete and their batches wait for the owner to post (SN, AN, steps 2, 3, 4, 6). **Step 5 is
 open: the next run starts with the Dhammapada.**
+
+## 2026-11-30, the same conversation: the earlier batches were already posted and applied; the pin moved to c6c7fa8 (step 5 open)
+
+The owner said he had already posted the waiting batches. This repository had no record of it, so it was checked
+upstream (tipitaka.lk master at c6c7fa8, 2026-11-29):
+- commit **56e57df** (2026-11-17), "Four Nikāyas (text-apz): 347 corrections from issues #159–#164". Every main row
+  of `sn-step1` (87), `an-step1` (146), `step2` (11), `step3` (16), `step4` (56) and `step6` (26) stands upstream
+  exactly as proposed; 342 main rows and 5 unsure rows make his 347. Nothing of the four Nikāyas is waiting.
+- The Khuddaka: text-apz is entry for entry the same at c6c7fa8 as at 6a14af6 (31 files, no entry changed), but the
+  BJT Pāli of all 31 files was corrected from the print on 2026-11-25/26 (3,239 Pāli entries changed). So
+  `data/pin_commit.txt` now holds **c6c7fa8**: the rows apply to either commit, and the reading is against the
+  corrected Pāli. The reading list is unchanged at 3,144 entries.
+
+Step 5 is open; the next run starts with the Dhammapada.

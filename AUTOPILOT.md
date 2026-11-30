@@ -3,17 +3,17 @@
 Each run is a fresh session. Read `CLAUDE.md` first, all of it: the brief, the format and the reading rules.
 
 **Where the scheduled task's stored prompt and this file differ, this file is right** (2026-11-30). The prompt was
-written on 2026-11-13 and may still name commit e4db85e and speak of four steps: the pinned commit is **6a14af6**
+written on 2026-11-13 and may still name commit e4db85e and speak of four steps: the pinned commit is **c6c7fa8**
 (`data/pin_commit.txt`), which is what `tools/setup.sh` must print, and the work now is **step 5, the Khuddaka**. A run
 has work to do as long as `python3 tools/work.py list 5` shows entries to read; the log's older entries headed
 "finished" are about steps 1–4 only.
 
 1. Check out the branch `autopilot` (create it from `main` if it does not exist). Run `bash tools/setup.sh`, export the
-   `APZ_SRC` it prints and note `COMMIT` (it must be the commit in `data/pin_commit.txt`, 6a14af6 since 2026-11-17: the maintainer asked
-   on #158 for the batches against that commit; if it is anything else, stop and tell the owner). Run `python3 tools/analyse.py` and then
+   `APZ_SRC` it prints and note `COMMIT` (it must be the commit in `data/pin_commit.txt`, c6c7fa8 since 2026-11-30: the Khuddaka's text-apz
+   is the same there as at 6a14af6, which the maintainer asked for, and its Pāli is the corrected one; if it is anything else, stop and tell the owner). Run `python3 tools/analyse.py` and then
    `python3 tools/findings.py`, each with the twelve Khuddaka books `kn-dhp kn-ud kn-khp kn-iti kn-snp kn-vv kn-pv
    kn-thag kn-thig kn-ap kn-bv kn-jat` (a few seconds; the four Nikāyas are done and need no rebuild). Read `$APZ_SRC/tipitaka.lk/dev/apz-trans/prompt-v2.md`.
-2. Steps 1–4 and 6 (the four Nikāyas) are complete: never rebuild their batches. The work is **step 5, the
+2. Steps 1–4 and 6 (the four Nikāyas) are complete, posted (#157–#164) and applied upstream: never rebuild their batches. The work is **step 5, the
    Khuddaka** (set up 2026-11-30): `python3 tools/work.py list 5`. Work on the first file with entries to read, in
    the order it gives (Dhammapada, Udāna, Khuddakapāṭha, Itivuttaka, Suttanipāta, Vimānavatthu, Petavatthu,
    Theragāthā, Therīgāthā, Apadāna, Buddhavaṃsa, Jātaka). Use step number 5 in `show` and `done`

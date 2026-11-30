@@ -30,7 +30,11 @@ have not read in the Pāli entry, never invent a reading, and when in doubt put 
   same rows); the run-together rows written as "step 6" (`batches/step6_6a14af6.tsv`, 26 rows, 4 unsure). The DN and
   MN step-1 verdicts are applied upstream: never rebuild `dn-step1` or `mn-step1`.
 
-- 2026-11-30 (conversation with the owner): the Khuddaka set up as step 5 (below, "The Khuddaka").
+- 2026-11-17: the owner posted SN, AN and steps 2, 3, 4 and 6 as issues #159–#164; the maintainer applied all of
+  them the same day in commit **56e57df** ("347 corrections": the 342 main rows and the 5 unsure rows; checked
+  2026-11-30, every main row stands upstream as proposed). The four Nikāyas are done: never rebuild any of their batches.
+- 2026-11-30 (conversation with the owner): the Khuddaka set up as step 5 (below, "The Khuddaka"), pinned to
+  **c6c7fa8**.
 
 ## The maintainer's brief (2026-11-12): what counts, and what to send
 
@@ -90,7 +94,7 @@ pieced together from nearby text** (dn-1 64:5: the sentence left out ඉමම�
 
 **Where:** one GitHub issue per batch on pathnirvana/tipitaka.lk, with the TSV attached, naming the commit it was run
 against. Claude cannot post there: the owner posts each batch. His fixes change the text, so every batch is built
-against one commit: the pinned one (`data/pin_commit.txt`; 6a14af6 since 2026-11-17), as he asked.
+against one commit: the pinned one (`data/pin_commit.txt`; 6a14af6 from 2026-11-17, c6c7fa8 for the Khuddaka).
 
 ## How to read an entry (rules learned so far)
 
@@ -118,12 +122,15 @@ against one commit: the pinned one (`data/pin_commit.txt`; 6a14af6 since 2026-11
 
 The twelve Khuddaka books text-apz has (`kn-dhp`, `kn-ud`, `kn-khp`, `kn-iti`, `kn-snp`, `kn-vv`, `kn-pv`, `kn-thag`,
 `kn-thig`, `kn-ap`, `kn-bv`, `kn-jat`; 31 files), read in that order, the Dhammapada and Udāna first as the maintainer
-asked, against 6a14af6. The reading list (`tools/work.py list 5`, 3,144 entries on 2026-11-30) is, per book, the body
+asked. **The commit is c6c7fa8** (2026-11-29): the maintainer asked for 6a14af6, and the Khuddaka's text-apz is
+entry for entry the same at both (checked 2026-11-30), so every row applies to either; but on 2026-11-25/26 he
+corrected the typed BJT Pāli of the Khuddaka from the print (3,239 entries), and the reading must be against the
+corrected Pāli. The reading list (`tools/work.py list 5`, 3,144 entries on 2026-11-30) is, per book, the body
 entries under 90% de Zoysa's words together with the entries the comparison lists as `duplicate`, `length-long`,
 `moved`, `dropped` or `pali-words`, without the entries flagged `ai` at the pinned commit. (The maintainer's flagging
 of 2026-11-12 did not reach the Khuddaka: the Dhammapada has one flag for 154 entries under 90%. The 574 flags there
 are his own, so they are left to him as in step 1. The flags at 974bd90 could not be fetched to confirm this.)
-Each book is one collection: `batches/<book>-step5_6a14af6.tsv`, its `_unsure.tsv` and `<book>-step5_ISSUE.md`; the
+Each book is one collection: `batches/<book>-step5_c6c7fa8.tsv`, its `_unsure.tsv` and `<book>-step5_ISSUE.md`; the
 owner posts it. The brief, the format and the reading rules are the same. For verse:
 - Most entries are one verse. Read every line (pāda) of the Pāli verse; a missing line, a wrong subject, a reversed
   negation or a verse translated under its neighbour's number are the errors to find.
