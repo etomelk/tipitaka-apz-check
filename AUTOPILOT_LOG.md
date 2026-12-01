@@ -2964,3 +2964,51 @@ headings, left as they stand, to be said once in the book's issue text. The per-
 Left in step 5: 2,195 entries in 25 files (eight books); the Suttanipāta has 58 to read (`kn-snp-3` 39 from 54:7,
 `kn-snp-4` 10, `kn-snp-5` 9). Next run: the Suttanipāta should finish and its collection (`kn-snp-step5`, five files)
 be built.
+
+## 2026-12-01 (step 5, seventh run) — the Suttanipāta read to its end (58 entries; 4 rows) and its batch built: 23 rows, none unsure; the Vimānavatthu read whole (92 entries; 7 rows) and its batch built (step 5 open; 2,045 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** 150 entries, each in full against its Pāli entry: `kn-snp-3`, the last 39 (54:7 to 59:10: the
+Dvayatānupassanā from its eighth round, the Mahāvagga's summary verses); `kn-snp-4`, all 10; `kn-snp-5`, all 9;
+`kn-vv`, all 92.
+
+**Findings** (all `"step": 5`, all sure; no unsure rows):
+- `kn-snp-3` 58:1, clause-missing: in the last round the Pāli writes the question out (සම්මා ද්වයතානුපස්සනාති, ඉති චෙ
+  භික්ඛවෙ පුච්ඡිතාරො අස්සු, සියාතිස්සු වචනීයා) and the text has “...පෙ...”; written out in 52:3's words (the rule on
+  a passage written out in the Pāli and abbreviated in the text).
+- `kn-snp-4` 17:9 (verse 879), wrong-word: යක්ඛස්ස සුද්ධිං given as “සත්වයාගේ ශ්‍රේෂ්ඨ භූමිය”; verse 880 has
+  “ශ්‍රේෂ්ඨ ශුද්ධිය”, and that word is used.
+- `kn-snp-5` 14:2 (1089), pali-left-in: the last line නාහං තත්ථ අභිරමිං stands in Pāli; its translation stands at the
+  head of 14:3. `kn-snp-5` 14:3 (1090), belongs-to-another-entry: that sentence taken out there. 14:3 is outside the
+  reading list, beside 14:2.
+- `kn-vv` 19:4, negation: අනච්ඡරියං given as “එය පුදුම සහගතය”.
+- `kn-vv` 26:8 (264), wrong-word: සංවිභාගා given as “සීලය වෙන් වෙන්ව සිතීමෙන්”, සීලෙසු සංවුතා not said; put as 13:2
+  has the same verse. The last clause (“මාගේ ගෙයි වාසය කෙළෙමි” for විමානං ආවසාමහං) is left: BJT's own Sinhala
+  reads “ගෙහි විසීමි” there.
+- `kn-vv` 35:7 (382-389), wrong-person: “I saw monks and nuns on the road” given with the monks and nuns as seers.
+- `kn-vv` 53:7 (787) and 57:0 (822), clause-added: after the verse the text goes on with the translation of another
+  verse (කෙන ත්වං විමලොභාසා …), which is in neither entry's Pāli nor in those vimānas; taken out.
+- `kn-vv` 84:2 (1076), wrong-word: the first line දෙවිද්ධිපත්තොසි මහානුභාවො given in the other form of the verse
+  (“… ඔබ විචාරමි”); put in 81:11's words.
+- `kn-vv` 92:1 (1143), wrong-person: සො දෙවපුත්තො given as “ඒ දෙවතාතොමෝ”; put as 84:3 and 96:3.
+
+**Read and left alone** (not rows by the brief): `kn-snp-3` 58:0 “දත යුත්තාහ” for විදුං and 56:3's “(නිවන) සේවනය
+කරන්නේ” for සඞ්ඛාය සෙවි (loose); `kn-snp-3` 58:1, where BJT's Pāli has ඉදං දුක්ඛන්ති for the first ඉදං සුඛන්ති (the
+text reads “සැපය”, rightly); the speaker marks in brackets, not rendered (`kn-snp-4` 12:0, 12:2, `kn-snp-5` 14:2);
+`kn-snp-5` 22:5 without a word for මෙ; `kn-vv` 33:0 without තිමිරතම්බක්ඛි and the stock answer verse without භික්ඛු
+(an epithet, a vocative); 17:10 “ඉතා දරුණු පුණ්ඩරිකා” where BJT's Sinhala has two names; 36:1's list of gifts
+(24 items for 24, some names loose); 85:6's imperatives for අච්ඡසි පිවසි ඛාදසි; 101:5–7, de Zoysa's expanded
+telling of the merchants' verses; 53:9 (outside the list), without a word for සඞ්ඝස්ස.
+
+**For the owner:** two collections are ready to read and post:
+- the Suttanipāta: `batches/kn-snp-step5_c6c7fa8.tsv` (23 rows), `kn-snp-step5_c6c7fa8_unsure.tsv` (empty),
+  `kn-snp-step5_ISSUE.md`;
+- the Vimānavatthu: `batches/kn-vv-step5_c6c7fa8.tsv` (7 rows), `kn-vv-step5_c6c7fa8_unsure.tsv` (empty),
+  `kn-vv-step5_ISSUE.md`.
+The per-file batches of `kn-snp-3`, `-4`, `-5` and `kn-vv` are built, nothing refused. No batch of the four Nikāyas
+was touched.
+
+Left in step 5: 2,045 entries in 22 files (seven books). Next run: the Petavatthu, `kn-pv` (65 entries), then the
+Theragāthā.

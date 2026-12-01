@@ -1,0 +1,107 @@
+[
+ {
+  "pi": 19,
+  "ei": 4,
+  "kind": "negation",
+  "edits": [
+   [
+    "එය පුදුම සහගතය",
+    "එය පුදුමයක් නොවේ"
+   ]
+  ],
+  "pali": "අනච්ඡරියං ඛො පනෙතං භන්තෙ",
+  "reason": "අනච්ඡරියං ඛො පනෙතං (this is no wonder) is given as “එය පුදුම සහගතය” (it is a wonder): the negation is lost. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 26,
+  "ei": 8,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "හික්මීමෙන් යුක්තව සීලය වෙන් වෙන්ව සිතීමෙන් යුක්තව,",
+    "සීලයෙහි සංවරව, හික්මීමෙන් හා බෙදා දීමෙන් යුක්තව,"
+   ]
+  ],
+  "pali": "සදා සීලෙසු සංවුතා,\nසඤ්ඤමා සංවිභාගා ච",
+  "reason": "සංවිභාගා (sharing, giving a share) is given as “සීලය වෙන් වෙන්ව සිතීමෙන්” (thinking of virtue separately), and සීලෙසු සංවුතා is not said; put as the same verse has it in 13:2 (“සීලයෙහි සංවර”, “හික්මීම හා බෙදා දීම”). The last clause is left as it stands. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 35,
+  "ei": 7,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "භික්ෂූහුද මමද භික්ෂුණීහුද මගට බැස්ස භික්ෂූන් දැක්කෙමු.",
+    "මම මගට බැස්ස භික්ෂූන්ද භික්ෂුණීන්ද දුටිමි."
+   ]
+  ],
+  "pali": "භික්ඛූ චහං භික්ඛුනියො ච\nඅද්දසාසිං පන්ථපටිපන්නෙ",
+  "reason": "භික්ඛූ චහං භික්ඛුනියො ච අද්දසාසිං පන්ථපටිපන්නෙ: I saw monks and nuns who were on the road. The text makes the monks and nuns see with her (“භික්ෂූහුද මමද භික්ෂුණීහුද … භික්ෂූන් දැක්කෙමු”): the wrong subject. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 53,
+  "ei": 7,
+  "kind": "clause-added",
+  "edits": [
+   [
+    "ඇත්තෙහිද? දෙවතාව, කිනම් කරුණකින් ඔබ නිර්මල කාන්ති ඇති අනිත් දෙවතාවන් ඉක්මවා බබලයිද, ඔබගේ සියලු ශරීරයෙන් කිනම් කරුණක් නිසා සියලු දිශාවෝ බබළත්ද?”",
+    "ඇත්තෙහිද?”"
+   ]
+  ],
+  "pali": "කෙනාසි එවං ජලිතානුභාවා\nවණ්ණො ච තෙ සබ්බදිසා පභාසතී’ති",
+  "reason": "After the verse's four lines the text goes on with the translation of another verse (කෙන ත්වං විමලොභාසා අතිරොචසි දෙවතෙ …), which is not in this entry's Pāli nor anywhere in this vimāna (it stands at 7:9, 8:3 and 22:8). Taken out; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 57,
+  "ei": 0,
+  "kind": "clause-added",
+  "edits": [
+   [
+    "ඇත්තෙහිද, දෙවතාව, කිනම් කරුණකින් ඔබ නිර්මල කාන්ති ඇති අනිත් දෙවතාවන් ඉක්මවා බබලයිද, ඔබගේ සියලු ශරීරයෙන් කිනම් කරුණක් නිසා සියලු දිශාවෝ බබළත්ද?”",
+    "ඇත්තෙහිද?”"
+   ]
+  ],
+  "pali": "කෙනාසි එවං ජලිතානුභාවා\nවණ්ණො ච තෙ සබ්බදිසා පභාසතී’ති.",
+  "reason": "As 53:7: after the verse's four lines the text goes on with the translation of another verse (කෙන ත්වං විමලොභාසා අතිරොචසි දෙවතෙ …), which is not in this entry's Pāli nor in this vimāna. Taken out; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 84,
+  "ei": 2,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ආනුභාසම්පන්න දෙවතාවෙනි, ඔබ විචාරමි.",
+    "ඔබ දිව්‍ය ඍද්ධියට පැමිණියෙහිය, මහත් ආනුභාව ඇත්තෙහිය."
+   ]
+  ],
+  "pali": "දෙවිද්ධිපත්තොසි මහානුභාවො",
+  "reason": "The verse's first line here is දෙවිද්ධිපත්තොසි මහානුභාවො (you have attained divine power, you are mighty); the text gives the other form of the verse, පුච්ඡාමි තං දෙවි මහානුභාවෙ (“… දෙවතාවෙනි, ඔබ විචාරමි”). Put in the words 81:11 has for the same line. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 92,
+  "ei": 1,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "ඒ දෙවතාතොමෝ",
+    "ඒ දිව්‍ය පුත්‍රතෙමේ"
+   ]
+  ],
+  "pali": "සො දෙවපුත්තො අත්තමනො",
+  "reason": "සො දෙවපුත්තො (that son of the gods) is given as “ඒ දෙවතාතොමෝ” (that goddess), the wording of the women's vimānas; put as 84:3 and 96:3 have the same verse (“ඒ දිව්‍ය පුත්‍රතෙමේ”). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]
