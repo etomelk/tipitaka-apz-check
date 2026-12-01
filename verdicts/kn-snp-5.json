@@ -1,0 +1,32 @@
+[
+ {
+  "pi": 14,
+  "ei": 2,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "නාහං තත්ථ අභිරමිං.",
+    "මම එහි සතුටු නොවීමි."
+   ]
+  ],
+  "pali": "නාහං තත්ථ අභිරමිං",
+  "reason": "The verse's last line නාහං තත්ථ අභිරමිං stands in Pāli; its translation “මම එහි සතුටු නොවීමි.” stands at the head of the next entry (14:3, verse 1090). Put here in those words (the row for 14:3 takes it out there). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 14,
+  "ei": 3,
+  "kind": "belongs-to-another-entry",
+  "edits": [
+   [
+    "1090. “මම එහි සතුටු නොවීමි. යමක්",
+    "1090. “යමක්"
+   ]
+  ],
+  "pali": "ත්වඤ්ච මෙ ධම්ම මක්ඛාහි තණ්හා නිග්ඝාතනං මුනි",
+  "reason": "The entry opens with “මම එහි සතුටු නොවීමි.”, the translation of නාහං තත්ථ අභිරමිං, the last line of verse 1089 (14:2), which is not in this verse's Pāli; taken out here and put in 14:2 by its own row. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]

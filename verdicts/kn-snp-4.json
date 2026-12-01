@@ -1,0 +1,17 @@
+[
+ {
+  "pi": 17,
+  "ei": 9,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "සත්වයාගේ ශ්‍රේෂ්ඨ භූමියයයි කියත්",
+    "සත්වයාගේ ශ්‍රේෂ්ඨ ශුද්ධියයි කියත්"
+   ]
+  ],
+  "pali": "එත්තාවතග්ගං නු වදන්ති හෙකෙ\nයක්ඛස්ස සුද්ධිං",
+  "reason": "යක්ඛස්ස සුද්ධිං (the being's purity) is given as “සත්වයාගේ ශ්‍රේෂ්ඨ භූමිය” (the being's highest ground); the answering verse 880 (17:11) has “සත්වයාගේ ශ්‍රේෂ්ඨ ශුද්ධිය” for the same words, and that word is used. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]

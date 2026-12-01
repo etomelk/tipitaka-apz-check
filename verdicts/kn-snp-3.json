@@ -115,5 +115,20 @@
   "reason": "ඡත්තිංසති පඤ්ච ච අබ්බුදානි: the five abbudas are given as “පන් දහසක්” (five thousand), a number the Pāli does not have, and the thirty-six is put with the abbudas. Put as the same verse has it in sn-1-3 70:8 and an-10-2 71:1 (a hundred thousand nirabbudas and thirty-six more, and five abbudas); nothing else changed.",
   "unsure": false,
   "step": 5
+ },
+ {
+  "pi": 58,
+  "ei": 1,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ඉදින් අනික් ක්‍රමයකින්...පෙ... කෙසේ වන්නේද, යමක්",
+    "ඉදින් අනික් ක්‍රමයකින් මනාකොට ධර්ම දෙකක් නුවණැසින් දැනීම් ඇත්තාහු දැයි විචාරන්නාහු වන්නාහ. ඇත්තාහයි කිව යුත්තාහ. කෙසේ වන්නේද, යමක්"
+   ]
+  ],
+  "pali": "සියා අඤ්ඤෙනපි පරියායෙන සම්මා ද්වයතානුපස්සනාති, ඉති චෙ භික්ඛවෙ පුච්ඡිතාරො අස්සු, සියාතිස්සු වචනීයා",
+  "reason": "In this last round the Pāli writes the question out in full (සම්මා ද්වයතානුපස්සනාති, ඉති චෙ භික්ඛවෙ පුච්ඡිතාරො අස්සු, සියාතිස්සු වචනීයා), with no -පෙ-; the text abbreviates it with “...පෙ...”. Written out in the words 52:3 has for the same sentence. Nothing else changed.",
+  "unsure": false,
+  "step": 5
  }
 ]
