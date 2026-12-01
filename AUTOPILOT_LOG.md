@@ -3124,3 +3124,37 @@ batch of the four Nikāyas was touched.
 
 Left in step 5: 1,615 entries in 17 files (three books: Apadāna 610, Buddhavaṃsa 107, Jātaka 898). Next run: `kn-ap`
 (68 entries), then `kn-ap-1-5` (76).
+
+## 2026-12-01 (step 5, eleventh run) — the Apadāna begun: `kn-ap` (68 entries; no rows) and `kn-ap-1-5` (76 entries; 4 rows, none unsure) read (step 5 open; 1,471 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 68 listed entries of `kn-ap` and the 76 of `kn-ap-1-5` (144 entries, nearly all single verses, with four
+vagga summary verses and three closing sentences), each in full against its Pāli entry.
+
+**Findings** (all `"step": 5`, all sure; all in `kn-ap-1-5`):
+- 12:12 (1288), wrong-number: අට්ඨවීසෙ කප්පසතෙ (the 2,800th aeon) stands as “දෙදහස් අසූවන කපෙහි” (2,080th); put
+  “දෙදහස් අටසියවන”.
+- 31:8 (1519), phrase-missing: හිමවන්තම්හි (in the Himalaya) is not translated; “හිමවතෙහි” added before “රමණීය
+  අසපුවක”.
+- 42:12 (1647), phrase-missing: the second line's බුද්ධස්ස … දිපදින්දස්ස තාදිනො, the one the fan is offered to, is
+  not translated (“… බැඳ (මා විසින්) පිළිගැන්වීමි”); “තාදී ගුණ ඇති, ද්විපදෝත්තමවූ බුදුරජාණන් වහන්සේට” added, as
+  verse 1258 of the same file words it.
+- 56:5 (1814), wrong-subject: සත්තා’සුං පදවික්කමා (there were seven strides at his birth) stands as “(සත්ත්වයෝ)
+  පියවර සතක් තැබූහු ද” (beings took seven steps); put “පියවර සතක් වූයේ ද”.
+
+**Read and left alone** (not rows by the brief): `kn-ap` 2:5 (28) “දිව්‍ය වස්ත්‍ර වැනි” for දිබ්බචක්ඛුසමා (the other
+editions' reading, දිබ්බවත්ථ; a variant, no row, as before); 50:11 (710) “අනතුරක් නොකෙළෙමි” for අන්තරායමකාස’හං
+(BJT's own Sinhala reads the negative too); 42:8 (598) “(නව) භවයෝ” without සබ්බෙ; 8:5 without උළාරං and 78:6
+without ලොකනාථම්හි (single epithets); 75:7 without තාවදෙ. `kn-ap-1-5` 12:10 (1286) “සත්බුමු” for සතභූමං (BJT's
+own Sinhala has the same word); 26:1 without චක්කවත්තී (“සිව් රජ කෙනෙක්”); 19:4 “කාරණය (ප්‍රඥාව)” for ඤාණං; 53:2
+and 57:9, where text-apz has the Pāli's number (15,000; five) and BJT's Sinhala does not.
+
+The per-file batches `kn-ap_c6c7fa8` (0 rows) and `kn-ap-1-5_c6c7fa8` (4 rows) were built; one finding was refused
+at first because its Pāli excerpt held the footnote mark (56:5), and passed once the excerpt was copied from the entry
+without it. No batch of the four Nikāyas was touched. No collection is finished in this run, so nothing new for the
+owner to post; the collections of the Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā and Therīgāthā are waiting.
+
+Left in step 5: 1,471 entries in 15 files (three books: Apadāna 466 in six files, Buddhavaṃsa 107, Jātaka 898). Next
+run: `kn-ap-1-19` (43 entries), then `kn-ap-1-33` (64) and the first part of `kn-ap-1-41`.

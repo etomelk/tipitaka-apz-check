@@ -1,0 +1,62 @@
+[
+ {
+  "pi": 12,
+  "ei": 12,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "දෙදහස් අසූවන කපෙහි",
+    "දෙදහස් අටසියවන කපෙහි"
+   ]
+  ],
+  "pali": "අට්ඨවීසෙ කප්පසතෙ",
+  "reason": "අට්ඨවීසෙ කප්පසතෙ is the twenty-eight-hundredth aeon (2,800); the text has “දෙදහස් අසූවන” (2,080).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 31,
+  "ei": 8,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "වූයේ රමණීය අසපුවක වසමි",
+    "වූයේ හිමවතෙහි රමණීය අසපුවක වසමි"
+   ]
+  ],
+  "pali": "අහම්පි හිමවන්තම්හි රමනීයස්සමෙ ඉසි",
+  "reason": "හිමවන්තම්හි (in the Himalaya), where the hermitage stands, is not translated.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 42,
+  "ei": 12,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "(මා විසින්) පිළිගැන්වීමි",
+    "තාදී ගුණ ඇති, ද්විපදෝත්තමවූ බුදුරජාණන් වහන්සේට (මා විසින්) පිළිගැන්වීමි"
+   ]
+  ],
+  "pali": "බුද්ධස්ස උපනාමෙසිං දිපදින්දස්ස තාදිනො",
+  "reason": "The second line's බුද්ධස්ස … දිපදින්දස්ස තාදිනො (to the Buddha, the lord of two-footed beings, the one who is such), the one the fan is offered to, is not translated; worded as verse 1258 of this file has it.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 56,
+  "ei": 5,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "(සත්ත්වයෝ) පියවර සතක් තැබූහු ද",
+    "පියවර සතක් වූයේ ද"
+   ]
+  ],
+  "pali": "යස්මිං ච ජායමානස්මිං සත්තා’සුං",
+  "reason": "සත්තා’සුං පදවික්කමා: there were seven strides (his own) when he was born; the text makes “(සත්ත්වයෝ)” (beings) the ones who took the seven steps, reading සත්තා both as seven and as beings.",
+  "unsure": false,
+  "step": 5
+ }
+]
