@@ -3058,3 +3058,38 @@ of the four Nikāyas was touched.
 
 Left in step 5: 1,849 entries in 20 files (six books). Next run: `kn-thag-11` (139 entries), which should end the
 Theragāthā, and its collection (`kn-thag-step5`, two files).
+
+## 2026-12-01 (step 5, ninth run) — `kn-thag-11` read whole (139 entries; 10 rows), so the Theragāthā is read; its batch built: 48 rows, 3 unsure (step 5 open; 1,710 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 139 listed entries of `kn-thag-11` (the Ekādasaka- to the Mahānipāta), each in full against its Pāli
+entry; 27 of them are the one-line closing sentence of a thera's verses and 12 are summary verses of names and counts.
+Seven entries outside the list were read beside 53:9 and 53:11 (below).
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-thag-11` 53:0, 53:2, 53:4, 53:6, 53:8, 53:12, 54:0 (verses 1200, 1202, 1204, 1206, 1208, 1212, 1214), negation:
+  the refrain තාදිසං භික්ඛුමාසජ්ජ කණ්හ දුක්ඛං නිගච්ඡසි stands as “එබඳු භික්ෂුවකට ගටා දුකට පත්නොවන්නේය” (will not come
+  to suffering; third person, no address to Māra); put “මාරය, එබඳු භික්ෂුවකට ගටා දුකට පැමිණෙන්නෙහිය”, as text-apz has
+  the same verse in `mn-1-5` 62:3. These seven are de Zoysa's own text, **outside the reading list**; they stand
+  between the listed 53:9 and 53:11 and the reversal is plain, so they are rows (as `kn-pv` 40:2 was).
+- `kn-thag-11` 49:4, 49:5 (1153, 1154), wrong-word: උඤ්ඡාපත්තාගතෙ රතා given as “පඤ්චචරියාවෙහි ඇලුනාවූද” (the five
+  conducts; the archive has the same word, probably a slip for උඤ්ඡාචරියා); put “පිඬු සිඟීමෙහි ඇලුනාවූද”, as 49:3 has.
+- `kn-thag-11` 53:11 (1211), clause-missing: සො’හං අජ්ජ කතං වජ්ජං අහං නිච්චොම්හි සස්සතො (“how could I say today …”)
+  stands as “the views … arose from living long (but now I have given them up)”; that sentence replaced with the
+  question.
+
+**Read and left alone** (not rows by the brief): 2:9 without a word for පඤ්ජිලී and 2:10 with one of the two
+vocatives; 9:2 (688) “සියලු සංයෝජනයන් නසා”, the commentary's gloss on the goal, not in brackets; 9:1 “භවයාගේ කෙළවර”
+for භවනෙත්ති; 20:3 and 23:5, the person of the verb changed; 21:3, a restatement before the clause; 24:8 “මිනිසුන්
+මරණ” and “කාමෝඝයෙන්”, de Zoysa's glosses; 53:9 with ඨිතො taken with Brahmā (a reading BJT's note has) and 53:11's
+first sentence (loose); the summary verses with names in other forms (38:5 “සාරිපුත්ත” for උපතිස්සො).
+
+**For the owner:** the Theragāthā's collection is ready to read and post: `batches/kn-thag-step5_c6c7fa8.tsv`
+(48 rows: 38 of `kn-thag`, 10 of `kn-thag-11`), `kn-thag-step5_c6c7fa8_unsure.tsv` (3 rows, Tekicchakāni's verses
+382–384) and `kn-thag-step5_ISSUE.md` (notified during the run). The collections of the Suttanipāta, Vimānavatthu and
+Petavatthu are waiting too. Nothing was refused by `work.py batch`; no batch of the four Nikāyas was touched.
+
+Left in step 5: 1,710 entries in 18 files (five books). Next run: `kn-thig` (95 entries), the whole Therīgāthā, and its
+collection.
