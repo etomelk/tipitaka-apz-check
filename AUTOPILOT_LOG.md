@@ -2718,3 +2718,29 @@ upstream (tipitaka.lk master at c6c7fa8, 2026-11-29):
   corrected Pāli. The reading list is unchanged at 3,144 entries.
 
 Step 5 is open; the next run starts with the Dhammapada.
+
+## 2026-12-01 (step 5, first run) — the Dhammapada read (157 entries; 1 row); its batch built (step 5 open; 2,987 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** `kn-dhp`, all 157 entries of step 5 (155 verses of the 26 vaggas and the nine summary verses at the book's
+end that are on the list), each in full against its Pāli verse, line by line. Near-twin verses compared with each
+other (44–45, 47–48, 51–52, 127–128, 186–187, 296–301, 356–359): none copied under its neighbour's number.
+
+**Findings:**
+- `kn-dhp` 51:4, wrong-number, sure: the vaggas' summary verse 2, මග්ගවග්ගෙන වීසති (twenty, counting on from the
+  first verse's ten), given as “… යන වර්ග දසයකි”. Proposed: “… මග්ග යන වර්ගත් සමඟ වර්ග විස්සකි.” BJT's own Sinhala
+  reads twenty too.
+- Unsure: none.
+
+**Read and left alone** (not rows by the brief): the verse number written “4.” for “4.(4)” (0:9), “7(152)” and
+“2(180)” without the full stop; a single epithet not rendered (කුසලො in 44–45, “මල්කරුවෙකු”; කුහිඤ්චි in 180);
+verse 302, where the text has “දුක්ඛයා විසින් අනුව යන ලද්දේ නොවන්නේය” and BJT's Pāli entry reads දුක්ඛානුපතිතො
+සියා without the න (BJT's own Sinhala also negates); the many bracketed commentary glosses.
+
+**Batch:** `batches/kn-dhp-step5_c6c7fa8.tsv` (1 row), `_unsure.tsv` (no rows), `kn-dhp-step5_ISSUE.md`; also the
+file batch `kn-dhp_c6c7fa8.tsv` (the same row). Nothing refused. **The Dhammapada's collection is ready for the owner
+to read and post.** No batch of the four Nikāyas was touched.
+
+Left in step 5: 2,987 entries in 30 files. Next run: the Udāna (`kn-ud`, 305 entries, prose and verse).

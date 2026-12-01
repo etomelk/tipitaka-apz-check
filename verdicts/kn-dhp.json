@@ -1,0 +1,17 @@
+[
+ {
+  "pi": 51,
+  "ei": 4,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "මග්ග යන වර්ග දසයකි.",
+    "මග්ග යන වර්ගත් සමඟ වර්ග විස්සකි."
+   ]
+  ],
+  "pali": "මග්ගවග්ගෙන වීසති",
+  "reason": "The Pāli counts twenty (වීසති): the ten vaggas named here with the ten of the verse before; the text says ten.",
+  "unsure": false,
+  "step": 5
+ }
+]
