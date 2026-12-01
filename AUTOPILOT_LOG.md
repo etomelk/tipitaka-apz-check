@@ -3019,8 +3019,8 @@ Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py`
 Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
 
 **Read:** 196 listed entries, each in full against its Pāli entry: `kn-pv`, all 65; `kn-thag`, all 131 (the
-Ekakanipāta to the Dasakanipāta). More than 150 fitted because 86 of the Theragāthā's entries are the one-line closing
-sentence of a thera's verses (ඉත්ථං සුදං ආයස්මා … ථෙරො ගාථං අභාසිත්ථා) and 30 are summary verses of names.
+Ekakanipāta to the Dasakanipāta). More than 150 fitted because 78 of the Theragāthā's entries are the one-line closing
+sentence of a thera's verses (ඉත්ථං සුදං ආයස්මා … ථෙරො ගාථං අභාසිත්ථා) and 27 are summary verses of names and counts.
 
 **Findings** (all `"step": 5`):
 - `kn-pv` 40:2 (verse 429), clause-added: the clothes that appear are described in the words of verse 425's food
