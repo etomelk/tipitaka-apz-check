@@ -1,0 +1,47 @@
+[
+ {
+  "pi": 4,
+  "ei": 1,
+  "kind": "clause-added",
+  "edits": [
+   [
+    " ඇතින්නක් මෙන් බැඳුම් සිඳ, ආශ්‍රව රහිතව වෙසෙමි.",
+    ""
+   ]
+  ],
+  "pali": "සබ්බාසවා පරික්ඛීණා නත්ථිදානි පුනබ්භවො.",
+  "reason": "This Pāli entry is the stock verse with සබ්බාසවා පරික්ඛීණා නත්ථිදානි පුනබ්භවො, written out in full; it has no නාගීව බන්ධනං ඡෙත්වා විහරාමි අනාසවා. The text gives that line too (“ඇතින්නක් මෙන් බැඳුම් සිඳ, ආශ්‍රව රහිතව වෙසෙමි”) before the right one; taken out.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 46,
+  "ei": 11,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "ධම්මාද, සත්වැනිවූ",
+    "ධම්මාද, සුධම්මාද, සත්වැනිවූ"
+   ]
+  ],
+  "pali": "ධම්මා චෙව සුධම්මා ච සත්තමී සඞ්ඝදාසිකා",
+  "reason": "සුධම්මා, the sixth of the seven sisters, is left out: the text names six and calls the last the seventh. Added as the same verse reads at 447, 657 and 708 in this file.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 50,
+  "ei": 11,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "ධම්මාද, සත්වැනිවූ",
+    "ධම්මාද, සුධම්මාද, සත්වැනිවූ"
+   ]
+  ],
+  "pali": "සුධම්මා** ච සත්තමී **සඞ්ඝදාසිකා",
+  "reason": "සුධම්මා, the sixth of the seven sisters, is left out: the text names six and calls the last the seventh. Added as the same verse reads at 447, 657 and 708 in this file.",
+  "unsure": false,
+  "step": 5
+ }
+]
