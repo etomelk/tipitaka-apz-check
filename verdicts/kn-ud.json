@@ -261,5 +261,309 @@
   "reason": "The Pāli entry writes out all twelve crafts; the text gives the first and the last with “... (පෙර පරිදිමයි) ...” between. Written out in the words of 30:5. Nothing else changed.",
   "unsure": false,
   "step": 5
+ },
+ {
+  "pi": 34,
+  "ei": 6,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "නිර්වේදය ඇති කරන්නා වූ",
+    "නිර්වේධික වූ (කෙලෙස් විනිවිදින)"
+   ]
+  ],
+  "pali": "අරියාය නිබ්බෙධිකාය",
+  "reason": "නිබ්බෙධිකාය (penetrating) is given as “නිර්වේදය ඇති කරන්නා වූ” (producing disenchantment, the word the same page uses for නිබ්බිදාය in 34:4). BJT's Sinhala: නිර්වේධභාගික. Worded as text-apz has it elsewhere (“නිර්වේධිකවූ (කෙලෙස් විනිවිදින)”).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 35,
+  "ei": 2,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "නිර්වේදය ඇති කරන්නා වූ",
+    "නිර්වේධික වූ (කෙලෙස් විනිවිදින)"
+   ]
+  ],
+  "pali": "අරියාය නිබ්බෙධිකාය",
+  "reason": "As 34:6: නිබ්බෙධිකාය (penetrating) given as “නිර්වේදය ඇති කරන්නා වූ” (producing disenchantment). BJT's Sinhala: නිර්වේධභාගික.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 43,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "මේ ශ්‍රමණ ශාක්‍යපුත්‍රයෝ ලජ්ජා නැත්තෝය... (පෙර පරිදි)... ස්ත්‍රියක දිවියෙන් තොර කරන්නේද?",
+    "මේ ශ්‍රමණ ශාක්‍යපුත්‍රයෝ ලජ්ජා නැත්තෝය, දුශ්ශීලයෝ ය, පාපධර්ම ඇත්තෝය, බොරු කියන්නෝ ය, බ්‍රහ්මචර්‍ය්‍යා නැත්තෝය. මොවුන් විසින් නම්, “ධර්මචාරීහු ය, සමචාරීහු ය, බ්‍රහ්මචාරීහු ය, සත්‍යවාදීහු ය, සීලවන්තයෝ ය, කල්‍යාණධර්ම ඇත්තෝ ය”යි ප්‍රතිඥා කරනු ලැබෙත්. මොවුන්ට ශ්‍රමණකමක් නැත. මොවුන්ට බ්‍රාහ්මණකමක් නැත. මොවුන්ගේ ශ්‍රමණකම නැසුණේය. මොවුන්ගේ බ්‍රාහ්මණකම නැසුණේය. මොවුන්ට ශ්‍රමණකමක් කොයින්ද? මොවුන්ට බ්‍රාහ්මණකමක් කොයින්ද? මොහු ශ්‍රමණකමින් පහවූවෝය. මොහු බ්‍රාහ්මණකමින් පහවූවෝය. පුරුෂයෙක් පුරුෂ ක්‍රියාව කොට කෙසේ නම් ස්ත්‍රියක දිවියෙන් තොර කරන්නේද?"
+   ]
+  ],
+  "pali": "දුස්සීලා පාපධම්මා මුසාවාදිනො අබ්රහ්මචාරිනො. ඉමෙ හි නාම ධම්මචාරිනො සමචාරිනො බ්රහ්මචාරිනො සච්චවාදිනො සීලවන්තො කල්යාණධම්මා පටිජානිස්සන්ති. නත්ථි ඉමෙසං සාමඤ්ඤං",
+  "reason": "The Pāli writes the people's abuse out in full; the text gives its first and last words with “... (පෙර පරිදි)...”. Written out in the words of 42:3 (the same passage), nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 44,
+  "ei": 1,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "වචනයෙන් විදිනු ලබත්",
+    "වචනයෙන් විදිත්"
+   ]
+  ],
+  "pali": "තුදන්ති වාචාය ජනා අසඤ්ඤතා",
+  "reason": "තුදන්ති … ජනා අසඤ්ඤතා: the unrestrained people pierce (others) with speech; the text has them pierced (“විදිනු ලබත්”). BJT's Sinhala: “බාලජනයෝ වචනයෙන් විදිත්”. Only the passive taken out.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 43,
+  "ei": 5,
+  "kind": "negation",
+  "unsure": true,
+  "edits": [
+   [
+    "මේ ශ්‍රමණ ශාක්‍යපුත්‍රයෝ (තමන් කළා නම් බොරුවට) නොදිවුරත්.",
+    "මේ ශ්‍රමණ ශාක්‍යපුත්‍රයෝ දිවුරත්."
+   ]
+  ],
+  "pali": "සපන්ති ඉමෙ සමණා සක්යපුත්තියා",
+  "reason": "සපන්ති (they swear) is given as “(තමන් කළා නම් බොරුවට) නොදිවුරත්” (they do not swear, falsely, had they done it). BJT's Sinhala has no negation (“ශාප දෙත්”). Doubt: the bracketed gloss may be meant to carry the sense (they would not swear falsely).",
+  "step": 5
+ },
+ {
+  "pi": 49,
+  "ei": 8,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "හුනස්නෙන් නැගිට... (පෙර පරිදිම)... භාග්‍යවතුන් වහන්සේට මෙසේ සැළකළහ",
+    "හුනස්නෙන් නැගිට ඒකාංශ කොට සිවුර පොරවා භාග්‍යවතුන් වහන්සේ දෙසට ඇඳිලි බැඳ භාග්‍යවතුන් වහන්සේට මෙසේ සැළකළහ"
+   ]
+  ],
+  "pali": "නික්ඛන්තෙ මජ්ඣිමෙ යාමෙ, උට්ඨායාසනා එකංසං චීවරං කත්වා යෙන භගවා තෙනඤ්ජලිං පණාමෙත්වා",
+  "reason": "In the second request the Pāli writes out එකංසං චීවරං කත්වා යෙන භගවා තෙනඤ්ජලිං පණාමෙත්වා; the text has “... (පෙර පරිදිම)...” for it. Written out in the entry's own words for the first and third requests.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 51,
+  "ei": 1,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "වෙත්ද... ඒ ගංගාවෝ",
+    "වෙත්ද, එනම් ගංගා, යමුනා, අචිරවතී, සරභූ, මහී යන මොහුයි. ඒ ගංගාවෝ"
+   ]
+  ],
+  "pali": "යං භික්ඛවෙ, යා කාචි මහානදියො, සෙය්යථිදං: ගඞ්ගා, යමුනා, අචිරවතී, සරභූ, මහී.",
+  "reason": "In the repeated statement the five rivers are written out in the Pāli; the text has “...” for them. Written out in the entry's own words.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 52,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "වාසස්ථාන වෙයි... (පෙර පරිදිම)... මෙය",
+    "වාසස්ථාන වෙයි. එහි මේ සත්වයෝ වෙති: තිමි, තිමිංගල, තිමිරපිංගල, අසුරයෝ, නාගයෝ, ගාන්ධර්වයෝ වෙති. මහා සාගරයෙහි යොදුන් සියයක් පමණ වූද, යොදුන් දෙසියයක් පමණ වූද, යොදුන් තුන්සියයක් පමණ වූද, යොදුන් හාරසියයක් පමණ වූද, යොදුන් පන්සියයක් පමණ වූද, ශරීර ඇත්තෝ වෙතිද, මෙය"
+   ]
+  ],
+  "pali": "යං භික්ඛවෙ, මහාසමුද්දො මහතං භූතානං ආවාසො. තත්රිමෙ භූතා: තිමි, තිමිඞ්ගලො, තිමිරපිඞ්ගලො, අසුරා, නාගා, ගන්ධබ්බා. සන්ති මහාසමුද්දෙ යොජනසතිකාපි අත්තභාවා",
+  "reason": "The Pāli writes the repeated statement out (the beings and the sizes of their bodies); the text has “... (පෙර පරිදිම)...”. Written out in the entry's own words just before.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 53,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "දුස්ශීල වූ... (පෙර පරිදිම)... සංඝයා ඔහු සමඟ",
+    "දුස්ශීල වූ, පාපී ස්වභාව ඇති, අපිරිසිදු වූ, සැක කටයුතු හැසිරීම් ඇති, ඡන්න කර්මාන්ත ඇති, ශ්‍රමණ නොවු ශ්‍රමණ යයි ප්‍රතිඥා ඇති, බ්‍රහ්මචාරී නොවූ බ්‍රහ්මචාරී යයි ප්‍රතිඥා ඇති, ඇතුලත කුණු වූ, තෙත් වූ, කසළ පිරුනු ස්වභාව ඇත්තේද, සංඝයා ඔහු සමඟ"
+   ]
+  ],
+  "pali": "යො සො පුග්ගලො දුස්සීලො, පාපධම්මො අසුචිසඞ්කස්සරසමාචාරො පටිච්ඡන්නකම්මන්තො අස්සමණො සමණපටිඤ්ඤො, අබ්රහ්මචාරී බ්රහ්මචාරිපටිඤ්ඤො, අන්තොපූති, අවස්සුතො, කසම්බුජාතො",
+  "reason": "The Pāli writes the person's description out again; the text has “... (පෙර පරිදිම)...”. Written out in the words of the entry before (52:5).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 53,
+  "ei": 1,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "කුල සතර... (පෙර පරිදිම)... ශාක්‍යපුත්‍රීය",
+    "කුල සතර තථාගතයන් වහන්සේ විසින් වදාරන ලද ධර්ම විනයෙහි ගිහි ගෙයින් නික්ම පැවිදි වූ කල්හි පැරණි නාම ගෝත්‍ර හැර දමා ශාක්‍යපුත්‍රීය"
+   ]
+  ],
+  "pali": "තෙ තථාගතප්පවෙදිතෙ ධම්මවිනයෙ අගාරස්මා අනගාරියං පබ්බජිත්වා ජහන්ති පුරිමානි නාමගොත්තානි",
+  "reason": "The Pāli writes the repeated statement out; the text has “... (පෙර පරිදිම)...”. Written out in the entry's own words just before.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 54,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "බොහෝ රත්නයන් ඇත්තේය... එහි මේ රත්නයෝ වෙති... (පෙර පරිදිම)... මෙය",
+    "බොහෝ රත්නයන් ඇත්තේය, නොයෙක් රත්නයන් ඇත්තේය. එහි මේ රත්නයෝ වෙති. එනම්: සතර සතිපට්ඨානය, සතර සම්මප්පධානය, සතර ඉද්ධිපාද, පංච ඉන්ද්‍රිය, පංච බල, සප්ත බොජ්ඣංග, ආර්ය අෂ්ටාංගික මාර්ගයයි. මෙය"
+   ]
+  ],
+  "pali": "යං භික්ඛවෙ, අයං ධම්මවිනයො බහුරතනො, අනෙකරතනො තත්රිමානි රතනානි: සෙය්යථිදං? චත්තාරි සතිපට්ඨානානි, චත්තාරි සම්මප්පධානානි",
+  "reason": "The Pāli writes the repeated statement out (the seven sets); the text has “... (පෙර පරිදිම)...”. Written out in the entry's own words just before.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 54,
+  "ei": 1,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "යොදුන් දෙසියයක් පමණ වූද... යොදුන් පන්සියයක්",
+    "යොදුන් දෙසියයක් පමණ වූද, යොදුන් තුන්සියයක් පමණ වූද, යොදුන් හාරසියයක් පමණ වූද, යොදුන් පන්සියයක්"
+   ]
+  ],
+  "pali": "තියොජනසතිකාපි අත්තභාවා, චතුයොජනසතිකාපි අත්තභාවා",
+  "reason": "The Pāli writes all five sizes out; the text has “...” for the bodies of three and four hundred yojanas. Written out in the words of 52:0.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 55,
+  "ei": 1,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "එක බතෙහිද මෙවුන්දමින්",
+    "එක බතෙහිද හුදකලාව සයනය කිරීමෙහිද මෙවුන්දමින්"
+   ]
+  ],
+  "pali": "කාලයුත්තං එකභත්තං එකසෙය්යං බ්රහ්මචරියං",
+  "reason": "In the elder's advice the second list has එකභත්තං and බ්රහ්මචරියං but not එකසෙය්යං (sleeping alone), which the first list of the same entry has (“හුදකලාව සයනයකිරීමද”). Added in those words.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 56,
+  "ei": 0,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "එක බතෙහිද මෙවුන්දමින්",
+    "එක බතෙහිද හුදකලාව සයනය කිරීමෙහිද මෙවුන්දමින්"
+   ]
+  ],
+  "pali": "කාලයුත්තං එකභත්තං එකසෙය්යං බ්රහ්මචරියං",
+  "reason": "In the elder's advice the second list has එකභත්තං and බ්රහ්මචරියං but not එකසෙය්යං (sleeping alone), which the first list of the same entry has (“හුදකලාව සයනයකිරීමද”). Added in those words.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 55,
+  "ei": 2,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ධර්මදේශනය කෙරෙද්ද... මා පැවිදි කරනසේක්වා",
+    "ධර්මදේශනය කෙරෙද්ද, මේ ධර්මය ගිහිගෙයි වසන්නාහු විසින් ඒකාන්තයෙන් සම්පූර්ණකොට එතැනින් පිරිසිදුකොට ලියූ සකක් හෝ පිරිසිදු සකක් වැනිකොට බ්‍රහ්මචර්යයෙහි හැසිරෙන්නට පහසු නොවෙයි. මම කෙස් රවුල් බාවා කසට පෙවූ වස්ත්‍ර හැඳපොරොවා ගිහිගෙයින් නික්ම ශාසනයෙහි පැවිදි වන්නෙම් නම් ඉතා මැනව’යි. වහන්ස, ආර්ය මහාකච්චායනයන් වහන්සේ මා පැවිදි කරනසේක්වා"
+   ]
+  ],
+  "pali": "නයිදං සුකරං අගාරං අජ්ඣාවසතා එකන්තපරිපුණ්ණං එකන්තපරිසුද්ධං සඞ්ඛලිඛිතං බ්රහ්මචරියං චරිතුං. යන්නූනාහං කෙසමස්සුං ඔහාරෙත්වා කාසායානි වත්ථානි අච්ඡාදෙත්වා අගාරස්මා අනගාරියං පබ්බජෙය්ය",
+  "reason": "Soṇa's words to the elder are written out in the Pāli; the text has “...” from the first clause to the request. Written out in the entry's own words for the same thought just before; පබ්බාජෙතු මං භන්තෙ, අය්යො මහාකච්චායනො as 56:2 has it.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 56,
+  "ei": 2,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "කෙරෙද්ද... මම කෙස් රවුල්",
+    "කෙරෙද්ද, මේ ධර්මය ගිහිගෙයි වසන්නාහු විසින් ඒකාන්තයෙන් සම්පූර්ණකොට එතැනින් පිරිසිදුකොට ලියූ සකක් හෝ පිරිසිදු සකක් වැනිකොට බ්‍රහ්මචර්යයෙහි හැසිරෙන්නට පහසු නොවෙයි. මම කෙස් රවුල්"
+   ]
+  ],
+  "pali": "නයිදං සුකරං අගාරං අජ්ඣාවසතා එකන්තපරිපුණ්ණං එකන්තපරිසුද්ධං සඞ්ඛලිඛිතං බ්රහ්මචරියං චරිතුං",
+  "reason": "The Pāli writes Soṇa's thought out; the text has “...” for නයිදං සුකරං … බ්රහ්මචරියං චරිතුං. Written out in the words of the entry before (56:1).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 61,
+  "ei": 0,
+  "kind": "negation",
+  "edits": [
+   [
+    "නොපනවන්නාහුද, පිහිටුවන්නාහුද",
+    "නොපනවන්නාහුද, නොපිහිටුවන්නාහුද"
+   ],
+   [
+    "විශාරදවූ, බහුශ්‍රැතවූ",
+    "විශාරදවූ, නිවනට (යෝගක්ෂේමයට) පැමිණි, බහුශ්‍රැතවූ"
+   ]
+  ],
+  "pali": "යාව මෙ භික්ඛූ න සාවකා භවිස්සන්ති, වියත්තා විනීතා විසාරදා යොගක්ඛෙමා බහුස්සුතා",
+  "reason": "In the list of what the disciples will not yet do, පට්ඨපෙස්සන්ති alone is left without its negation (“පිහිටුවන්නාහුද” among “නොපනවන්නාහුද … විවෘත නොකරන්නාහුද”); and the quality යොගක්ඛෙමා is not in the list (worded as sn-5-7 has it in the same passage).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 61,
+  "ei": 1,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "විශාරදවූ, බහුශ්‍රැතවූ",
+    "විශාරදවූ, නිවනට (යෝගක්ෂේමයට) පැමිණි, බහුශ්‍රැතවූ"
+   ]
+  ],
+  "pali": "වියත්තා විනීතා විසාරදා යොගක්ඛෙමා බහුස්සුතා",
+  "reason": "The quality යොගක්ඛෙමා is not in the list of the disciples' qualities; added in the words sn-5-7 has for the same passage.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 62,
+  "ei": 7,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "වැඩුණු කකුල් හා",
+    "වැඩුණු කිසිලි හා"
+   ]
+  ],
+  "pali": "පරූළ්හකච්ඡනඛලොම",
+  "reason": "කච්ඡ (the armpits: grown armpit hair, nails and body hair) is given as “කකුල්” (legs). BJT's Sinhala: “වැඩුණු කිසිලිලොම් ද නියපොතු ද”. Only that word changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 63,
+  "ei": 0,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "වැඩුණු කකුල් හා",
+    "වැඩුණු කිසිලි හා"
+   ]
+  ],
+  "pali": "පරූළ්හකච්ඡනඛලොම",
+  "reason": "කච්ඡ (the armpits: grown armpit hair, nails and body hair) is given as “කකුල්” (legs). BJT's Sinhala: “වැඩුණු කිසිලිලොම් ද නියපොතු ද”. Only that word changed.",
+  "unsure": false,
+  "step": 5
  }
 ]

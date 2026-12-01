@@ -2783,3 +2783,44 @@ on the list have the same omission; say if rows should stay strictly inside the 
 collection is built when its last entry is read. No batch of the four Nikāyas was touched.
 
 Left in step 5: 2,887 entries in 30 files; the Udāna has 205 to read (from 33:1). Next run: `kn-ud` goes on.
+
+## 2026-12-01 (step 5, third run) — the Udāna, 114 more entries (19 rows, 1 unsure) (step 5 open; 2,773 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** `kn-ud`, 114 entries of step 5 (33:1 to 63:3: the rest of the Meghiyavagga, the Soṇavagga, and the
+Jaccandhavagga's first two suttas, to the king's spies; prose and verse), each in full against its Pāli entry.
+
+**Findings** (`verdicts/kn-ud.json`, all `"step": 5`; a trial batch of the file refused nothing and was deleted):
+- 44:1, wrong-subject, sure: තුදන්ති වාචාය ජනා අසඤ්ඤතා (the unrestrained pierce with speech) given as “සංයමයක් නැති
+  ජනයෝ … වචනයෙන් විදිනු ලබත්” (are pierced). Only the passive taken out.
+- 61:0, negation, sure: in Māra's quotation පට්ඨපෙස්සන්ති alone stands without its negation (“පිහිටුවන්නාහුද” among
+  “නොපනවන්නාහුද … විවෘත නොකරන්නාහුද”); the same row adds the missing quality යොගක්ඛෙමා.
+- 61:1, list-item-missing, sure: යොගක්ඛෙමා not in the list of the disciples' qualities (worded as sn-5-7 has it).
+- 55:1, 56:0, list-item-missing, sure: එකසෙය්යං (sleeping alone) missing from the second list in the elder's advice.
+- 54:1, list-item-missing, sure: the bodies of three and four hundred yojanas given as “...”.
+- 34:6, 35:2, wrong-word, sure: නිබ්බෙධිකාය (penetrating) given as “නිර්වේදය ඇති කරන්නා වූ” (producing
+  disenchantment, the page's own word for නිබ්බිදාය); BJT's Sinhala නිර්වේධභාගික.
+- 62:7, 63:0, wrong-word, sure: කච්ඡ in පරූළ්හකච්ඡනඛලොමා (armpits) given as “කකුල්” (legs).
+- 43:0, 49:8, 51:1, 52:0, 53:0, 53:1, 54:0, 55:2, 56:2, clause-missing, sure: the Pāli writes a repeated passage out
+  and the text gives “...” or “... (පෙර පරිදිම) ...” for it (the rule of an-7-2 page 33, as 29:5 and 30:7 in the run
+  before). Each written out by script in the words the text itself has for the same passage just before (43:0 from
+  42:3, 53:0 from 52:5, 56:2 from 56:1); nothing newly worded except “වහන්ස, ආර්ය මහාකච්චායනයන් වහන්සේ” in 55:2,
+  taken from 56:2.
+- 43:5, negation, **unsure**: සපන්ති (they swear) given as “(තමන් කළා නම් බොරුවට) නොදිවුරත්”. Doubt: the bracketed
+  gloss may be meant to carry the sense (they would not swear falsely).
+
+**Read and left alone** (not rows by the brief): “සිටියේය” for නිසීදි (46:3); “මසුන් මරත්” for මච්ඡකෙ බාධෙන්ති (49:2);
+“ප්‍රපාත නම් පර්වතයෙහි” for පවත්තෙ පබ්බතෙ (54:7, a variant reading); the verse 59:9, where “සිත” and “සිහිය” change
+places but nothing is lost; “ඔළාරික අවබෝධය” for ඔළාරිකෙ ඔභාසෙ (60:3); one of five near-synonyms (පුථුභූතං) in 62:0;
+54:4, de Zoysa's long bracketed gloss of the verse; the two uddāna entries (45:3, 59:12); “වැඳ එකත් පසෙක හුන්නේය”
+added in 55:2 where this Pāli entry has only උපසඞ්කමිත්වා (stock wording, nothing wrong said).
+
+**For the owner:** nine of the nineteen rows are the “...” kind: the model followed BJT's Sinhala, which abbreviates
+the repetitions of the ocean sutta (5.5) with “...”, where BJT's Pāli writes them out. They are in the main file by
+the an-7-2 rule; if the maintainer would rather not have them, they are easy to take out by kind and reason. No batch
+yet: the Udāna's collection is built when its last entry is read. No batch of the four Nikāyas was touched.
+
+Left in step 5: 2,773 entries in 30 files; the Udāna has 91 to read (from 63:4). Next run: `kn-ud` should finish, and
+its collection be built.
