@@ -1,0 +1,47 @@
+[
+ {
+  "pi": 29,
+  "ei": 11,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "දැන් ජරාවෙන් ඒ ඒ තැන දත් වැටුනේය",
+    "දැන් ඒ කථාව ජරාවෙන් ඒ ඒ තැන පැකිළෙයි"
+   ]
+  ],
+  "pali": "තං ජරාය ඛලිතං තහිං තහිං",
+  "reason": "The third line says that her sweet speech (තං, the cooing of the line before) now falters here and there through ageing; the text has “ඒ ඒ තැන දත් වැටුනේය” (teeth fell out here and there), which is the commentary's cause, not the verse: the faltering voice is not said. The teeth are verse 260.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 32,
+  "ei": 14,
+  "kind": "clause-wrong",
+  "edits": [
+   [
+    "නාලා නම් ගමින් නික්ම පැවිදිවීමි. ක්‍රෝධය (මා හා) නාලා ගමට නොඑන්නේය.",
+    "නාලා නම් ගමින් නික්ම යන්නෙමි. මේ නාලා ගමෙහි කවරෙක් වසන්නේද?"
+   ]
+  ],
+  "pali": "පක්කමිස්සං ච නාලාතො කොධ නාලාය වච්ඡති",
+  "reason": "කොධ නාලාය වච්ඡති is the question “who will live here in Nālā?” (කො + ඉධ); the text reads කොධ as anger: “ක්‍රෝධය (මා හා) නාලා ගමට නොඑන්නේය” (anger will not come to Nālā), and gives පක්කමිස්සං (I shall go away) as “නික්ම පැවිදිවීමි” (I left and went forth, past).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 33,
+  "ei": 4,
+  "kind": "negation",
+  "edits": [
+   [
+    "නුඹ මා පෙළන්නෙහිය (නමුත් මා බැඳිය නොහැක)",
+    "නුඹ මා නොපෙළන්නෙහිය"
+   ]
+  ],
+  "pali": "න මං ත්වං බාධයිස්සසි",
+  "reason": "න මං ත්වං බාධයිස්සසි: “you will not trouble (bind) me”; the text has it without the negation, “නුඹ මා පෙළන්නෙහිය” (you trouble me), and mends it with a bracket.",
+  "unsure": false,
+  "step": 5
+ }
+]

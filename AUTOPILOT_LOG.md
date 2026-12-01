@@ -3093,3 +3093,34 @@ Petavatthu are waiting too. Nothing was refused by `work.py batch`; no batch of 
 
 Left in step 5: 1,710 entries in 18 files (five books). Next run: `kn-thig` (95 entries), the whole Therīgāthā, and its
 collection.
+
+## 2026-12-01 (step 5, tenth run) — the Therīgāthā (`kn-thig`) read whole (95 entries; 3 rows, none unsure) and its batch built (step 5 open; 1,615 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 95 listed entries of `kn-thig`, each in full against its Pāli entry; 39 of them are the one-line closing
+sentence of a therī's verses (all translated, none left in Pāli as the Theragāthā's were), one a heading and one the
+book's summary verse (494 verses, 101 therīs, as the Pāli).
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-thig` 29:11 (261), wrong-subject: තං ජරාය ඛලිතං තහිං තහිං (her speech falters here and there) stands as “ඒ ඒ
+  තැන දත් වැටුනේය” (teeth fell out), the commentary's cause in place of the verse; put “දැන් ඒ කථාව ජරාවෙන් ඒ ඒ තැන
+  පැකිළෙයි”.
+- `kn-thig` 32:14 (294), clause-wrong: කොධ නාලාය වච්ඡති (who will live here in Nālā?) read as anger, “ක්‍රෝධය (මා හා)
+  නාලා ගමට නොඑන්නේය”, and පක්කමිස්සං given as a past “නික්ම පැවිදිවීමි”; both sentences replaced.
+- `kn-thig` 33:4 (299), negation: න මං ත්වං බාධයිස්සසි stands as “නුඹ මා පෙළන්නෙහිය (නමුත් මා බැඳිය නොහැක)”; put “නුඹ
+  මා නොපෙළන්නෙහිය”.
+
+**Read and left alone** (not rows by the brief): 1:6 “අඤ්ඤතරා තිස්සා” where BJT's Pāli closing line has only තිස්සා
+(the therī's own heading); 4:2 “ජරාවෙන් ලෙඩ වූ” for ආතුරං; 22:10 an added “මෘදුවූ”; 29:10 “සෙලැවී” for ඛණ්ඩිතා;
+32:4 without නො; 32:6 without the epithet තාදිනං; 32:12 “කාමයෙහි අතිශයින් මත්වූවෙකැයි” for සුමුත්තං (BJT's own
+Sinhala reads the same); 15:6 “කුණ්ඩලකෙසී”.
+
+**For the owner:** the Therīgāthā's collection is ready to read and post: `batches/kn-thig-step5_c6c7fa8.tsv` (3 rows),
+`kn-thig-step5_c6c7fa8_unsure.tsv` (empty) and `kn-thig-step5_ISSUE.md` (notified during the run). The collections of
+the Suttanipāta, Vimānavatthu, Petavatthu and Theragāthā are waiting too. Nothing was refused by `work.py batch`; no
+batch of the four Nikāyas was touched.
+
+Left in step 5: 1,615 entries in 17 files (three books: Apadāna 610, Buddhavaṃsa 107, Jātaka 898). Next run: `kn-ap`
+(68 entries), then `kn-ap-1-5` (76).
