@@ -3012,3 +3012,49 @@ was touched.
 
 Left in step 5: 2,045 entries in 22 files (seven books). Next run: the Petavatthu, `kn-pv` (65 entries), then the
 Theragāthā.
+
+## 2026-12-01 (step 5, eighth run) — the Petavatthu read whole (65 entries; 5 rows) and its batch built; `kn-thag`, the Theragāthā's first file, read whole (131 entries; 38 rows, 3 unsure) (step 5 open; 1,849 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** 196 listed entries, each in full against its Pāli entry: `kn-pv`, all 65; `kn-thag`, all 131 (the
+Ekakanipāta to the Dasakanipāta). More than 150 fitted because 86 of the Theragāthā's entries are the one-line closing
+sentence of a thera's verses (ඉත්ථං සුදං ආයස්මා … ථෙරො ගාථං අභාසිත්ථා) and 30 are summary verses of names.
+
+**Findings** (all `"step": 5`):
+- `kn-pv` 40:2 (verse 429), clause-added: the clothes that appear are described in the words of verse 425's food
+  (“පවිත්‍රවූ ප්‍රණීතවූ මිහිරිවූ නොයෙක් රසමසවුලෙන් යුක්තවූ”); taken out. 40:2 is outside the reading list (de Zoysa's
+  own text), beside 40:3.
+- `kn-pv` 40:3 (430), clause-added: the entry opens with the first line of verse 110 (“රියනක් පමණ රෙදිකඬේ …”), which is
+  not in this verse or its story; taken out.
+- `kn-pv` 75:10 (777), 76:3 (785), 79:7 (818), pali-left-in: the last words ඉදං දුක්ඛං නිගච්ඡසි stand in Pāli;
+  translated “මේ දුකට පැමිණියෙහිද?” (821 has “මෙබඳු දුකට පැමිණියෙමි” for the answer).
+- `kn-thag`, 37 rows of one kind, pali-left-in: the closing sentence stands as “ඉත්ථං සුදං ආයස්මා … තෙරණුවෝ මේ ගාථාව
+  වදාළහ” (17:3 to 24:14, the Ekakanipāta's vaggas 9–12, but for 17:11 and 19:15 and 20:6, which are translated); the
+  three Pāli words put as “මෙසේ ආයුෂ්මත්”, as the translated lines of the same file have them. It is narration, not a
+  quoted formula or a name.
+- `kn-thag` 31:8 (164), wrong-number: ඡසහස්සානි සත්තධා given as “හයදහස් හත්සියයක්”; put “හයදහසක් සත් ආකාරයකින්”
+  (`kn-jat` 66:0 has “සදහසක් … සප්තප්‍රකාරව” for the same verse).
+- `kn-thag` 58:12, 58:13, 58:14 (382–384), **unsure**: the exhortation (අනුස්සර … හොහිසි) is told as the elder's own
+  past (“… සිහිකර … සාපිපාසා දෙකින් නොමඩනා ලදුව විසුවෙමි”), with hunger and thirst, which the verse does not have.
+  Unsure because all six of Tekicchakāni's verses (381–386) are de Zoysa's free telling in the first person; 381, 385
+  and 386 are his own text and outside the reading list (in 385 Māra's words “you dwell in the open … go into the
+  dwelling” are told as what the elder did). For the maintainer to decide whether he wants the six rewritten.
+
+**Read and left alone** (not rows by the brief): `kn-pv` 13:2 without a word of its own for ඛිපිතං; 34:10 “මෙය
+ඡන්නයක් නොවේ” for නෙතං ඡන්නං (an old word kept, with “සුදුසු නොවේ” beside it); 46:10 and 48:6 (outside the list),
+“ප්‍රේතලෝකයට ගියේද” for ඉදං දුක්ඛං නිගච්ඡසි (loose); 48:1's third-person prohibitions; the vocatives භන්තෙ and තාතා
+not rendered (40:3, 60:8); 61:3–4, loose on the mansion's parts. `kn-thag`: the summary verses without the epithets
+(තමොනුදො, මහායසො) and with names in other spellings (6:22 “උභය”, 45:7 “පස්සික”); 13:14 and 15:22, de Zoysa's long
+glosses from the commentary; 29:13 and 29:18 “ගාථාව” for ගාථායො; 31:7 “පුරුකක් ඝනකම” for -පබ්බෙධො; 56:6 “සෝණ” for
+සොණො කුටිකණ්ණ-.
+
+**For the owner:** one collection is ready to read and post, the Petavatthu: `batches/kn-pv-step5_c6c7fa8.tsv`
+(5 rows), `kn-pv-step5_c6c7fa8_unsure.tsv` (empty), `kn-pv-step5_ISSUE.md` (notified during the run). The Suttanipāta's
+and the Vimānavatthu's collections of the seventh run are waiting too. The per-file batch `batches/kn-thag_c6c7fa8.tsv`
+(38 rows, 3 unsure) is built, nothing refused; the Theragāthā's collection is built when `kn-thag-11` is read. No batch
+of the four Nikāyas was touched.
+
+Left in step 5: 1,849 entries in 20 files (six books). Next run: `kn-thag-11` (139 entries), which should end the
+Theragāthā, and its collection (`kn-thag-step5`, two files).
