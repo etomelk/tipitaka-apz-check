@@ -2726,7 +2726,7 @@ Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` r
 
 **Read:** `kn-dhp`, all 157 entries of step 5 (155 verses of the 26 vaggas and the nine summary verses at the book's
 end that are on the list), each in full against its Pāli verse, line by line. Near-twin verses compared with each
-other (44–45, 47–48, 51–52, 127–128, 186–187, 296–301, 356–359): none copied under its neighbour's number.
+other (44–45, 47–48, 51–52, 127–128, 296–301, 356–359): none copied under its neighbour's number.
 
 **Findings:**
 - `kn-dhp` 51:4, wrong-number, sure: the vaggas' summary verse 2, මග්ගවග්ගෙන වීසති (twenty, counting on from the

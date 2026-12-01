@@ -9,7 +9,7 @@ de Zoysa's (as archived), together with the entries a comparison with the archiv
 moved, with words dropped or with Pāli words, and without the one entry flagged `ai`. Each was read in full against
 its BJT Pāli verse, line by line. A row is given only where something in the Pāli entry is missing, wrong or reversed,
 or where Pāli is left in the text; restatements, loose wording, word choice, the commentary's glosses in brackets,
-spelling and style are left alone. Near-twin verses (44–45, 47–48, 51–52, 127–128, 186–187, 296–301, 356–359) were
+spelling and style are left alone. Near-twin verses (44–45, 47–48, 51–52, 127–128, 296–301, 356–359) were
 compared with each other: none stands under its neighbour's number.
 
 **Attached: `kn-dhp-step5_c6c7fa8.tsv`, 1 row** (`file  page_idx  entry_idx  kind  current_text  proposed_text
