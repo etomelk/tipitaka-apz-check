@@ -3294,3 +3294,43 @@ Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā and Therīgāthā.
 Left in step 5: 898 entries in 8 files, all the Jātaka (`kn-jat` 69, `kn-jat-5` 62, `kn-jat-11` 29, `kn-jat-15` 108,
 `kn-jat-18` 30, `kn-jat-22` 223, `kn-jat-22-6` 330, `kn-jat-22-10` 47). Next run: `kn-jat` (69 entries), then
 `kn-jat-5`.
+
+## 2026-12-01 (step 5, fifteenth run) — the Jātaka begun: `kn-jat` (69 entries; 1 row), `kn-jat-5` (62; 3 rows) and `kn-jat-11` (29; 2 rows) read, none unsure (step 5 open; 738 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 69 listed entries of `kn-jat` (the Ekaka- to Catukkanipāta: single verses, 31 summary verses of jātaka and
+vagga names, eight headings), the 62 of `kn-jat-5` (the Pañcaka- to Dasakanipāta) and the 29 of `kn-jat-11` (the
+Ekādasaka- to Terasakanipāta), 160 entries, each in full against its Pāli entry.
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-jat` 67:8 (415), wrong-subject: කොසියො ඉස්සරො කතො (the owl has been made lord) stands as “කවුඩු තෙම” (the
+  crow, who is the speaker objecting); put “උලූක තෙම”, as verse 417 of the same jātaka has it. (“කවුඩු” is the crow
+  in all 17 other places of the file.)
+- `kn-jat-5` 12:11 (838), wrong-word: කපණො විය ඣායසි stands as “මා මෙන් සිතන්නෙහි”, the ending of the next verse
+  (839, මම්පි ත්වඤ්ඤෙව ඣායසි); put “බැගෑපත්වූවෙකු මෙන්”, as the same words read at `kn-jat` 51:5. De Zoysa's own text.
+- `kn-jat-5` 15:8 (865) and 16:0 (866), text of another entry and clause-missing, a pair: the translation of නහි
+  අඤ්ඤතො සවං, “අනිකෙකු කෙරෙන් අසා නොම කියමි”, stands at the end of 865 and is missing from 866; moved in the same
+  words. 15:8 is **outside the reading list**, found when 16:0 was read with its neighbour. De Zoysa's own text.
+- `kn-jat-11` 12:1 (1650), wrong-word: නාදෙවසත්තො පුරිසො (a man not possessed by a spirit) stands as “දේවත්වයට පත්
+  පුරුෂයෙක් වුවද” (even a man who has attained godhood); put “භූතයෙකු ආවේශ නොවූ පුරුෂයෙක්”.
+- `kn-jat-11` 12:5 (1654), wrong-word: ජලජෙනෙව අස්සං (a horse, by means of water-weed) stands as “දියෙහි උපන්
+  අශ්වයෙකු” (a horse born in the water); “සෙවෙලින්” added.
+
+**Read and left alone** (not rows by the brief): the summary verses, which give the jātakas' usual names for the
+uddāna's key words, as before; two of them stand wholly in Pāli (`kn-jat` 36:11, 39:10: key words, left as the earlier
+runs left uddāna entries; **the owner may want to tell the maintainer of these two**). `kn-jat` 54:3 (313) “වට කරනු
+ලැබේවා” for පරිවාරිතා (de Zoysa's gloss); 68:3 (420) “නොදකිමු” for මා … අද්දසාම, as BJT's own Sinhala.
+`kn-jat-5` 24:7 (949) without සත්ථා (one epithet); 35:1 (1043) “ඉල්ලා ද” where the Pāli entry has න යාචති (BJT's own
+Sinhala reads the same; the Pāli's හි); 74:0 (1386) without ඛරෙන (the saw); 84:3 (1470) without භාතරො, as BJT's own
+Sinhala. `kn-jat-11` 12:1 “කුඩා සතුන් මෙන්” for ඛුද්දානං (loose); 12:7 (1656) “ඇතුන්” for නාගං, the Pāli entry's
+reading (BJT's Sinhala reads a boat); 11:8, a summary verse that says “නවයකි” over eleven names, as the Pāli does.
+
+**Batches.** The per-file batches `kn-jat_c6c7fa8` (1 row), `kn-jat-5_c6c7fa8` (3 rows) and `kn-jat-11_c6c7fa8`
+(2 rows) were built; nothing was refused. No batch of the four Nikāyas was touched. No collection is finished in this
+run, so nothing new for the owner to post; the collections of the Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā,
+Therīgāthā, Apadāna and Buddhavaṃsa are waiting.
+
+Left in step 5: 738 entries in 5 files, all the Jātaka (`kn-jat-15` 108, `kn-jat-18` 30, `kn-jat-22` 223,
+`kn-jat-22-6` 330, `kn-jat-22-10` 47). Next run: `kn-jat-15` (108 entries) and `kn-jat-18` (30).

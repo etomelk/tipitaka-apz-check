@@ -1,0 +1,47 @@
+[
+ {
+  "pi": 12,
+  "ei": 11,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "මා මෙන් සිතන්නෙහි",
+    "බැගෑපත්වූවෙකු මෙන් සිතන්නෙහි"
+   ]
+  ],
+  "pali": "කපණො විය ඣායසි",
+  "reason": "කපණො විය ඣායසි (you brood like a wretch) stands as “මා මෙන් සිතන්නෙහි” (like me), which is the ending of the next verse, 839 (මම්පි ත්වඤ්ඤෙව ඣායසි); the woman speaking here has not yet been told of her own loss. Put “බැගෑපත්වූවෙකු මෙන්”, as the same words read in kn-jat.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 15,
+  "ei": 8,
+  "kind": "text-of-another-entry",
+  "edits": [
+   [
+    "හුදෙක් දුක්මැයි අනිකෙකු කෙරෙන් අසා නොම කියමි.",
+    "හුදෙක් දුක්මැයි."
+   ]
+  ],
+  "pali": "සබ්බං අසාතං දුක්ඛමෙව{8} කෙවලං.",
+  "reason": "The last sentence, “අනිකෙකු කෙරෙන් අසා නොම කියමි”, translates නහි අඤ්ඤතො සවං of the next verse, 866 (page 16 entry 0), where it is missing; verse 865 ends with දුක්ඛමෙව කෙවලං. Taken out here and put in 866 (the row for 16:0).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 16,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "866. “පෙරවිසූ කඳපිළිවෙළ දැක කියමි.",
+    "866. “පෙරවිසූ කඳපිළිවෙළ දැක කියමි. අනිකෙකු කෙරෙන් අසා නොම කියමි."
+   ]
+  ],
+  "pali": "දිස්වා වදාමි නහි අඤ්ඤතො සවං",
+  "reason": "නහි අඤ්ඤතො සවං (not from hearing it of another) is not translated here; its translation, “අනිකෙකු කෙරෙන් අසා නොම කියමි”, stands at the end of verse 865 (page 15 entry 8). Moved here in the same words.",
+  "unsure": false,
+  "step": 5
+ }
+]

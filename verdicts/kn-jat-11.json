@@ -1,0 +1,32 @@
+[
+ {
+  "pi": 12,
+  "ei": 1,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "දේවත්වයට පත් පුරුෂයෙක් වුවද විශ්වාසය නොකළ යුතුය",
+    "භූතයෙකු ආවේශ නොවූ පුරුෂයෙක් විශ්වාසය නොකළ යුතුය"
+   ]
+  ],
+  "pali": "නාදෙවසත්තො පුරිසො ථීනං සද්ධාතුමරහති",
+  "reason": "නාදෙවසත්තො (න අදෙවසත්තො) is a man not possessed by a spirit: no man in his right mind ought to trust them. The text says “even a man who has attained godhood” (දේවත්වයට පත් පුරුෂයෙක් වුවද), which the Pāli does not say.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 12,
+  "ei": 5,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "දියෙහි උපන් අශ්වයෙකු",
+    "දියෙහි උපන් සෙවෙලින් අශ්වයෙකු"
+   ]
+  ],
+  "pali": "කම්බොජකා ජලජෙනෙව අස්සං",
+  "reason": "ජලජෙන is instrumental, the means by which the Kambojas lead the horse (water-weed), not a quality of the horse; the text says “a horse born in the water”. “සෙවෙලින්” added.",
+  "unsure": false,
+  "step": 5
+ }
+]

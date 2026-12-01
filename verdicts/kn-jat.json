@@ -1,0 +1,17 @@
+[
+ {
+  "pi": 67,
+  "ei": 8,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "කවුඩු තෙම",
+    "උලූක තෙම"
+   ]
+  ],
+  "pali": "කොසියො ඉස්සරො කතො",
+  "reason": "කොසියො is the owl (the උලූක of verse 417, whom the birds have made their lord); the text says “කවුඩු” (the crow), who is the speaker objecting to it. Put “උලූක”, as verse 417 of the same jātaka has it.",
+  "unsure": false,
+  "step": 5
+ }
+]
