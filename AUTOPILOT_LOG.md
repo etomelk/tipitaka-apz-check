@@ -3487,3 +3487,37 @@ Petavatthu, Theragāthā, Therīgāthā, Apadāna and Buddhavaṃsa are waiting 
 
 Left in step 5: 47 entries in 1 file (`kn-jat-22-10`). Next run: read it, then build the Jātaka's collection
 (`kn-jat-step5`, all eight files), write its issue text, notify the owner and head the entry "finished".
+
+## 2026-12-01 (step 5, twentieth run) — finished: `kn-jat-22-10` read (47 entries; 2 rows), the Jātaka's collection built (37 rows, none unsure); step 5, the Khuddaka, is complete (0 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** all 47 listed entries of `kn-jat-22-10` (pages 4–64: scattered verses of the Vessantara jātaka, 6159–6882,
+partly de Zoysa's and partly rewritten), each in full against its Pāli entry; BJT's Sinhala consulted where a word was
+in doubt.
+
+**Findings** (`"step": 5`, sure):
+- 10:8 (6240), wrong-person: තෙන තෙන පධාවිස්සං is the first person (“I shall run here and there”; 6239 has
+  “වන්නෙමි”); the text says “දුවන්නීය” (she runs), so the queen's lament reads as a description of the bird.
+- 10:10 (6242), wrong-person: the queen says of herself කිසා පණ්ඩු භවිස්සාමි; the text has “ඒ ඔබ … වන්නෙමි” (6241:
+  “ඒ මම”), and carries over “හිස්වූ මේ නුවරට පැමිණ” from 6241, which this verse does not have.
+
+**Read and left alone** (not rows by the brief): 6:7 (6191) “නටන” for අලඞ්කතෙ and “යම් දවසක” (de Zoysa's own,
+loose); 13:6 (6275) without a word for සම්පතන්ති (“fall down”; the beggars “become” drunk and weary); 21:3 (6367)
+“නැවත නැවත කීවාහුය” for අනුසාසිංසු; 55:6 (6775) “අමාරු වැඩක්” for දුක්කතං (BJT: අයුක්තියක්; de Zoysa's reading);
+64:5 (6882) the ornaments' names උග්ගත්ථන and ගිඞ්ගමක kept as names; 11:9–11:10 (6253, 6254) follow the Pāli's order
+of the two trees (BJT's Sinhala has them the other way round).
+
+**Batches.** The per-file batch `kn-jat-22-10_c6c7fa8` (2 rows) and the Jātaka's collection **`kn-jat-step5_c6c7fa8.tsv`**
+(all eight files, 898 entries read; 37 rows: wrong-word 12, clause-missing 10, wrong-person 6, wrong-subject 4,
+wrong-meaning 2, text-of-another-entry 1, pali-left-in 1, wrong-number 1; `_unsure.tsv` empty) were built; nothing was
+refused. `batches/kn-jat-step5_ISSUE.md` written (every row listed with its reason). No batch of the four Nikāyas was
+touched.
+
+**Step 5 is complete:** `python3 tools/work.py list 5` shows 3,144 entries, 0 to read. All twelve Khuddaka books have
+their collection and issue text in `batches/` (`kn-dhp`, `kn-ud`, `kn-khp`, `kn-iti`, `kn-snp`, `kn-vv`, `kn-pv`,
+`kn-thag`, `kn-thig`, `kn-ap`, `kn-bv`, `kn-jat`, each `-step5_c6c7fa8.tsv`, `_unsure.tsv` and `_ISSUE.md`). Waiting
+for the owner to read and post: the Jātaka, and the collections earlier entries name as waiting (Suttanipāta,
+Vimānavatthu, Petavatthu, Theragāthā, Therīgāthā, Apadāna, Buddhavaṃsa). Later runs have nothing to do: the scheduled
+task can be switched off.

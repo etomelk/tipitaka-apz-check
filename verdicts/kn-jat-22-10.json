@@ -1,0 +1,32 @@
+[
+ {
+  "pi": 10,
+  "ei": 8,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "දුවන්නීය",
+    "දුවන්නෙමි"
+   ]
+  ],
+  "pali": "තෙන තෙන පධාවිස්සං",
+  "reason": "පධාවිස්සං is the first person (“I shall run here and there”), as භවිස්සාමි in 6239 (“වන්නෙමි”); the text says “දුවන්නීය” (she runs).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 10,
+  "ei": 10,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "ඒ ඔබ හිස්වූ මේ නුවරට පැමිණ ප්‍රිය",
+    "ඒ මම ප්‍රිය"
+   ]
+  ],
+  "pali": "සා නූන චක්කවාකීව පල්ලලස්මිං අනූදකෙ, කිසා පණ්ඩු භවිස්සාමි පියෙ පුත්තෙ අපස්සතී",
+  "reason": "The speaker says of herself “I shall become thin and pale” (භවිස්සාමි; 6241 has “ඒ මම”); the text says “ඒ ඔබ” (you), and carries over “හිස්වූ මේ නුවරට පැමිණ” from 6241 (සුඤ්ඤං ආගම්මිමං පුරං), which this verse does not have.",
+  "unsure": false,
+  "step": 5
+ }
+]
