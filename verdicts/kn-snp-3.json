@@ -1,0 +1,119 @@
+[
+ {
+  "pi": 10,
+  "ei": 7,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "“පින්වත් ගෞතමයන් වහන්ස, ඉතා මැනවි,",
+    "ඉක්බිති සුන්දරික භාරද්වාජ බ්‍රාහ්මණතෙම භාග්‍යවතුන් වහන්සේට මෙසේ කීවේය: “පින්වත් ගෞතමයන් වහන්ස, ඉතා මැනවි,"
+   ],
+   [
+    "උපසම්පදාව ලබන්නෙමි. සුන්දරික",
+    "උපසම්පදාව ලබන්නෙමි.” සුන්දරික"
+   ],
+   [
+    "වූයේය.”",
+    "වූයේය."
+   ]
+  ],
+  "pali": "අථ ඛො සුන්දරිකභාරද්වාජො බ්රාහ්මණො භගවන්තං එතදවොච",
+  "reason": "The opening sentence අථ ඛො සුන්දරිකභාරද්වාජො බ්රාහ්මණො භගවන්තං එතදවොච is not translated: the entry begins with the brahmin's words. Added in the words 14:6 has for the same formula; the closing quotation mark moved to the end of his words, so that the narrator's sentences (he received the going forth … became one of the arahants) no longer stand inside his speech. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 15,
+  "ei": 3,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "පිළිතුරු නොදෙන්නාහු මගෙන්ම අසත්.",
+    "පිළිතුරු නොදෙන්නාහු කොපයද, තරහද, නොසතුටද, ප්‍රකාශ කරත්. නැවත මගෙන්ම අසත්."
+   ]
+  ],
+  "pali": "අසම්පායන්තා කොපඤ්ච දොසඤ්ච අප්පච්චයඤ්ච පාතුකරොන්ති, අපි ච මමඤ්ඤෙවෙත්ථ පටිපුච්ඡන්ති",
+  "reason": "In Sabhiya's reflection the Pāli writes the clause out again (අසම්පායන්තා කොපඤ්ච දොසඤ්ච අප්පච්චයඤ්ච පාතුකරොන්ති); the text passes from “පිළිතුරු නොදෙන්නාහු” to “මගෙන්ම අසත්”. Added by script in the entry's own words for the same clause a few lines above. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 16,
+  "ei": 0,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "නැවත අන් කෙනෙකුගෙන් අසත්ද,",
+    "නැවත මගෙන්ම අසත්."
+   ]
+  ],
+  "pali": "අපි ච මඤ්ඤෙවෙත්ථ පටිපුච්ඡන්ති",
+  "reason": "අපි ච මඤ්ඤෙවෙත්ථ පටිපුච්ඡන්ති (they question me in return; the same clause as in 15:3, “මගෙන්ම අසත්”) is given as “නැවත අන් කෙනෙකුගෙන් අසත්ද” (do they ask someone else): the wrong person. Put in 15:3's words; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 37,
+  "ei": 5,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ගෙයක් නැතිව පිරිනිවියේද",
+    "ගෙයක් නැතිව මහණවේද"
+   ],
+   [
+    "තණ්හාවද භවයද",
+    "කාමයන්ද භවයද"
+   ]
+  ],
+  "pali": "අනාගාරො පරිබ්බජෙ",
+  "reason": "Verse 642: අනාගාරො පරිබ්බජෙ (goes forth homeless) is given as “පිරිනිවියේද” (attained final Nibbāna), and කාමභවපරික්ඛීණං as “තණ්හාවද භවයද ක්ෂය කළේ”, the next verse's words (643, තණ්හාභව-). Put as the same verse has it in kn-dhp 50:1 (“මහණවේද”, “කාමයන් හා භවයන්”). Outside the reading list (de Zoysa's own text), beside its twin 37:6.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 37,
+  "ei": 6,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ගෙයක් නැතිව පිරිනිවියේද",
+    "ගෙයක් නැතිව මහණවේද"
+   ]
+  ],
+  "pali": "අනාගාරො පරිබ්බජෙ",
+  "reason": "Verse 643: අනාගාරො පරිබ්බජෙ (goes forth homeless) is given as “පිරිනිවියේද” (attained final Nibbāna). Put as the same verse has it in kn-dhp 50:2 (“මහණවේද”); nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 42,
+  "ei": 3,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "දූ කෙළියෙන් යම් ධන විනාශයක් වේ නම්",
+    "දූ කෙළියෙන් තමාත් සමග සියල්ලම පිරිහෙන යම් ධන විනාශයක් වේ නම්"
+   ]
+  ],
+  "pali": "සබ්බස්සාපි සහාපි අත්තනා",
+  "reason": "The line සබ්බස්සාපි සහාපි අත්තනා (the loss of everything, oneself included) is not translated. Added in the words the same verse has in an-10-2 71:0 (“තමාත් සමග සියල්ලම පිරිහීම”) and sn-1-3 70:7; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 42,
+  "ei": 4,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "නිරබ්බුද නිරය වර්ෂ ලක්ෂයකුත්, තවත් අබ්බුද නිරය වර්ෂ තිස් හයකුත් පන් දහසක් ද වේ.",
+    "නිරබ්බුද නිරය වර්ෂ ලක්ෂයකුත්, තවත් තිස් හයකුත්, අබ්බුද නිරය වර්ෂ පහකුත් වේ."
+   ]
+  ],
+  "pali": "ඡත්තිංසති පඤ්ච ච අබ්බුදානි",
+  "reason": "ඡත්තිංසති පඤ්ච ච අබ්බුදානි: the five abbudas are given as “පන් දහසක්” (five thousand), a number the Pāli does not have, and the thirty-six is put with the abbudas. Put as the same verse has it in sn-1-3 70:8 and an-10-2 71:1 (a hundred thousand nirabbudas and thirty-six more, and five abbudas); nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]

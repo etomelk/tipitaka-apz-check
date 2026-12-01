@@ -2910,3 +2910,57 @@ before, too). The ten unsure precept rows are a question about the rule, not abo
 should be rows or left, and later books will follow. No batch of the four Nikāyas was touched.
 
 Left in step 5: 2,388 entries in 27 files (eight books). Next run: the Suttanipāta, `kn-snp` (89 entries) first.
+
+## 2026-12-01 (step 5, sixth run) — the Suttanipāta begun: `kn-snp` (89 entries; 2 rows), `kn-snp-2` (21 entries; 10 rows) and the first 83 entries of `kn-snp-3` (7 rows) read (step 5 open; 2,195 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** 193 entries of the Suttanipāta, each in full against its Pāli entry: `kn-snp`, all 89 listed entries (the
+Khaggavisāṇa, the Vasala's and Metta's verses, the Hemavata, the Āḷavaka with its prose, the Uragavagga's summary
+verse); `kn-snp-2`, all 21 (the Maṅgala, the prose openings and closings of the Cūḷavagga, its summary verse);
+`kn-snp-3`, the first 83 of 122 (0:8 to 54:6: the Sundarikabhāradvāja, Māgha, Sabhiya, Sela and Vāseṭṭha, the Kokālika
+with its prose, the Dvayatānupassanā to verse 742). Many of these are short verses or the stock closing formula, which
+is why more than 150 fitted.
+
+**Findings** (all `"step": 5`, all sure; no unsure rows):
+- `kn-snp` 6:1 (verse 43), negation: දුස්සඞ්ගහා (hard to support) given as “සංග්‍රහකොට හැක්කේය” (can be supported).
+- `kn-snp` 23:4 (159), wrong-word: මුසා ච සො න භණති given as “නපුරු බස් නොකියන්නේය”; the question in 23:3 has
+  “මුසාව නොකියාද”, and that word is used.
+- `kn-snp-2` 6:4–6:10, 7:0–7:2 (Maṅgala sutta, verses 261–270), pali-left-in, ten rows of one kind: the refrain stands
+  as “එතං මංගල මුත්තමං (එය උතුම් මඟුල්ය)”; the Pāli and the brackets taken out, the translation kept (the rule on
+  Pāli with its translation in brackets; the same as `kn-khp` 6:10). It is a line of the verse itself, not a formula
+  quoted inside the text, so it is in the main file and not with the precepts' question.
+- `kn-snp-3` 10:7, clause-missing: the sentence අථ ඛො සුන්දරිකභාරද්වාජො බ්රාහ්මණො භගවන්තං එතදවොච is not
+  translated; added in 14:6's words for the formula, and the closing quotation mark moved so that the narrator's last
+  sentences are no longer inside the brahmin's speech.
+- `kn-snp-3` 15:3, clause-missing: in Sabhiya's reflection අසම්පායන්තා කොපඤ්ච දොසඤ්ච අප්පච්චයඤ්ච පාතුකරොන්ති is
+  written out in the Pāli and not in the text; added by script in the entry's own words from a few lines above.
+- `kn-snp-3` 16:0, wrong-person: අපි ච මඤ්ඤෙවෙත්ථ පටිපුච්ඡන්ති (they question me in return) given as “නැවත අන්
+  කෙනෙකුගෙන් අසත්ද”; put in 15:3's words.
+- `kn-snp-3` 37:5 and 37:6 (verses 642–643), wrong-word: අනාගාරො පරිබ්බජෙ given as “ගෙයක් නැතිව පිරිනිවියේද”
+  (attained final Nibbāna); 642 also has 643's “තණ්හාවද භවයද” for කාමභව-. Put as `kn-dhp` 50:1–2 have the same two
+  verses. 37:5 is outside the reading list (de Zoysa's own text), beside its listed twin.
+- `kn-snp-3` 42:3 (662), phrase-missing: the line සබ්බස්සාපි සහාපි අත්තනා not translated; added in the words of
+  `an-10-2` 71:0.
+- `kn-snp-3` 42:4 (663), wrong-number: පඤ්ච ච අබ්බුදානි given as “පන් දහසක්”, the thirty-six put with the abbudas;
+  put as `sn-1-3` 70:8 and `an-10-2` 71:1 have the same verse.
+
+**Read and left alone** (not rows by the brief): the Khaggavisāṇa's refrain, which has no word for එකො in most verses
+(“කගවේනාගේ අඟ හා සමානව හැසිරෙන්නේය”; several have “අසහායව” or “හුදකලාවූයේ”), and its glosses from the commentary
+(“පසේබුදු වීමි”); `kn-snp` 5:6 “උයන්හි” for අරඤ්ඤම්හි; 28:4 “දමනය” for ධම්මො (the other reading); the speaker marks
+in brackets inside the Māgha's verses (ඉති මාඝො මාණවො), not rendered; `kn-snp-3` 15:2, which ends with the first
+clause of 15:3's Pāli (අථ ඛො සභියො … උග්ගහෙත්වා: translated, one entry early); 15:3 and 16:0, where the teachers'
+stock epithets (සඞ්ඝිනො ගණිනො … සාධුසම්මතා බහුජනස්ස) are written out in the Pāli of the reflections and given only as
+“පිරිස් ඇත්තාහ” or not at all (epithets, the sense unchanged); the formula “ඉතිපි සො භගවා …” in Pāli or half Pāli
+in 24:3 and 32:5 (a quoted formula); the summary verses (`kn-snp` 32:10, `kn-snp-2` 26:8).
+
+**For the owner:** nothing to post yet. The Suttanipāta's suttas close with their line in Pāli throughout
+(“මඞ්ගලසුත්තං නිට්ඨිතං.”, 59 such centred lines in the five files; `kn-snp-2` 9:8 was on the list): sutta names in
+headings, left as they stand, to be said once in the book's issue text. The per-file batches `batches/kn-snp_c6c7fa8.tsv`
+(2 rows) and `batches/kn-snp-2_c6c7fa8.tsv` (10 rows) are built, nothing refused; `kn-snp-3`'s seven rows were test-built
+(nothing refused) and its batch is written when the file is finished. No batch of the four Nikāyas was touched.
+
+Left in step 5: 2,195 entries in 25 files (eight books); the Suttanipāta has 58 to read (`kn-snp-3` 39 from 54:7,
+`kn-snp-4` 10, `kn-snp-5` 9). Next run: the Suttanipāta should finish and its collection (`kn-snp-step5`, five files)
+be built.

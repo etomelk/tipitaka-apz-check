@@ -1,0 +1,32 @@
+[
+ {
+  "pi": 6,
+  "ei": 1,
+  "kind": "negation",
+  "edits": [
+   [
+    "සංග්‍රහකොට හැක්කේය",
+    "සංග්‍රහ කිරීමට අපහසුය"
+   ]
+  ],
+  "pali": "දුස්සඞ්ගහා පබ්බජිතාපි එකෙ",
+  "reason": "දුස්සඞ්ගහා (hard to support, hard to please) is given as “සංග්‍රහකොට හැක්කේය” (can be supported): the sense is reversed. Put as “සංග්‍රහ කිරීමට අපහසුය”; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 23,
+  "ei": 4,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "නපුරු බස් නොකියන්නේය",
+    "මුසාව නොකියන්නේය"
+   ]
+  ],
+  "pali": "මුසා ච සො න භණති",
+  "reason": "මුසා ච සො න භණති (he does not speak falsely) is given as “නපුරු බස් නොකියන්නේය” (does not speak bad words); the question in 23:3 has “මුසාව නොකියාද”, and the harsh speech is the next clause. Put in the question's word; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]
