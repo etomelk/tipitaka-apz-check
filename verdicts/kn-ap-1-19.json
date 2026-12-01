@@ -1,0 +1,32 @@
+[
+ {
+  "pi": 39,
+  "ei": 16,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "සිව්අනූවන",
+    "එක්අනූවන"
+   ]
+  ],
+  "pali": "එකනවුතෙ ඉතො කප්පෙ",
+  "reason": "එකනවුතෙ is the ninety-first aeon; the text has “සිව්අනූවන” (ninety-fourth).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 58,
+  "ei": 11,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "(උන්වහන්සේ) නවකම් කරද්දී",
+    "(උන්වහන්සේ) සීමාවෙහි නවකම් කරද්දී"
+   ]
+  ],
+  "pali": "නවකම්මං කරොන්තස්ස සීමාය",
+  "reason": "සීමාය (at the sīmā, the boundary hall), where the building work is being done, is not translated.",
+  "unsure": false,
+  "step": 5
+ }
+]

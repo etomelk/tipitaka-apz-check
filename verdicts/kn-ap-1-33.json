@@ -1,0 +1,126 @@
+[
+ {
+  "pi": 4,
+  "ei": 8,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "සිහි ඇති බැවින් ගතිමත්වූද",
+    "සිහි ඇති බැවින් ස්මෘතිමත්වූද"
+   ]
+  ],
+  "pali": "ගතිමා ධිතිමා චෙව සතිමා ච බහුස්සුතො",
+  "reason": "The third of the four qualities, සතිමා (mindful), is given as “ගතිමත්” a second time (ගතිමා is already the first); its own gloss beside it speaks of mindfulness.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 29,
+  "ei": 9,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "ථෙරො ඉමා ගාථායො අභාසිත්ථාති.",
+    "තෙරුන් වහන්සේ මේ ගාථාවන් වදාළ සේක."
+   ]
+  ],
+  "pali": "ථෙරො ඉමා ගාථායො අභාසිත්ථාති",
+  "reason": "The second half of the closing sentence is left in Pāli (“ථෙරො ඉමා ගාථායො අභාසිත්ථාති”); worded as the other closing sentences of this file.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 38,
+  "ei": 5,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "එක් සැටක්",
+    "පනස් නවයක්"
+   ]
+  ],
+  "pali": "ගාථා එකූනසට්ඨිකා",
+  "reason": "එකූනසට්ඨිකා is fifty-nine verses (one less than sixty); the text has “එක් සැටක්” (sixty-one).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 62,
+  "ei": 12,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "(සක්මන් කරණ) දළමඩුළු",
+    "(සක්මන් කරණ) මම දළමඩුළු"
+   ]
+  ],
+  "pali": "ජඞ්ඝාවිහාරං විචරං සසිස්සෙහි පුරක්ඛතො",
+  "reason": "විචරං … පුරක්ඛතො are nominatives: it is the speaker who is walking about attended by his own pupils when he sees Keṇiya; without “මම” the sentence makes Keṇiya the one walking with pupils.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 66,
+  "ei": 4,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "පුදනු ලබන්නේ වෙමි. මගේ",
+    "පුදනු ලබන්නේ වෙමි. මාගේ භෝග සම්පත් ද අපමණ වේ. සියලු දෙනාටම පිහිට වෙමි. මගේ"
+   ],
+   [
+    " පතනු ලබන නිවාසයෙහිම වසමි.",
+    ""
+   ]
+  ],
+  "pali": "භොගා ච අමිතා මම, පතිට්ඨා හොමි සබ්බෙසං",
+  "reason": "Two of the verse's four benefits, භොගා ච අමිතා මම (my wealth is beyond measure) and පතිට්ඨා හොමි සබ්බෙසං (I am a support to all), are not translated; the last sentence, “පතනු ලබන නිවාසයෙහිම වසමි”, translates ආවාසෙ පත්ථිතෙ වසෙ of the next verse (3656) and is moved there.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 66,
+  "ei": 5,
+  "kind": "moved",
+  "edits": [
+   [
+    "සියුම් සිවි ඇත්තේ වෙමි.",
+    "සියුම් සිවි ඇත්තේ වෙමි. පතනු ලබන නිවාසයෙහිම වසමි."
+   ]
+  ],
+  "pali": "ආවාසෙ පත්ථිතෙ",
+  "reason": "The verse's last benefit, ආවාසෙ පත්ථිතෙ වසෙ (I live in the dwelling I wish for), is not here: its translation stands at the end of the verse before (3655); moved here in the same words.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 66,
+  "ei": 10,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "විමලො හොමි සාසනෙ (සසුනෙහි නිර්මල වෙමි)",
+    "සසුනෙහි නිර්මල වෙමි"
+   ]
+  ],
+  "pali": "විමලො හොමි සාසනෙ",
+  "reason": "The Pāli line “විමලො හොමි සාසනෙ” is left in the text with its translation beside it in brackets; the Pāli taken out, the translation kept.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 79,
+  "ei": 13,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "නොයෙක් මෘග සමූහයා",
+    "නොයෙක් පක්‍ෂි සමූහයා"
+   ]
+  ],
+  "pali": "නානාදිජසමොත්ථතා",
+  "reason": "නානාදිජ are birds of many kinds (දිජ, the twice-born); the text has “මෘග” (beasts).",
+  "unsure": false,
+  "step": 5
+ }
+]

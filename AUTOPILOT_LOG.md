@@ -3158,3 +3158,49 @@ owner to post; the collections of the Suttanipāta, Vimānavatthu, Petavatthu, T
 
 Left in step 5: 1,471 entries in 15 files (three books: Apadāna 466 in six files, Buddhavaṃsa 107, Jātaka 898). Next
 run: `kn-ap-1-19` (43 entries), then `kn-ap-1-33` (64) and the first part of `kn-ap-1-41`.
+
+## 2026-12-01 (step 5, twelfth run) — the Apadāna continued: `kn-ap-1-19` (43 entries; 2 rows), `kn-ap-1-33` (64 entries; 8 rows) and `kn-ap-1-41` (60 entries; 4 rows) read, none unsure (step 5 open; 1,304 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 43 listed entries of `kn-ap-1-19`, the 64 of `kn-ap-1-33` and the 60 of `kn-ap-1-41` (167 entries: single
+verses, with six vagga summary verses and eight closing sentences), each in full against its Pāli entry. About twenty
+of `kn-ap-1-41`'s are the stock verse කිලෙසා ඣාපිතා මය්හං …, each checked against its own Pāli's second half.
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-ap-1-19` 39:16 (2571), wrong-number: එකනවුතෙ (91st aeon) stands as “සිව්අනූවන” (94th); put “එක්අනූවන”.
+- `kn-ap-1-19` 58:11 (2755), phrase-missing: සීමාය, where the building work is done, is not translated; “සීමාවෙහි” added.
+- `kn-ap-1-33` 4:8 (2881), wrong-word: සතිමා, the third of the four qualities, stands as “ගතිමත්” a second time; put
+  “ස්මෘතිමත්” (de Zoysa's own text, listed for its length).
+- `kn-ap-1-33` 29:9, pali-left-in: the closing sentence ends “ථෙරො ඉමා ගාථායො අභාසිත්ථාති.”; put “තෙරුන් වහන්සේ මේ
+  ගාථාවන් වදාළ සේක.”
+- `kn-ap-1-33` 38:5 (summary verse), wrong-number: එකූනසට්ඨිකා (59 verses) stands as “එක් සැටක්” (61); put “පනස් නවයක්”.
+- `kn-ap-1-33` 62:12 (3607), wrong-subject: විචරං … පුරක්ඛතො is the speaker, walking about with his pupils; the
+  sentence gives it to Keṇiya; “මම” added.
+- `kn-ap-1-33` 66:4 (3655), clause-missing, and 66:5 (3656), moved: 3655 has no word for භොගා ච අමිතා මම and පතිට්ඨා
+  හොමි සබ්බෙසං, and ends with “පතනු ලබන නිවාසයෙහිම වසමි”, which is 3656's ආවාසෙ පත්ථිතෙ වසෙ; the two clauses
+  written in, the sentence moved to 3656 (66:5 is **outside the reading list**, the other half of the same error).
+- `kn-ap-1-33` 66:10 (3661), pali-left-in: “විමලො හොමි සාසනෙ (සසුනෙහි නිර්මල වෙමි)”; the Pāli taken out.
+- `kn-ap-1-33` 79:13 (3830), wrong-word: නානාදිජ (birds of many kinds) stands as “නොයෙක් මෘග සමූහයා”; put “පක්‍ෂි”.
+- `kn-ap-1-41` 3:5 (3932), 5:4 (3959), 7:5 (3988), clause-wrong: these three Pāli entries have the stock verse with
+  සබ්බාසවා පරික්ඛීණා (and 3988 with නත්ථිදානි පුනබ්භවො), not නාගොව බන්ධනං ඡෙත්වා; the text gives the elephant
+  verse in all three. Found by a search of every Apadāna file for the elephant sentence over a Pāli entry without
+  බන්ධනං: only these three. 7:5 is de Zoysa's own text, **outside the reading list**. (BJT's own Sinhala does not
+  read the elephant line in any of the three, so this is not a variant followed.)
+- `kn-ap-1-41` 15:6 (4100), pali-left-in: the particle “අථො” stands in the sentence; put “එසේම”.
+
+**Read and left alone** (not rows by the brief): `kn-ap-1-19` 45:13 (2628) with ten fruits for the Pāli's nine (BJT's
+own Sinhala has the same ten); 45:14 numbered 2829 as its Pāli entry is; 59:16 “කීර්තිමත් කරන ලද්දාහුය” for කිත්තිතා
+(loose). `kn-ap-1-33` 18:5 without සයං; 44:11 (3351) “භයජනක ඍෂිවරයෙක්” where BJT bolds **භීමො** as the seer's name (a
+reading; not reported); 54:11 with “බුදුරජුන් කෙරෙහි හා” added as BJT's Sinhala has it; 62:12 without ඛාරි; 73:4
+“එකල්හි” for තතො. `kn-ap-1-41` 18:1 without සුසඤ්ඤා (one epithet); 29:3 “දුනු ගත් ඇත් ඇති”, a misprint for අත් (a
+spelling, not a row); 38:14 (4413), where the text follows the Pāli's නාගොව line and BJT's Sinhala does not.
+
+The per-file batches `kn-ap-1-19_c6c7fa8` (2 rows), `kn-ap-1-33_c6c7fa8` (8 rows) and `kn-ap-1-41_c6c7fa8` (4 rows)
+were built; nothing was refused. No batch of the four Nikāyas was touched. No collection is finished in this run, so
+nothing new for the owner to post; the collections of the Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā and
+Therīgāthā are waiting.
+
+Left in step 5: 1,304 entries in 12 files (three books: Apadāna 299 in three files, Buddhavaṃsa 107, Jātaka 898). Next
+run: `kn-ap-1-45` (108 entries), then the first part of `kn-ap-1-53`.

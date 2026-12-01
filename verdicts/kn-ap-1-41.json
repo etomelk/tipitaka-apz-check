@@ -1,0 +1,62 @@
+[
+ {
+  "pi": 3,
+  "ei": 5,
+  "kind": "clause-wrong",
+  "edits": [
+   [
+    "හස්ති රාජයකු මෙන් බැඳුම් සිඳ, ආශ්‍රව",
+    "සියලු ආශ්‍රවයෝ ක්‍ෂය කරන ලදහ. ආශ්‍රව"
+   ]
+  ],
+  "pali": "සබ්බාසවා පරික්ඛීණා විහරාමි අනාසවො",
+  "reason": "The verse's third line here is සබ්බාසවා පරික්ඛීණා (all the āsavas are destroyed); the text has the other stock verse's line, “හස්ති රාජයකු මෙන් බැඳුම් සිඳ” (නාගොව බන්ධනං ඡෙත්වා), which this Pāli entry does not have.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 5,
+  "ei": 4,
+  "kind": "clause-wrong",
+  "edits": [
+   [
+    "හස්ති රාජයකු මෙන් බැඳුම් සිඳ, ආශ්‍රව",
+    "සියලු ආශ්‍රවයෝ ක්‍ෂය කරන ලදහ. ආශ්‍රව"
+   ]
+  ],
+  "pali": "සබ්බාසවා පරික්ඛීණා විහරාමි අනාසවො",
+  "reason": "The verse's third line here is සබ්බාසවා පරික්ඛීණා (all the āsavas are destroyed); the text has the other stock verse's line, “හස්ති රාජයකු මෙන් බැඳුම් සිඳ” (නාගොව බන්ධනං ඡෙත්වා), which this Pāli entry does not have.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 7,
+  "ei": 5,
+  "kind": "clause-wrong",
+  "edits": [
+   [
+    "හස්ති රාජයකු මෙන් බැඳුම් සිඳ, ආශ්‍රව රහිතව වෙසෙමි.",
+    "සියලු ආශ්‍රවයෝ ක්‍ෂය කරන ලදහ. දැන් නැවත ඉපදීමක් නැත."
+   ]
+  ],
+  "pali": "සබ්බාසවා පරික්ඛීණා නත්ථිදානි පුනබ්භවො",
+  "reason": "The verse's second half here is සබ්බාසවා පරික්ඛීණා නත්ථිදානි පුනබ්භවො (all the āsavas are destroyed, there is now no further becoming); the text has the other stock verse's half, “හස්ති රාජයකු මෙන් බැඳුම් සිඳ, ආශ්‍රව රහිතව වෙසෙමි”; worded as verse 3915 of this file.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 15,
+  "ei": 6,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "අථො ව්‍යාඝ්‍ර සමින්",
+    "එසේම ව්‍යාඝ්‍ර සමින්"
+   ]
+  ],
+  "pali": "දීපා අථොපි වෙය්යග්ඝා",
+  "reason": "The Pāli particle “අථො” is left in the sentence.",
+  "unsure": false,
+  "step": 5
+ }
+]
