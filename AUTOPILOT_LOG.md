@@ -2867,3 +2867,46 @@ repetition out, the text abbreviates); the issue text says how to tell them. Two
 reading list, beside listed twins with the same omission. No batch of the four Nikāyas was touched.
 
 Left in step 5: 2,682 entries in 29 files (ten books). Next run: `kn-khp` (14 entries), then `kn-iti` (280).
+
+## 2026-12-01 (step 5, fifth run) — the Khuddakapāṭha (14 entries; 1 row, 10 unsure) and the Itivuttaka (280 entries; 3 rows) read; both batches built (step 5 open; 2,388 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** `kn-khp`, all 14 listed entries (the ten precepts, Tirokuṭṭa verses 3 and 5, Nidhikaṇḍa 15, Metta 5), and
+`kn-iti`, all 280 listed entries, each in full against its Pāli entry. The Itivuttaka's list is mostly the suttas'
+three frame sentences: 194 of the 280 entries have the same text and the same Pāli (number, spacing and punctuation
+aside) as an entry read before them, so 86 distinct texts were read, and the 194 were checked by script to be those
+texts with the Pāli's own number. This is why both books fitted in one run.
+
+**Findings** (`verdicts/kn-khp.json`, `verdicts/kn-iti.json`, all `"step": 5`):
+- `kn-khp` 6:10, pali-left-in, sure: the departed relatives' words (“චිරං ජීවන්තු නො ඤාතී …”) in Pāli with the
+  translation after them in brackets; the Pāli and the brackets taken out (as kn-ud 3:5).
+- `kn-khp` 0:17–0:26, pali-left-in, **unsure** (ten rows, one question): each precept stands in Pāli with its translation
+  in brackets, while the three refuges on the same page are in Sinhala only. The rule on Pāli with a bracketed
+  translation would make them rows; the rule that quoted formulas stay would not. Not settled by the rules, so they are
+  in the unsure file with the doubt said, and the issue text asks the maintainer once.
+- `kn-iti` 29:10, clause-missing, sure: the Dukanipāta's summary verse lacks its first two lines (the first vagga's ten
+  suttas), gives බාවීසති as twelve and විතක්කා as “තථාගත”. Uddāna verses are otherwise left as they stand; this one
+  loses lines and a count (the precedent of `an-11` 45:7), and the issue text says it can be skipped. The ten key words
+  added are newly written, in the manner of 20:10.
+- `kn-iti` 59:4, pali-left-in, sure: the verse line ජලං’ව යසසා අට්ඨා දෙවදත්තො’ති විස්සුතො left in Pāli; put as
+  “යසසින් බබළන්නාක් මෙන් සිටියේය” (vp-cv-5 157:2 has “යසසින් බබළමින්” for the same verse).
+- `kn-iti` 80:2, wrong-word, sure: කුම්මග්ගං given as “කුමන්ත්‍රණයට” (a conspiracy); “වැරදි මාර්ගයට”.
+
+**Read and left alone** (not rows by the brief): the other uddāna entries (4:11, 10:4, 15:4, 20:10, 34:18, 39:14, 48:11,
+59:13, 69:8, 83:9, 83:10); 14:3, “උපදවන්නාවූ” for ඔපධිකානි in the first sentence (the simile's sentence has “උපධි
+සම්පත්තිය පිණිස පවත්නාවූ”); 41:4, no “මහණෙනි” for භික්ඛවෙ; 55:1, the ordinal ඡට්ඨං after the closing sentence not
+rendered; 68:5–69:0, “මෙය ඔහුගේ … විද්‍යාවයි” for අයමස්ස … විජ්ජා අධිගතා හොති; 80:2, මොහනෙය්යෙසු not rendered beside
+“මුළාවූ” (one word, the row changes only the wrong one).
+
+**Both collections are built** (`python3 tools/work.py batch <book>-step5 <book> --step 5`, nothing refused):
+- `batches/kn-khp-step5_c6c7fa8.tsv` (1 row), `kn-khp-step5_c6c7fa8_unsure.tsv` (10 rows), `kn-khp-step5_ISSUE.md`;
+- `batches/kn-iti-step5_c6c7fa8.tsv` (3 rows), `kn-iti-step5_c6c7fa8_unsure.tsv` (empty), `kn-iti-step5_ISSUE.md`.
+(`batches/kn-khp_c6c7fa8*.tsv` and `kn-iti_c6c7fa8*.tsv` are the per-file batches, the same rows.)
+
+**For the owner:** the Khuddakapāṭha and the Itivuttaka are ready to read and post (the Udāna, built in the run
+before, too). The ten unsure precept rows are a question about the rule, not about the reading: say if such formulas
+should be rows or left, and later books will follow. No batch of the four Nikāyas was touched.
+
+Left in step 5: 2,388 entries in 27 files (eight books). Next run: the Suttanipāta, `kn-snp` (89 entries) first.

@@ -1,0 +1,51 @@
+[
+ {
+  "pi": 29,
+  "ei": 10,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "තථාගත, දේශනා",
+    "ඉන්ද්‍රිය සූත්‍ර දෙක ද, තපනීය සූත්‍ර දෙක ද, සීල සූත්‍ර දෙක ද, අනොත්තප්පී සූත්‍රය ද, කුහන සූත්‍ර දෙක ද, සංවේජනීය සූත්‍රය ද යන මේ දසය ද, විතක්ක, දේශනා"
+   ],
+   [
+    "යන සූත්‍ර දොළස මෙහි දැක්වේ.",
+    "යන සූත්‍ර දොළස ද වශයෙන් සූත්‍ර විසිදෙකක් ප්‍රකාශ කරන ලදී."
+   ]
+  ],
+  "pali": "ද්වෙ ඉන්ද්රියා ද්වෙ තපනීයා සීලෙන අපරෙ දුවෙ",
+  "reason": "The Dukanipāta's summary verse: its first two lines (the ten suttas of the first vagga, ද්වෙ ඉන්ද්රියා … සංවෙජනීයෙන තෙ දස) are not in the text, the total බාවීසති (22) is given as twelve, and විතක්කා as “තථාගත”. The ten added as key words in the manner of 20:10, the count put as 22; the rest kept. (A summary verse: skip if these are left as they stand.)",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 59,
+  "ei": 4,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    ", ජලං’ව යසසා අට්ඨා දෙවදත්තො’ති විස්සුතො.",
+    ", යසසින් බබළන්නාක් මෙන් සිටියේය."
+   ]
+  ],
+  "pali": "ජලං’ව යසසා අට්ඨා දෙවදත්තො’ති විස්සුතො",
+  "reason": "The verse's second line is left in Pāli. Its දෙවදත්තො’ති විස්සුතො is already in the sentence (“දෙව්දත්තෙමේ … ප්‍රසිද්ධවිය”); ජලං’ව යසසා අට්ඨා translated after BJT's reading, in the words vp-cv-5 157:2 has for the same verse (“යසසින් බබළමින්”).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 80,
+  "ei": 2,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "කුමන්ත්‍රණයට",
+    "වැරදි මාර්ගයට"
+   ]
+  ],
+  "pali": "කුම්මග්ගං පටිපන්නො",
+  "reason": "කුම්මග්ගං (the wrong path) is given as “කුමන්ත්‍රණයට” (a conspiracy); put as “වැරදි මාර්ගයට” (the form kn-snp-3 has). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]
