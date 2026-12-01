@@ -2824,3 +2824,46 @@ yet: the Udāna's collection is built when its last entry is read. No batch of t
 
 Left in step 5: 2,773 entries in 30 files; the Udāna has 91 to read (from 63:4). Next run: `kn-ud` should finish, and
 its collection be built.
+
+## 2026-12-01 (step 5, fourth run) — the Udāna read to its end (91 entries; 5 rows); its batch built: 40 rows, 2 unsure (step 5 open; 2,682 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** `kn-ud`, the last 91 entries of step 5 (63:4 to 93:13: the rest of the Jaccandhavagga, the Cūḷavagga and the
+listed entries of the Pāṭaligāmiyavagga, with the book's closing verses; prose and verse), each in full against its
+Pāli entry. The Udāna is read: 305 entries.
+
+**Findings** (`verdicts/kn-ud.json`, all `"step": 5`):
+- 64:2, pali-left-in, sure: the opening “එවං මෙ සුතං: එකං සමයං” left in Pāli; translated as in 68:12.
+- 65:5, list-item-missing, sure: the brahmins of නානාතිත්ථියා සමණබ්රාහ්මණ පරිබ්බාජකා not in the list; added in the
+  word 67:2 and 68:6 have.
+- 70:3, clause-missing, sure: after the -පෙ- the Pāli writes the closing sentence out (quarrelling, piercing each other
+  with verbal daggers, both halves of the saying); the text has only “‘ධර්මය එබඳුය, ධර්මය මෙබඳු නොවෙයි’ කියා ඩබර
+  කරති”. Replaced by script with 70:1's sentence. (68:6 has the same Sinhala, but its Pāli ends in the saying alone
+  after -පෙ-: no row.)
+- 71:8, clause-missing, sure: the monks' report of the two gangs given with “...” where the Pāli writes it out; written
+  out by script in 71:7's words (the rule of an-7-2 page 33).
+- 79:5, clause-missing, sure: the verse line භබ්බරූපො’ව දිස්සති not translated; added in one short sentence after
+  BJT's reading (“හේතු සම්පත් ඇත්තකු මෙන් පෙනෙයි”). The only newly worded Sinhala of this run.
+
+**Read and left alone** (not rows by the brief): 75:7, where the second list of near-synonyms for the people's
+attachment has five of the Pāli's eight (රත්තෙ, ගථිතෙ, අජ්ඣොපන්නෙ not rendered) and de Zoysa's bracketed commentary
+story follows; 72:0, a second sentence glossing ආතුරස්සානුසික්ඛතො from the commentary; 77:0, “ලතාවක් නැත්තේද, පත්‍රයෝ
+කොයින්ද” (the other reading, කුතො පණ්ණා); 78:2, “තෘණරොඩු ගොඩ ගසා ළිං වැසූහ” for filling the well to the brim with grass
+and chaff; 93:4, “ගිනි නිවෙද්දීද” for ඩය්හමානස්ස; 90:5, “වදාළසේක” said of Nāgasamāla; the uddāna entries (73:9, 79:8,
+93:10–13).
+
+**The Udāna's collection is built** (`python3 tools/work.py batch kn-ud-step5 kn-ud --step 5`: 40 rows, 2 unsure,
+0 refused; one excerpt, 71:8's, was first refused because it ran across a footnote mark and was shortened):
+- `batches/kn-ud-step5_c6c7fa8.tsv`: 40 rows (clause-missing 16, list-item-missing 7, pali-left-in 5, negation 4,
+  wrong-word 4, phrase-missing 3, wrong-subject 1);
+- `batches/kn-ud-step5_c6c7fa8_unsure.tsv`: 2 rows (17:3, 43:5);
+- `batches/kn-ud-step5_ISSUE.md`: the issue text, every row in one line.
+(`batches/kn-ud_c6c7fa8*.tsv` are the per-file batch, the same rows.)
+
+**For the owner:** the Udāna is ready to read and post. Twelve of the 40 rows are the “...” kind (the Pāli writes a
+repetition out, the text abbreviates); the issue text says how to tell them. Two rows (9:13, 29:3) are outside the
+reading list, beside listed twins with the same omission. No batch of the four Nikāyas was touched.
+
+Left in step 5: 2,682 entries in 29 files (ten books). Next run: `kn-khp` (14 entries), then `kn-iti` (280).

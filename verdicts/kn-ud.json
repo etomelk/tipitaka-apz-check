@@ -129,6 +129,21 @@
  },
  {
   "pi": 17,
+  "ei": 3,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ලොහෝ සැළියක",
+    "ලේ සැළියක"
+   ]
+  ],
+  "pali": "ලොහිතකුම්භියං",
+  "reason": "BJT's Pāli reads ලොහිතකුම්භියං (a pot of blood; BJT's Sinhala “ලේසැළියෙක”); the text has “ලොහෝ සැළියක” (a metal pot), which is the variant BJT's footnote gives from the Burmese edition (ලොභකුම්භියා). Unsure whether a rendering of the variant counts as an error.",
+  "unsure": true,
+  "step": 5
+ },
+ {
+  "pi": 17,
   "ei": 10,
   "kind": "pali-left-in",
   "edits": [
@@ -155,21 +170,6 @@
   "pali": "එවං මෙ සුතං",
   "reason": "The opening එවං මෙ සුතං is left in Pāli (“එවම්මෙ සුතං”); translated as everywhere else in the file. Nothing else changed.",
   "unsure": false,
-  "step": 5
- },
- {
-  "pi": 17,
-  "ei": 3,
-  "kind": "wrong-word",
-  "edits": [
-   [
-    "ලොහෝ සැළියක",
-    "ලේ සැළියක"
-   ]
-  ],
-  "pali": "ලොහිතකුම්භියං",
-  "reason": "BJT's Pāli reads ලොහිතකුම්භියං (a pot of blood; BJT's Sinhala “ලේසැළියෙක”); the text has “ලොහෝ සැළියක” (a metal pot), which is the variant BJT's footnote gives from the Burmese edition (ලොභකුම්භියා). Unsure whether a rendering of the variant counts as an error.",
-  "unsure": true,
   "step": 5
  },
  {
@@ -308,21 +308,6 @@
   "step": 5
  },
  {
-  "pi": 44,
-  "ei": 1,
-  "kind": "wrong-subject",
-  "edits": [
-   [
-    "වචනයෙන් විදිනු ලබත්",
-    "වචනයෙන් විදිත්"
-   ]
-  ],
-  "pali": "තුදන්ති වාචාය ජනා අසඤ්ඤතා",
-  "reason": "තුදන්ති … ජනා අසඤ්ඤතා: the unrestrained people pierce (others) with speech; the text has them pierced (“විදිනු ලබත්”). BJT's Sinhala: “බාලජනයෝ වචනයෙන් විදිත්”. Only the passive taken out.",
-  "unsure": false,
-  "step": 5
- },
- {
   "pi": 43,
   "ei": 5,
   "kind": "negation",
@@ -335,6 +320,21 @@
   ],
   "pali": "සපන්ති ඉමෙ සමණා සක්යපුත්තියා",
   "reason": "සපන්ති (they swear) is given as “(තමන් කළා නම් බොරුවට) නොදිවුරත්” (they do not swear, falsely, had they done it). BJT's Sinhala has no negation (“ශාප දෙත්”). Doubt: the bracketed gloss may be meant to carry the sense (they would not swear falsely).",
+  "step": 5
+ },
+ {
+  "pi": 44,
+  "ei": 1,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "වචනයෙන් විදිනු ලබත්",
+    "වචනයෙන් විදිත්"
+   ]
+  ],
+  "pali": "තුදන්ති වාචාය ජනා අසඤ්ඤතා",
+  "reason": "තුදන්ති … ජනා අසඤ්ඤතා: the unrestrained people pierce (others) with speech; the text has them pierced (“විදිනු ලබත්”). BJT's Sinhala: “බාලජනයෝ වචනයෙන් විදිත්”. Only the passive taken out.",
+  "unsure": false,
   "step": 5
  },
  {
@@ -458,21 +458,6 @@
   "step": 5
  },
  {
-  "pi": 56,
-  "ei": 0,
-  "kind": "list-item-missing",
-  "edits": [
-   [
-    "එක බතෙහිද මෙවුන්දමින්",
-    "එක බතෙහිද හුදකලාව සයනය කිරීමෙහිද මෙවුන්දමින්"
-   ]
-  ],
-  "pali": "කාලයුත්තං එකභත්තං එකසෙය්යං බ්රහ්මචරියං",
-  "reason": "In the elder's advice the second list has එකභත්තං and බ්රහ්මචරියං but not එකසෙය්යං (sleeping alone), which the first list of the same entry has (“හුදකලාව සයනයකිරීමද”). Added in those words.",
-  "unsure": false,
-  "step": 5
- },
- {
   "pi": 55,
   "ei": 2,
   "kind": "clause-missing",
@@ -484,6 +469,21 @@
   ],
   "pali": "නයිදං සුකරං අගාරං අජ්ඣාවසතා එකන්තපරිපුණ්ණං එකන්තපරිසුද්ධං සඞ්ඛලිඛිතං බ්රහ්මචරියං චරිතුං. යන්නූනාහං කෙසමස්සුං ඔහාරෙත්වා කාසායානි වත්ථානි අච්ඡාදෙත්වා අගාරස්මා අනගාරියං පබ්බජෙය්ය",
   "reason": "Soṇa's words to the elder are written out in the Pāli; the text has “...” from the first clause to the request. Written out in the entry's own words for the same thought just before; පබ්බාජෙතු මං භන්තෙ, අය්යො මහාකච්චායනො as 56:2 has it.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 56,
+  "ei": 0,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "එක බතෙහිද මෙවුන්දමින්",
+    "එක බතෙහිද හුදකලාව සයනය කිරීමෙහිද මෙවුන්දමින්"
+   ]
+  ],
+  "pali": "කාලයුත්තං එකභත්තං එකසෙය්යං බ්රහ්මචරියං",
+  "reason": "In the elder's advice the second list has එකභත්තං and බ්රහ්මචරියං but not එකසෙය්යං (sleeping alone), which the first list of the same entry has (“හුදකලාව සයනයකිරීමද”). Added in those words.",
   "unsure": false,
   "step": 5
  },
@@ -563,6 +563,81 @@
   ],
   "pali": "පරූළ්හකච්ඡනඛලොම",
   "reason": "කච්ඡ (the armpits: grown armpit hair, nails and body hair) is given as “කකුල්” (legs). BJT's Sinhala: “වැඩුණු කිසිලිලොම් ද නියපොතු ද”. Only that word changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 64,
+  "ei": 2,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "එවං මෙ සුතං: එකං සමයං",
+    "මා විසින් මෙසේ අසන ලදී: එක් සමයෙක්හි"
+   ]
+  ],
+  "pali": "එවං මෙ සුතං: එකං සමයං",
+  "reason": "The opening එවං මෙ සුතං: එකං සමයං is left in Pāli; translated as in the other suttas of the file (68:12). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 65,
+  "ei": 5,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "නොඑක් ශ්‍රමණයෝද නොඑක් පිරිවැජියෝද",
+    "නොඑක් ශ්‍රමණයෝද නොඑක් බ්‍රාහ්මණයෝද නොඑක් පිරිවැජියෝද"
+   ]
+  ],
+  "pali": "සමණබ්රාහ්මණ",
+  "reason": "The brahmins of නානාතිත්ථියා සමණබ්රාහ්මණ පරිබ්බාජකා are not in the list (sectarians, recluses, wanderers only); added in the word 67:2 and 68:6 have for the same list.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 70,
+  "ei": 3,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "... ඔව්හු ‘ධර්මය එබඳුය, ධර්මය මෙබඳු නොවෙයි’ කියා ඩබර කරති.”",
+    "... ඔව්හු ‘ධර්මය එබඳුය, ධර්මය මෙබඳු නොවෙයි. මෙබඳු වූයේ ධර්මය නොවෙයි, එබඳුවූයේ ධර්මය වේ’යයි හටගත් ඩබර ඇත්තාහු හටගත් කලහ ඇත්තාහු විරුද්ධවාදයට පැමිණියාහු එකිනෙකා මුවසැතින් විදින්නාහු වාසය කෙරෙත්.”"
+   ]
+  ],
+  "pali": "තෙ භණ්ඩනජාතා කලහජාතා විවාදාපන්නා අඤ්ඤමඤ්ඤං මුඛසත්තීහි විතුදන්තා විහරන්ති",
+  "reason": "After the -පෙ- the Pāli writes the closing sentence out (quarrelling, disputing, piercing each other with verbal daggers, both halves of the saying); the text has only “‘ධර්මය එබඳුය, ධර්මය මෙබඳු නොවෙයි’ කියා ඩබර කරති”. Replaced by script with the text's own sentence for the same Pāli in 70:1.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 71,
+  "ei": 8,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ඇලුනාහුවෙත්... ඔවුහු",
+    "ඇලුනාහුවෙත්, පිළිබඳ සිත් ඇත්තාහු හටගත් ඩබර ඇත්තාහු උපන් කෝලාහල ඇත්තාහු විරුද්ධවාදයට පැමිණියාහු එකිනෙකා අතින්ද ගසත්, කැට කැබලිතිවලින්ද ගසත්, මුගුරුවලින්ද ගසත්, ශස්ත්‍රවලින්ද ගසත්. ඔවුහු"
+   ]
+  ],
+  "pali": "භණ්ඩනජාතා කලහජාතා විවාදාපන්නා අඤ්ඤමඤ්ඤං පාණීහිපි උපක්කමන්ති, ලෙඩ්ඩූහිපි උපක්කමන්ති, දණ්ඩෙහිපි උපක්කමන්ති, සත්ථෙහිපි උපක්කමන්ති",
+  "reason": "The Pāli writes the monks' report out in full; the text gives “...” for the quarrel and the blows with hands, clods, sticks and knives. Written out by script in the text's own words for the same Pāli in 71:7 (the rule of an-7-2 page 33).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 79,
+  "ei": 5,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ලෝකයතෙම මෝහය සම්බන්ධකොට ඇත්තේය.",
+    "ලෝකයතෙම මෝහය සම්බන්ධකොට ඇත්තේය. හෙතෙම හේතු සම්පත් ඇත්තකු මෙන් පෙනෙයි."
+   ]
+  ],
+  "pali": "භබ්බරූපො’ව දිස්සති",
+  "reason": "The verse line භබ්බරූපො’ව දිස්සති (it looks as if it were capable) is not translated; added after the first clause, following BJT's reading (“හේතු සම්පන්නයක්හු මෙන් දක්නා ලැබේ”). Nothing else changed.",
   "unsure": false,
   "step": 5
  }
