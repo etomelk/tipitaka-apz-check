@@ -3249,3 +3249,48 @@ post; the collections of the Suttanipāta, Vimānavatthu, Petavatthu, Theragāth
 Left in step 5: 1,111 entries in 10 files (three books: Apadāna 106 in its last file, Buddhavaṃsa 107, Jātaka 898).
 Next run: `kn-ap-2` (106 entries), which finishes the Apadāna: build `kn-ap-step5` over its eight files and write its
 issue text.
+
+## 2026-12-01 (step 5, fourteenth run) — `kn-ap-2` read (106 entries; 3 rows), so the Apadāna is read and its batch built: 27 rows, none unsure; the Buddhavaṃsa (`kn-bv`) read whole (107 entries; 2 rows) and its batch built (step 5 open; 898 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 106 listed entries of `kn-ap-2` (the Therīapadāna: single verses, four summary verses, one closing
+sentence) and the 107 of `kn-bv` (single verses; about sixty are the four stock verses of each Buddha's prophecy,
+written out where de Zoysa abbreviates), 213 entries, each in full against its Pāli entry.
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-ap-2` 4:1 (42), clause-added: the Pāli entry is the stock verse written out with සබ්බාසවා පරික්ඛීණා නත්ථිදානි
+  පුනබ්භවො; the text gives the elephant line (“ඇතින්නක් මෙන් බැඳුම් සිඳ, ආශ්‍රව රහිතව වෙසෙමි”) as well; taken out.
+  A search of the file for that sentence over a Pāli entry without බන්ධනං found 30 more, all over an abbreviated
+  Pāli (-පෙ-), which is not an error.
+- `kn-ap-2` 46:11 (561) and 50:11 (612), list-item-missing: සුධම්මා, the sixth of the seven sisters, is left out
+  (six names, the last called the seventh); “සුධම්මාද” added, as the same verse reads at 447, 657 and 708. Both are
+  de Zoysa's own text, **outside the reading list**, found when the listed twin 58:9 (708) was compared with its
+  four fellows.
+- `kn-bv` 14:11 (Sumedha 68), wrong-subject: අනාසවා වීතරාගා සන්තචිත්තා සමාහිතා (plural, of the two chief women
+  disciples) is joined to “ඒ භාග්‍යවත්හුගේ”, and වීතරාගා is not translated; made a sentence of its own with “රාගය
+  පහ කළ”, as verse 66 has it.
+- `kn-bv` 99:10 (Vessabhū 10), line-missing: the second of the verse's three lines, නිමන්තෙත්වා මහාවීරං දානං දත්වා
+  මහාරහං, is not translated; “මහාවීරවූ බුදුරදුන්ට ආරාධනා කොට, ඉතා අගනා දානයක් දී,” added.
+
+**Read and left alone** (not rows by the brief): `kn-ap-2` “භික්ඛුදායිකා” for භික්ඛුදාසිකා in five entries (37:6,
+46:11, 50:11, 54:7, 58:9): the Pāli's own footnote gives භික්ඛුදායිකා as the reading of මඡසං and PTS, a name in a
+variant reading; 22:0 (251) “බුදුරජතෙමේද වැඩ සිටිති” for ජිනො (BJT's Sinhala reads ජිනපුත්‍ර රාහුල; the text is the
+literal reading); 62:12 (761) without the vocative භික්ඛවො and with එවං ධාරෙථ in brackets; 87:2 (1059) without
+චක්ඛුම (one epithet); 84:10 (1030) without විනායකො (one epithet). `kn-bv` 9:1 “සාරාසංඛ්‍ය කල්ප ලක්‍ෂයකට” (clumsy for
+four asaṅkheyyas and a hundred thousand aeons, as BJT's own Sinhala is); 28:0 (23) “මනස අවබෝධ කළ සේක” for අබුජ්ඣි
+මානසං (loose); 35:9 (31) nine thousand years, as the Pāli has (BJT's Sinhala says ten thousand); 108:7 (19) “ඇතු
+රුකයයි”, a misprint for ඇසතු (a spelling); the stock verse's පායාසං ආදාය as “කිරිපිඬු වළඳා” throughout, as BJT's
+own Sinhala reads it.
+
+**Batches.** `kn-ap-2_c6c7fa8` (3 rows) and `kn-bv_c6c7fa8` (2 rows) built, nothing refused. The collections
+**`kn-ap-step5_c6c7fa8.tsv`** (27 rows over the Apadāna's eight files, unsure file empty, `kn-ap-step5_ISSUE.md`) and
+**`kn-bv-step5_c6c7fa8.tsv`** (2 rows, unsure file empty, `kn-bv-step5_ISSUE.md`) are ready for the owner to read and
+post; he was notified of each. The Apadāna's issue text carries the earlier run's question about the stock sentence
+for ස්වාගතං වත මෙ ආසි. No batch of the four Nikāyas was touched. Still waiting to be posted from earlier runs: the
+Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā and Therīgāthā.
+
+Left in step 5: 898 entries in 8 files, all the Jātaka (`kn-jat` 69, `kn-jat-5` 62, `kn-jat-11` 29, `kn-jat-15` 108,
+`kn-jat-18` 30, `kn-jat-22` 223, `kn-jat-22-6` 330, `kn-jat-22-10` 47). Next run: `kn-jat` (69 entries), then
+`kn-jat-5`.
