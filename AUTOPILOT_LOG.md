@@ -3204,3 +3204,48 @@ Therīgāthā are waiting.
 
 Left in step 5: 1,304 entries in 12 files (three books: Apadāna 299 in three files, Buddhavaṃsa 107, Jātaka 898). Next
 run: `kn-ap-1-45` (108 entries), then the first part of `kn-ap-1-53`.
+
+## 2026-12-01 (step 5, thirteenth run) — the Apadāna continued: `kn-ap-1-45` (108 entries; 3 rows) and `kn-ap-1-53` (85 entries; 3 rows) read, none unsure (step 5 open; 1,111 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 108 listed entries of `kn-ap-1-45` and the 85 of `kn-ap-1-53` (193 entries: single verses, with six vagga
+summary verses and five closing sentences), each against its Pāli entry. 54 of them are the stock verse පටිසම්භිදා
+චතස්සො … in the one stock rendering: the first twenty were read one by one, the other 34 were set aside by a script
+only where the Pāli entry is that verse letter for letter, the text is the stock sentence and the verse numbers agree;
+every other entry was read in full.
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-ap-1-45` 39:1 (5167), clause-missing: මා වො පමත්තා අහුවත්ථ (do not be heedless) is not translated; “ප්‍රමාද
+  නොවව්.” added (de Zoysa's own text, listed by the comparison).
+- `kn-ap-1-45` 54:1 (summary verse), wrong-number: සතං එකං ච ගාථානං නවකඤ්ච තදුත්තරිං is 109 (the vagga's verses are
+  5249–5357); the text says “එක්සිය එකක් සහ තවත් නවයකි”; put “එක්සිය නවයකි”. The Pāli particle “අථ” (කොරණ්ඩමථ),
+  left in the list of names, is taken out in the same row.
+- `kn-ap-1-45` 56:12 (5391), wrong-word: පටිසම්භිදා stands as “ප්‍රතිපදා”; put “ප්‍රතිසම්භිදා”.
+- `kn-ap-1-53` 9:0 (5638), negation-reversed: දයාසයො (an abode of compassion) stands as “දයාගුණ නැත්තෙක”, and
+  අච්ඡෙරසත්තො and අකුහො are not translated; put “දයාවට වාසස්ථානයක් වූ කෙනෙක. ආශ්චර්යවත් සත්ත්‍වයෙක. කුහක බැව්
+  නැත්තෙක.” (de Zoysa's own text; the variants in the footnotes, දයාලයො and අච්ඡෙරමන්තො, do not explain it).
+- `kn-ap-1-53` 16:1, pali-left-in: the Vakkali's closing sentence ends “ථෙරො ඉමං ගාථායො අභාසිත්ථාති”; put “තෙරුන්
+  වහන්සේ මෙම ගාථාවන් වදාළ සේක.”, as the Bāhiya's closing sentence reads in the same file.
+- `kn-ap-1-53` 46:11 (6118), wrong-number: සතසහස්සම්හි කප්පෙ stands as “දහස්වන කපෙහි” (beside its own “කල්ප
+  ලක්ෂයකට පෙර”); put “සියක් දහස්වන කපෙහි”.
+
+**Read and left alone** (not rows by the brief): the stock sentence “ඒකාන්තයෙන් බුද්ධශ්‍රේෂ්ඨයන් වහන්සේගේ සමීපයට
+මාගේ පැමිණීමක් විය. පමුණුවන ලද ත්‍රිවිද්‍යා ඇත්තෝය.” for ස්වාගතං වත මෙ ආසි … (de Zoysa's own; 75 times in
+`kn-ap-1-45`, 27 in `kn-ap-1-53`, once in `kn-ap-2`; ten of them on the list): it has no word for the “su” of
+ස්වාගතං (a good coming) and its second sentence is clumsy, but it is loose wording, not a row; **the owner may
+want to ask the maintainer whether he wants it replaced by script** with the other stock form (“… මාගේ පැමිණීම
+ඒකාන්තයෙන් යහපත් විය. ත්‍රිවිද්‍යාවෝ ලබන ලදහ.”). `kn-ap-1-45` 44:10 (5244) with one “බුදුරජුන්” for මහාමුනිං …
+ගොතමං; 54:3 “සම්මජ්ජක” for සකිංසම්මජ්ජකො (a name). `kn-ap-1-53` 14:10 (5709) without දීනමානසා (one epithet); 16:8
+(5731) “සාරදර්ශීවූ ආචාර්‍ය්‍යවරයෙක්” for අක්ඛදස්සො (a word choice); 27:7 (5874) “බැහැර කරන ලද බාහිර වචන ඇති” for
+බාහිතාගමං (a reading); 31:6 (5922) “මේඝ ගර්ජනයකට” for ගජගජ්ජිත and 32:10 (5940) “වැරදි මගට” for නරකම්මග්ග, both
+as BJT's own Sinhala has them; 46:11 “ගක්‍ෂයකට”, a misprint for ලක්‍ෂයකට (a spelling).
+
+The per-file batches `kn-ap-1-45_c6c7fa8` (3 rows) and `kn-ap-1-53_c6c7fa8` (3 rows) were built; nothing was refused.
+No batch of the four Nikāyas was touched. No collection is finished in this run, so nothing new for the owner to
+post; the collections of the Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā and Therīgāthā are waiting.
+
+Left in step 5: 1,111 entries in 10 files (three books: Apadāna 106 in its last file, Buddhavaṃsa 107, Jātaka 898).
+Next run: `kn-ap-2` (106 entries), which finishes the Apadāna: build `kn-ap-step5` over its eight files and write its
+issue text.

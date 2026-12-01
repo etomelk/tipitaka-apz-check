@@ -1,0 +1,51 @@
+[
+ {
+  "pi": 39,
+  "ei": 1,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "උත්සාහ වඩව්. තොප",
+    "උත්සාහ වඩව්. ප්‍රමාද නොවව්. තොප"
+   ]
+  ],
+  "pali": "මා වො පමත්තා",
+  "reason": "The verse's third line, මා වො පමත්තා අහුවත්ථ (do not be heedless), is not translated; the sentence passes from the striving to the moment gained.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 54,
+  "ei": 1,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "අථ කිංසුක ද",
+    "කිංසුක ද"
+   ],
+   [
+    "එක්සිය එකක් සහ තවත් නවයකි",
+    "එක්සිය නවයකි"
+   ]
+  ],
+  "pali": "සතං එකං ච ගාථානං නවකඤ්ච තදුත්තරිං",
+  "reason": "සතං එකං … නවකඤ්ච තදුත්තරිං is one hundred verses and nine more, 109 (the vagga's verses are 5249–5357); the text says “one hundred and one, and nine more”. The Pāli particle “අථ” (කොරණ්ඩමථ) is also left in the list of names.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 56,
+  "ei": 12,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ප්‍රතිපදා",
+    "ප්‍රතිසම්භිදා"
+   ]
+  ],
+  "pali": "පටිසම්භිදා අනුප්පත්තො",
+  "reason": "පටිසම්භිදා (the analytical knowledges) stands as “ප්‍රතිපදා” (the practice), another term.",
+  "unsure": false,
+  "step": 5
+ }
+]

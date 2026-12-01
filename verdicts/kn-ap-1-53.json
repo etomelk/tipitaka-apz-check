@@ -1,0 +1,47 @@
+[
+ {
+  "pi": 9,
+  "ei": 0,
+  "kind": "negation-reversed",
+  "edits": [
+   [
+    "දයාගුණ නැත්තෙක.",
+    "දයාවට වාසස්ථානයක් වූ කෙනෙක. ආශ්චර්යවත් සත්ත්‍වයෙක. කුහක බැව් නැත්තෙක."
+   ]
+  ],
+  "pali": "අසහායො දයාසයො",
+  "reason": "දයාසයො (an abode of compassion) stands as “දයාගුණ නැත්තෙක” (one without compassion), the reverse; and the next two words of the list, අච්ඡෙරසත්තො (a wonderful being) and අකුහො (without deceit), are not translated.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 16,
+  "ei": 1,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "වක්කලි ථෙරො ඉමං ගාථායො අභාසිත්ථාති",
+    "වක්කලි තෙරුන් වහන්සේ මෙම ගාථාවන් වදාළ සේක."
+   ]
+  ],
+  "pali": "ඉමා ගාථායො අභාසිත්ථාති",
+  "reason": "The closing sentence is half in Pāli (“ථෙරො ඉමං ගාථායො අභාසිත්ථාති”); put as the same sentence stands at the end of the Bāhiya's apadāna in this file.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 46,
+  "ei": 11,
+  "kind": "wrong-number",
+  "edits": [
+   [
+    "දහස්වන කපෙහි",
+    "සියක් දහස්වන කපෙහි"
+   ]
+  ],
+  "pali": "ඉතො සතසහස්සම්හි කප්පෙ",
+  "reason": "සතසහස්සම්හි කප්පෙ is the hundred-thousandth aeon; the text says “දහස්වන කපෙහි” (the thousandth), against its own “කල්ප ලක්ෂයකට පෙර” beside it.",
+  "unsure": false,
+  "step": 5
+ }
+]
