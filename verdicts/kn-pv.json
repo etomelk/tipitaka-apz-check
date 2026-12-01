@@ -1,0 +1,77 @@
+[
+ {
+  "pi": 40,
+  "ei": 2,
+  "kind": "clause-added",
+  "edits": [
+   [
+    "පවිත්‍රවූ ප්‍රණීතවූ මිහිරිවූ නොයෙක් රසමසවුලෙන් යුක්තවූ දිව්‍ය වස්ත්‍ර පහළ විය",
+    "වස්ත්‍ර පහළ විය"
+   ]
+  ],
+  "pali": "සමනන්තරානුද්දිට්ඨෙ වත්ථානි උදපජ්ජිසුං",
+  "reason": "The clothes that appear (වත්ථානි උදපජ්ජිසුං) are described in the words of the food of verse 425 (“පවිත්‍රවූ ප්‍රණීතවූ මිහිරිවූ නොයෙක් රසමසවුලෙන් යුක්තවූ”: pure, fine, tasty, with many flavours and curries), which this verse does not have; taken out. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 40,
+  "ei": 3,
+  "kind": "clause-added",
+  "edits": [
+   [
+    "“රියනක් පමණ රෙදිකඬේ යම්බඳු විපාකයක් ඇද්ද බලනු මැනවි. නන්ද රජුගේ",
+    "“නන්ද රජුගේ"
+   ]
+  ],
+  "pali": "යාවතා නන්දරාජස්ස විජිතස්මිං පටිච්ඡදා,\nතතො බහුතරා භන්තෙ වත්ථානච්ඡාදනානි නො.",
+  "reason": "The entry opens with “රියනක් පමණ රෙදිකඬේ යම්බඳු විපාකයක් ඇද්ද බලනු මැනවි”, the first line of verse 110 (පාණිමත්තස්ස චොලස්ස විපාකං පස්ස යාදිසං, 11:6), which is not in this verse or this story; taken out. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 75,
+  "ei": 10,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "ඉදං දුක්ඛං නිගච්ඡසි.”",
+    "මේ දුකට පැමිණියෙහිද?”"
+   ]
+  ],
+  "pali": "ඉදං දුක්ඛං නිගච්ඡසි",
+  "reason": "The last words ඉදං දුක්ඛං නිගච්ඡසි stand in Pāli; translated (“මේ දුකට පැමිණියෙහිද?”, as 821 has “මෙබඳු දුකට පැමිණියෙමි” for ඉදං දුක්ඛං නිගච්ඡිසං). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 76,
+  "ei": 3,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "ඉදං දුක්ඛං නිගච්ඡසි.”",
+    "මේ දුකට පැමිණියෙහිද?”"
+   ]
+  ],
+  "pali": "ඉදං දුක්ඛං නිගච්ඡසි",
+  "reason": "The last words ඉදං දුක්ඛං නිගච්ඡසි stand in Pāli; translated as in 75:10. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 79,
+  "ei": 7,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "ඉදං දුක්ඛං නිගච්ඡසි.”",
+    "මේ දුකට පැමිණියෙහිද?”"
+   ]
+  ],
+  "pali": "ඉදං දුක්ඛං නිගච්ඡසි",
+  "reason": "The last words ඉදං දුක්ඛං නිගච්ඡසි stand in Pāli; translated as in 75:10. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]
