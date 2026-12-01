@@ -3334,3 +3334,56 @@ Therīgāthā, Apadāna and Buddhavaṃsa are waiting.
 
 Left in step 5: 738 entries in 5 files, all the Jātaka (`kn-jat-15` 108, `kn-jat-18` 30, `kn-jat-22` 223,
 `kn-jat-22-6` 330, `kn-jat-22-10` 47). Next run: `kn-jat-15` (108 entries) and `kn-jat-18` (30).
+
+## 2026-12-01 (step 5, sixteenth run) — the Jātaka continued: `kn-jat-15` (108 entries; 13 rows) and `kn-jat-18` (30; 2 rows) read, none unsure (step 5 open; 600 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the 108 listed entries of `kn-jat-15` (the Vīsati- to Cattālīsanipāta) and the 30 of `kn-jat-18` (the
+Paṇṇāsa- to Asītinipāta), 138 entries, each in full against its Pāli entry. Most of the rows are in two runs of
+model-written verses of `kn-jat-15` (de Zoysa 0.0): the Sirimanda (2411–2431), the Pañcapaṇḍita (2642–2663) and the
+Dakarakkhasa (2935–2968). The same verses stand again in the Mahā-Ummagga (`kn-jat-22-6`), mostly in de Zoysa's own
+words and right, so each correction is worded as the verse reads there.
+
+**Findings** (all `"step": 5`, all sure):
+- `kn-jat-15` 10:0 (2415), wrong-subject: ගොරිමන්දං stands as “සිරිමන්දයා”, and for the line on Sirī attending him
+  the text has “people leave the luckless wise man and resort to the fortunate fool”. (This entry's Pāli is typed
+  සිරිහීනං භජතෙ; at `kn-jat-22-6` 75:7 it is සිරී හි නං භජතෙ, and BJT's Sinhala reads Sirī in both.)
+- 35:4 (2651), wrong-subject: ආණත්තො මෙ වධාය (ordered by me to death) stands as “the wise ones (Senaka and the
+  others) ordered me to kill”.
+- 35:5 (2652), wrong-person: අභිදොසගතො ඉදානි එසි stands as “you came here last evening”; භූරිපඤ්ඤ (Mahosadha) is
+  addressed in the feminine, “නුවණැත්තිය”.
+- 36:1 (2657), wrong-person: දෙවින්දස්ස ගතං … හත්ථං (it has come into Devinda's hand) stands as “it went out of the
+  hand of the king of the gods (yours)”.
+- 42:11 (summary verse), wrong-word: සත්තිගුම්බො stands as two names, “සන්ති ද ගුබ්බ ද”. (Otherwise the summary
+  verses are left alone, as before.)
+- 66:9 (2935), wrong-word: නාවං ගණ්හෙය්ය stands as “නමක් ගන්නේ නම්” (took a name).
+- 66:11 (2937), wrong-meaning: වධා තං පරිමොචයි (she freed you from death) stands as a question, “how will you be
+  freed by killing her”; ඡම්භී තයි පදුට්ඨස්මිං as “she is afraid when you are angry”.
+- 67:5 (2943), wrong-subject: the king, given to pleasure, is asked by her for the sons' wealth that is not to be asked
+  for; the text gives the qualities to her and leaves අයාචං out.
+- 67:8 (2946) and 67:11 (2949), wrong-word: භාතරං (the brother) stands as “භාරත කුමරු”.
+- 68:0 (2950), wrong-person: ධනුසෙඛවා (the friend) stands as “දුනු ශිල්පයෙහි හික්මුණු භාරත”.
+- 68:5 (2955), wrong-word: රුදඤ්ඤූ stands as “who knows the spells called ruda”.
+- 69:0 (2961), wrong-meaning: පියං දීඝං ජීවිතං ආහු (they say a long life is dear) stands as a wish, “may the life
+  last long”.
+- `kn-jat-18` 41:7 (3719), clause-missing: ඛත්තියා විපලායිංසු is not translated; in its place stands “ඔවුනොවුන්
+  සිඳ ගණිත්”, the ending of 3720. De Zoysa's own text.
+- `kn-jat-18` 80:7 (the Kuṇāla's prose), pali-left-in: “නෙලමණ්ඩල මහා වරාහ නාග කුල කණේරු සංඝයා” and “අමජ්ජ
+  මඤ්ජරීධර වූ බ්‍රහත්වූ” translated after BJT's reading. The animal and bird names of the list are left as names.
+
+**Read and left alone** (not rows by the brief): `kn-jat-15` 10:4 (2419) “සමුද්‍රයම ඍද්ධියෙන් වැඩිවෙයි” for
+ඉද්ධිපරො හි ලොකෙ (BJT reads the world as devoted to the wealthy; the Pāli as typed is unclear, so no row); 10:5 (2420)
+without අසඞ්ඛං and 11:0 (2422) without සන්ථානගතා (one word each); 34:7 (2643) without පඤ්ච; 35:3 (2650) “අසමු” where
+BJT's Sinhala has “නො අසමු” (නෙතං read either way); 67:1 (2939) without the sense of අපිළන්ධනං; 67:3–4, 67:6 “උබ්බරී”
+kept as a name (BJT: the chief queen); 67:7 and 67:9 (2945, 2947), loose; 67:10 (2948), where the brother's thought
+is muddled but every word is there. `kn-jat-18` 0:2 (3326) with “වසඟ කරගෙන” added; 15:1 (3455), de Zoysa's long
+gloss, as BJT's bracket; 80:7 “ඵණි මුවන්” for එණිමිග (a spelling).
+
+**Batches.** The per-file batches `kn-jat-15_c6c7fa8` (13 rows) and `kn-jat-18_c6c7fa8` (2 rows) were built; nothing
+was refused. No batch of the four Nikāyas was touched. No collection is finished in this run; the collections of the
+Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā, Therīgāthā, Apadāna and Buddhavaṃsa are waiting for the owner.
+
+Left in step 5: 600 entries in 3 files, all the Jātaka (`kn-jat-22` 223, `kn-jat-22-6` 330, `kn-jat-22-10` 47).
+Next run: `kn-jat-22` (the first 150 or so).

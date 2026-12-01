@@ -1,0 +1,201 @@
+[
+ {
+  "pi": 10,
+  "ei": 0,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "සිරිමන්දයා බලව. ජනයා ශ්‍රී කාන්තාව නැත්තාවූ පණ්ඩිතයා අතහැර සිරිමත් වූ මෝඩයා ඇසුරු කරති.",
+    "ගෝරිමන්ද සිටුහු බලව. ශ්‍රී තොමෝ වනාහි ඔහු භජනය කෙරේ."
+   ]
+  ],
+  "pali": "භජතෙ ගොරිමන්දං",
+  "reason": "The man named is ගොරිමන්ද, not “සිරිමන්ද”, and the line says fortune (Sirī) attends him; the text has instead “people leave the wise man without fortune and resort to the fortunate fool”, which is not in the verse. Wording as the same verse reads at kn-jat-22-6 75:7 (5821, where the Pāli is සිරී හි නං; this entry's Pāli is typed සිරිහීනං, BJT's Sinhala reads Sirī here too).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 35,
+  "ei": 4,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "බොහෝ නුවණැති (සෙනක ආදීහු) මට මැරීමට අණ කළහ.",
+    "ඒ බොහෝ නුවණැත්තා මැරීමට මා විසින් අණ කරන ලදී."
+   ]
+  ],
+  "pali": "ආණත්තො මෙ වධාය",
+  "reason": "ආණත්තො මෙ: the king says he himself ordered the wise Mahosadha's death. The text says the wise ones (Senaka and the others) ordered the king to kill. Compare the same verse at kn-jat-22-6 82:0 (5868).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 35,
+  "ei": 5,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "ඔබ ඊයේ සවස මෙහි පැමිණියේය.",
+    "ඊයේ සවස ගියාවූ ඔබ දැන් එන්නෙහිය."
+   ],
+   [
+    "බොහෝ නුවණැත්තිය",
+    "බොහෝ නුවණැත්ත"
+   ]
+  ],
+  "pali": "අභිදොසගතො ඉදානි එසි",
+  "reason": "අභිදොසගතො ඉදානි එසි: having gone last evening, you come (only) now; the text says “you came here last evening” and leaves ඉදානි out. භූරිපඤ්ඤ is the king's address to Mahosadha (masculine); the text has the feminine “නුවණැත්තිය”. Wording as kn-jat-22-6 82:1 (5869).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 36,
+  "ei": 1,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "එය අද දේවේන්ද්‍රයාගේ (ඔබගේ) අතින් ගියේය",
+    "එය අද දේවින්දයාගේ අතට පත් විය"
+   ]
+  ],
+  "pali": "දෙවින්දස්ස ගතං තදජ්ජ හත්ථං",
+  "reason": "The jewel has today come into the hand of Devinda (the pandit, who then told his mother). The text says it went out of the hand of “the king of the gods (yours)”. Wording as the same verse at kn-jat-22-6.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 42,
+  "ei": 11,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "සන්ති ද ගුබ්බ ද",
+    "සත්තිගුම්බ ද"
+   ]
+  ],
+  "pali": "සත්තිගුම්බො",
+  "reason": "The summary verse names the one jātaka සත්තිගුම්බ (so named in this file at 19:4); the text makes two names of it, “සන්ති” and “ගුබ්බ”.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 66,
+  "ei": 9,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "රකුසෙක් නමක් ගන්නේ නම්",
+    "රකුසෙක් නැව අල්වා ගන්නේ නම්"
+   ]
+  ],
+  "pali": "නාවං ගණ්හෙය්ය රක්ඛසො",
+  "reason": "නාවං ගණ්හෙය්ය: if a demon seized the ship. The text has “නමක් ගන්නේ නම්” (took a name). Wording as kn-jat-22-6 99:7 (6076).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 66,
+  "ei": 11,
+  "kind": "wrong-meaning",
+  "edits": [
+   [
+    "තොප කිපුණ විට ඈ බිය වන්නීය. නුවණැත්තිය. වැඩ වැඩ දන්නිය. අනෙකක් උපමා කොට ඈ මරා දැමීමෙන් තොප කෙසේ මිදෙන්නෙහිද.",
+    "ඡම්භී නම් බ්‍රාහ්මණයා තොප කෙරෙහි දුෂ්ට වූ කල්හි නුවණැති වූ, වැඩ අවැඩ දන්නා වූ ඈ අනිකෙකු ආශ්‍රය කොට තොප වධයෙන් මිදවූවාය."
+   ]
+  ],
+  "pali": "අඤ්ඤං උපනිසං කත්වා වධා තං පරිමොචයි",
+  "reason": "වධා තං පරිමොචයි: she freed you from death by putting another in your place, when Chambhī was hostile to you. The text turns it into a question, “how will you be freed by killing her, making another a simile”, and has “she is afraid when you are angry”. Wording after kn-jat-22-6 99:9 (6078) and BJT's reading.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 67,
+  "ei": 5,
+  "kind": "wrong-subject",
+  "edits": [
+   [
+    "අනර්ථයට වසඟ වූ ඈ මා සතු ධනය සිය පුතුන් සඳහා ඉල්ලයි.",
+    "අනර්ථයට වසඟ වූ මාගෙන් ඈ සිය දරුවන්ගේ නොඉල්විය යුතු ධනය ඉල්ලයි."
+   ]
+  ],
+  "pali": "සා මං සකානං පුත්තානං අයාචං යාචතෙ ධනං",
+  "reason": "The accusatives ඛිඩ්ඩාරතිසමාපන්නං අනත්ථවසමාගතං go with මං: it is the king who is given to pleasure and under its sway, and she asks him for the sons' wealth, which is not to be asked for (අයාචං). The text gives those qualities to her, has her ask for the king's wealth for her sons, and leaves අයාචං out. Compare kn-jat-22-6 100:4 (6084).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 67,
+  "ei": 8,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "භාරත කුමරු",
+    "සහෝදරයා"
+   ]
+  ],
+  "pali": "භාතරං කෙන දොසෙන",
+  "reason": "භාතරං is the brother (the third of the six, “සොහොයුරා” at 66:10); the text has “භාරත කුමරු” (Prince Bhārata), a name the verse does not have. kn-jat-22-6 100:7 (6087) has “සහෝදරයා”.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 67,
+  "ei": 11,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "භාරත කුමරු",
+    "සහෝදරයා"
+   ]
+  ],
+  "pali": "භාතරං තෙන දොසෙන",
+  "reason": "භාතරං is the brother; the text has “භාරත කුමරු” (Prince Bhārata). kn-jat-22-6 100:10 (6090) has “සහෝදරයා”.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 68,
+  "ei": 0,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "දුනු ශිල්පයෙහි හික්මුණු භාරතත්",
+    "ධනුසෙඛ කුමාරයාත්"
+   ]
+  ],
+  "pali": "ධනුසෙඛවා",
+  "reason": "The verse is about the friend, Dhanusekha; the text names him “භාරත”, the name it wrongly gave the brother in the verses before. Wording as kn-jat-22-6 101:0 (6091).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 68,
+  "ei": 5,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "රුද නම් මන්ත්‍ර දන්නා වූ",
+    "සතුන්ගේ හඬ දන්නා වූ"
+   ]
+  ],
+  "pali": "රුදඤ්ඤූ",
+  "reason": "රුදඤ්ඤූ: one who knows the cries of animals. The text has “who knows the spells called ruda”. Wording as kn-jat-22-6 101:5 (6096) and BJT.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 69,
+  "ei": 0,
+  "kind": "wrong-meaning",
+  "edits": [
+   [
+    "සැප ඇත්තවුන්ට ප්‍රිය වූ ජීවිතය දිගු කල් පවතීවා.",
+    "සැප ඇත්තවුන්ට බොහෝ කලක් ජීවත්වීම ප්‍රිය වේ යයි කියති."
+   ]
+  ],
+  "pali": "ජීවිතං ආහු",
+  "reason": "පියං දීඝං ජීවිතං ආහු: they say that a long life is dear to those who are happy (the ground of the question in the next verse). The text makes it a wish, “may the life dear to the happy last long”, and leaves ආහු out. Wording as kn-jat-22-6 102:0 (6102).",
+  "unsure": false,
+  "step": 5
+ }
+]

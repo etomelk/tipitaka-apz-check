@@ -1,0 +1,36 @@
+[
+ {
+  "pi": 41,
+  "ei": 7,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "භයින් පෙළුනාහු ඔවුනොවුන් සිඳ ගණිත්",
+    "භයින් පෙළුනාවූ රජවරු පලා ගියාහුය"
+   ]
+  ],
+  "pali": "ඛත්තියා විපලායිංසු",
+  "reason": "ඛත්තියා විපලායිංසු (the kings fled) is not translated; in its place stands “ඔවුනොවුන් සිඳ ගණිත්”, the ending of the next verse (3720, අඤ්ඤමඤ්ඤස්ස ඡින්දන්ති), where it also stands.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 80,
+  "ei": 7,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "ආකිර්ණ වූ නෙලමණ්ඩල මහා වරාහ නාග කුල කණේරු සංඝයා විසින් අධිවසන ලද",
+    "ගැවසීගත් ඇත් පැටවුන් රංචුවෙන් යුත් මහා ඇතුන් ද ඇත් කුලවල ඇතුන් හා ඇතින්නියන් සමූහයා ද වාසය කරන්නා වූ"
+   ],
+   [
+    "අමජ්ජ මඤ්ජරීධර වූ බ්‍රහත්වූ පුෂ්පයන්ගෙන් හෙබි අග ඇති",
+    "මල් කැකුළු හා මල් පොකුරු දරන, මනාව පිපුණු මලින් හෙබි අග ඇති"
+   ]
+  ],
+  "pali": "ආකිණ්ණනෙලමණ්ඩලමහාවරාහනාගකුලකණෙරුසඞ්ඝාධිවුත්ථෙ",
+  "reason": "Two compounds are left in Pāli: “නෙලමණ්ඩල මහා වරාහ නාග කුල කණේරු සංඝයා” (herds of elephant calves, great elephants, the elephants and she-elephants of the elephant clans) and “අමජ්ජ මඤ්ජරීධර වූ බ්‍රහත්වූ” (bearing buds and flower clusters, in full flower). Translated following BJT's reading.",
+  "unsure": false,
+  "step": 5
+ }
+]
