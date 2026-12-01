@@ -2744,3 +2744,42 @@ file batch `kn-dhp_c6c7fa8.tsv` (the same row). Nothing refused. **The Dhammapad
 to read and post.** No batch of the four Nikāyas was touched.
 
 Left in step 5: 2,987 entries in 30 files. Next run: the Udāna (`kn-ud`, 305 entries, prose and verse).
+
+## 2026-12-01 (step 5, second run) — the Udāna, first 100 entries (16 rows, 1 unsure) (step 5 open; 2,887 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** `kn-ud`, the first 100 entries of its 305 in step 5 (1:2 to 33:0: the Bodhivagga, the Mucalindavagga, the
+Nandavagga and the opening of the Meghiyavagga; prose and verse), each in full against its Pāli entry.
+
+**Findings** (`verdicts/kn-ud.json`, all `"step": 5`):
+- 1:2, 1:8, 2:5, phrase-missing, sure: the place උරුවෙලායං is not in the three Bodhi suttas' openings (31:5 has it,
+  “උරුවෙලාවෙහි”; the same word added).
+- 3:5, pali-left-in, sure: the verse in Pāli, then its translation in brackets; the Pāli and the brackets taken out.
+- 14:5, 17:10, 18:5, pali-left-in, sure: the opening left as “එවම්මෙ සුතං:”; “මා විසින් මෙසේ අසන ලදී:” as elsewhere.
+- 10:0, clause-missing, sure: උපට්ඨානසාලායං and the list's eighth item මහානුභාවතරො not in the text.
+- 9:13, list-item-missing, sure: the same eighth item missing in the first telling. **Not on the reading list** (seen
+  while wording 10:0); a row all the same, since the two entries would otherwise disagree.
+- 12:11, clause-missing, sure: the wanderer's second answer without දුතියම්පි ඛො සො පරිබ්බාජකො … එතදවොච.
+- 23:5, 23:6, 24:0, negation, sure: පටිසම්මොදමානා (exchanging greetings with the resident monks) given as
+  “සතුටු නොවන්නාහු”; BJT's Sinhala “පිළිසඳර විසින් සතුටු වෙමින්”. Only the negation taken out.
+- 29:5, clause-missing, sure: the Pāli writes the monks' talk out, the text has “... (විස්තර වශයෙන් පෙර පරිදිමයි) ...”;
+  written out in the words of 29:3, the -පෙ- kept where the Pāli has it (the rule of an-7-2 page 33).
+- 29:3, list-item-missing, sure: smell (ඝානෙන ගන්ධෙ ඝායිතුං) missing from the first list of five senses. **Not on
+  the reading list** (seen while wording 29:5).
+- 30:7, clause-missing, sure: the twelve crafts given as the first and the last with “... (පෙර පරිදිමයි) ...” where the
+  Pāli writes all twelve out; written out in the words of 30:5.
+- 17:3, wrong-word, **unsure**: “ලොහෝ සැළියක” (a metal pot) for ලොහිතකුම්භියං (BJT's Sinhala “ලේසැළියෙක”); the text
+  follows the variant BJT's footnote gives from the Burmese edition. Doubt: whether rendering a variant is an error.
+
+**Read and left alone** (not rows by the brief): single epithets not rendered (බ්රාහ්මණො in 8:5, කුලපුත්තානං in
+10:1, විසුද්ධාය in 28:5, one of four near-synonyms for the pain in 14:5); ගන්තුං beside මනසි කාතුං in 24:5;
+“මෙයින් පිරිසිදු බව වේ” said twice in 5:5 and 5:6 (a restatement); “සිටියේය” for නිසීදි (15:0, 17:11);
+“කාළිගොධාය පුත්ත” kept as part of the name (18:5–19:1); bracketed glosses.
+
+**For the owner:** the two rows outside the reading list (9:13, 29:3) are in the main file because their twin entries
+on the list have the same omission; say if rows should stay strictly inside the list. No batch yet: the Udāna's
+collection is built when its last entry is read. No batch of the four Nikāyas was touched.
+
+Left in step 5: 2,887 entries in 30 files; the Udāna has 205 to read (from 33:1). Next run: `kn-ud` goes on.

@@ -1,0 +1,265 @@
+[
+ {
+  "pi": 1,
+  "ei": 2,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "පළමුවෙන්ම නෙරංජරා ගඟ",
+    "පළමුවෙන්ම උරුවෙලාවෙහි නෙරංජරා ගඟ"
+   ]
+  ],
+  "pali": "**උරුවෙලායං** විහරති",
+  "reason": "The place, උරුවෙලායං (at Uruvelā), is not in the text; added as the file has it in 31:5 (“උරුවෙලාවෙහි නෙරඤ්ජරා ගංතෙර”). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 1,
+  "ei": 8,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "පළමුවෙන්ම නෙරංජරා ගඟ",
+    "පළමුවෙන්ම උරුවෙලාවෙහි නෙරංජරා ගඟ"
+   ]
+  ],
+  "pali": "**උරුවෙලායං** විහරති",
+  "reason": "The place, උරුවෙලායං (at Uruvelā), is not in the text; added as the file has it in 31:5 (“උරුවෙලාවෙහි නෙරඤ්ජරා ගංතෙර”). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 2,
+  "ei": 5,
+  "kind": "phrase-missing",
+  "edits": [
+   [
+    "පළමුවෙන්ම නෙරංජරා ගඟ",
+    "පළමුවෙන්ම උරුවෙලාවෙහි නෙරංජරා ගඟ"
+   ]
+  ],
+  "pali": "**උරුවෙලායං** විහරති",
+  "reason": "The place, උරුවෙලායං (at Uruvelā), is not in the text; added as the file has it in 31:5 (“උරුවෙලාවෙහි නෙරඤ්ජරා ගංතෙර”). Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 3,
+  "ei": 5,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "බාහිත්වා පාපකෙ ධම්මෙ යෙ චරන්ති සදා සතා,\nඛීණසංයොජනා බුද්ධා තෙ වෙ ලොකස්මි බ්රාහ්මණා’ති.\n(",
+    ""
+   ],
+   [
+    "වෙති.)",
+    "වෙති."
+   ]
+  ],
+  "pali": "බාහිත්වා පාපකෙ ධම්මෙ යෙ චරන්ති සදා සතා",
+  "reason": "The entry gives the Pāli verse and then its translation in brackets. The Pāli and the brackets are taken out, the translation kept; nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 9,
+  "ei": 13,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "මහත්වූ සෘද්ධිය ඇත්තේද",
+    "මහත්වූ සෘද්ධිය ඇත්තේද, මහත්වූ ආනුභාව ඇත්තේද"
+   ]
+  ],
+  "pali": "මහිද්ධිකතරො වා මහානුභාවතරො වා",
+  "reason": "The Pāli lists eight things; the last, මහානුභාවතරො (of greater power), is not in the text. Added in the file's own wording (“මහත් ආනුභාව ඇත්තේ”). (Not on the step-5 reading list; seen while wording 10:0, which has the same omission.)",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 10,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "සවස් කාලයෙහි එක්වූ රැස්වූ",
+    "සවස් කාලයෙහි උපස්ථාන ශාලාවෙහි එක්වූ රැස්වූ"
+   ],
+   [
+    "මහත්වූ සෘද්ධිය ඇත්තේද",
+    "මහත්වූ සෘද්ධිය ඇත්තේද, මහත්වූ ආනුභාව ඇත්තේද"
+   ]
+  ],
+  "pali": "උපට්ඨානසාලායං සන්නිසින්නානං සන්නිපතිතානං",
+  "reason": "Two things of the Pāli are not in the text: උපට්ඨානසාලායං (in the attendance hall; “උපස්ථාන ශාලාවෙහි” as in 9:12) and the eighth item of the list, මහානුභාවතරො. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 12,
+  "ei": 11,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "“පින්වතිය, මම කොහින් තෙල් ගෙන එන්නෙම්ද?”",
+    "දෙවනුවද ඒ පිරිවැජියා ඒ පරිබ්‍රාජිකාවට මෙය කීවේය: “පින්වතිය, මම කොහින් තෙල් ගෙන එන්නෙම්ද?”"
+   ]
+  ],
+  "pali": "දුතියම්පි ඛො සො පරිබ්බාජකො තං පරිබ්බාජිකං එතදවොච",
+  "reason": "The wanderer's second answer stands without its sentence දුතියම්පි ඛො සො පරිබ්බාජකො තං පරිබ්බාජිකං එතදවොච; added in the entry's own words. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 14,
+  "ei": 5,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "එවම්මෙ සුතං:",
+    "මා විසින් මෙසේ අසන ලදී:"
+   ]
+  ],
+  "pali": "එවං මෙ සුතං",
+  "reason": "The opening එවං මෙ සුතං is left in Pāli (“එවම්මෙ සුතං”); translated as everywhere else in the file. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 17,
+  "ei": 10,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "එවම්මෙ සුතං:",
+    "මා විසින් මෙසේ අසන ලදී:"
+   ]
+  ],
+  "pali": "එවං මෙ සුතං",
+  "reason": "The opening එවං මෙ සුතං is left in Pāli (“එවම්මෙ සුතං”); translated as everywhere else in the file. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 18,
+  "ei": 5,
+  "kind": "pali-left-in",
+  "edits": [
+   [
+    "එවම්මෙ සුතං:",
+    "මා විසින් මෙසේ අසන ලදී:"
+   ]
+  ],
+  "pali": "එවං මෙ සුතං",
+  "reason": "The opening එවං මෙ සුතං is left in Pāli (“එවම්මෙ සුතං”); translated as everywhere else in the file. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 17,
+  "ei": 3,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ලොහෝ සැළියක",
+    "ලේ සැළියක"
+   ]
+  ],
+  "pali": "ලොහිතකුම්භියං",
+  "reason": "BJT's Pāli reads ලොහිතකුම්භියං (a pot of blood; BJT's Sinhala “ලේසැළියෙක”); the text has “ලොහෝ සැළියක” (a metal pot), which is the variant BJT's footnote gives from the Burmese edition (ලොභකුම්භියා). Unsure whether a rendering of the variant counts as an error.",
+  "unsure": true,
+  "step": 5
+ },
+ {
+  "pi": 23,
+  "ei": 5,
+  "kind": "negation",
+  "edits": [
+   [
+    "සතුටු නොවන්නාහු",
+    "සතුටු වන්නාහු"
+   ]
+  ],
+  "pali": "නෙවාසිකෙහි භික්ඛූහි සද්ධිං පටිසම්මොදමානා",
+  "reason": "පටිසම්මොදමානා: the visiting monks were exchanging greetings with the resident monks; the text negates it (“සතුටු නොවන්නාහු”, not being glad with them). BJT's Sinhala: “පිළිසඳර විසින් සතුටු වෙමින්”. Only the negation is taken out, with the entry's own verb (25:4 has “සතුටුවනසේක්වා” for පටිසම්මොදතු).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 23,
+  "ei": 6,
+  "kind": "negation",
+  "edits": [
+   [
+    "සතුටු නොවන්නාහු",
+    "සතුටු වන්නාහු"
+   ]
+  ],
+  "pali": "නෙවාසිකෙහි භික්ඛූහි සද්ධිං පටිසම්මොදමානා",
+  "reason": "පටිසම්මොදමානා: the visiting monks were exchanging greetings with the resident monks; the text negates it (“සතුටු නොවන්නාහු”, not being glad with them). BJT's Sinhala: “පිළිසඳර විසින් සතුටු වෙමින්”. Only the negation is taken out, with the entry's own verb (25:4 has “සතුටුවනසේක්වා” for පටිසම්මොදතු).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 24,
+  "ei": 0,
+  "kind": "negation",
+  "edits": [
+   [
+    "සතුටු නොවන්නාහු",
+    "සතුටු වන්නාහු"
+   ]
+  ],
+  "pali": "නෙවාසිකෙහි භික්ඛූහි සද්ධිං පටිසම්මොදමානා",
+  "reason": "පටිසම්මොදමානා: the visiting monks were exchanging greetings with the resident monks; the text negates it (“සතුටු නොවන්නාහු”, not being glad with them). BJT's Sinhala: “පිළිසඳර විසින් සතුටු වෙමින්”. Only the negation is taken out, with the entry's own verb (25:4 has “සතුටුවනසේක්වා” for පටිසම්මොදතු).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 29,
+  "ei": 3,
+  "kind": "list-item-missing",
+  "edits": [
+   [
+    "කණින් අසන්නට ලැබෙයි. ",
+    "කණින් අසන්නට ලැබෙයි. කලින් කළ මනවඩන සුවඳ නාසයෙන් ආඝ්‍රානය කරන්නට ලැබෙයි. "
+   ]
+  ],
+  "pali": "ලභති කාලෙන කාලං මනාපිකෙ ඝානෙන ගන්ධෙ ඝායිතුං",
+  "reason": "The first list has five senses in the Pāli; smell (ඝානෙන ගන්ධෙ ඝායිතුං) is not in the text, though the second list of the same entry has it. Added in that sentence's words. (Not on the step-5 reading list; seen while wording 29:5.)",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 29,
+  "ei": 5,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ලැබෙයි...’ (විස්තර වශයෙන් පෙර පරිදිමයි) ... ‘අපිද සත්කාර",
+    "ලැබෙයි. කලින් කළ මනවඩන ශබ්දයන් කණින් අසන්නට ලැබෙයි. කලින් කළ මනවඩන සුවඳ නාසයෙන් ආඝ්‍රානය කරන්නට ලැබෙයි. කලින් කළ මනවඩන රසයන් දිවින් රස බලන්නට ලැබෙයි. කලින් කළ මනවඩන ස්පර්ශයන් කයින් ස්පර්ශ කරන්නට ලැබෙයි. ඇවැත්නි, පිණ්ඩපාතික භික්‍ෂුව සත්කාර කරණ ලද්දේ ගරුකාර කරණ ලද්දේ බහුමාන කරණ ලද්දේ පුදන ලද්දේ සලකන ලද්දේ පිඬු පිණිස හැසිරෙයි. එබැවින් අපිද පිණ්ඩපාතිකයෝ වෙමු. අපිද කලින් කල මනවඩන රූපයන් ඇසින් දකින්නට හැකිවෙමු. -පෙ- අපිද කලින් කළ මනවඩන ස්පර්ශයන් කයින් ස්පර්ශ කරන්නට හැකිවෙමු. අපිද සත්කාර"
+   ]
+  ],
+  "pali": "ලභති කාලෙන කාලං මනාපිකෙ සොතෙන සද්දෙ සොතුං. ලභති කාලෙන කාලං මනාපිකෙ ඝානෙන ගන්ධෙ ඝායිතුං",
+  "reason": "The Pāli entry writes the monks' talk out (the five senses, the honour, “let us too be alms-food eaters”, and only then one -පෙ-); the text gives the first clause and “... (විස්තර වශයෙන් පෙර පරිදිමයි) ...”. Written out in the words of 29:3, with the -පෙ- where the Pāli has it. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 30,
+  "ei": 7,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ඇතැමෙක් මෙසේ කීහ: ‘ඇත් ශිල්පය උතුම්ය’ ... (පෙර පරිදිමයි) ... ‘ක්ෂත්‍රිය විද්‍යා ශිල්පය උතුම්ය’.",
+    "ඇතැමෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ඇත් ශිල්පය උතුම්ය.’ කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් අශ්ව ශිල්පය උතුම්ය.’ අයෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් රථ ශිල්පය උතුම්ය.’ ඇතැම් කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ධනු ශිල්පය උතුම්ය.’ කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් කඩු ශිල්පය උතුම්ය.’ තවත් කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ඇඟිලි මුද්‍රා ශිල්පය උතුම්ය.’ කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ගණිත ශාස්ත්‍රය උතුම්ය.’ තවත් අයෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් සඞ්ඛාන ශිල්පය උතුම්ය.’ කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ලිවීමේ ශාස්ත්‍රය උතුම්ය.’ තවත් අයෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් කාව්‍ය ශිල්පය උතුම්ය.’ කෙනෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ලෝකායත ශිල්පය උතුම්ය.’ ඇතැමෙක් මෙසේ කීහ: ‘ශිල්පයන්ගෙන් ක්ෂත්‍රිය විද්‍යා ශිල්පය උතුම්ය.’"
+   ]
+  ],
+  "pali": "එකච්චෙ එවමාහංසු: ‘අස්සසිප්පං සිප්පානං අග්ග”න්ති. එකච්චෙ එවමාහංසු: “රථසිප්පං සිප්පානං අග්ග”න්ති",
+  "reason": "The Pāli entry writes out all twelve crafts; the text gives the first and the last with “... (පෙර පරිදිමයි) ...” between. Written out in the words of 30:5. Nothing else changed.",
+  "unsure": false,
+  "step": 5
+ }
+]
