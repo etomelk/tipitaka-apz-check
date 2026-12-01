@@ -1,0 +1,152 @@
+[
+ {
+  "pi": 21,
+  "ei": 3,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "ඇති ඒ (ස්ත්‍රීහු",
+    "ඇති ඒ සත් සියයක් (ස්ත්‍රීහු"
+   ]
+  ],
+  "pali": "තා ච සත්තසතා භරියා",
+  "reason": "සත්තසතා (seven hundred) is not translated here; the neighbouring verses 4562 and 4564–4567 all have “ඒ සත් සියයක් ස්ත්‍රීහු”.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 57,
+  "ei": 2,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "එසේ දෙව්ලොවට යන මට කියවයි",
+    "එසේ දෙව්ලොවට යන මග මට කියවයි"
+   ]
+  ],
+  "pali": "සග්ගානමග්ගමාචික්ඛ",
+  "reason": "සග්ගානං මග්ගං ආචික්ඛ: tell (me) the way to the heavens. The word for the way is missing, so the text reads “tell me, who am going to heaven”.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 57,
+  "ei": 9,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "ඒ රාවතීද",
+    "ඒරාවතීද"
+   ]
+  ],
+  "pali": "එරාවතිං",
+  "reason": "The queen's name is එරාවතී (BJT's Sinhala: එරාවතී); the text divides it into “ඒ රාවතී” (that Rāvatī).",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 59,
+  "ei": 3,
+  "kind": "wrong-person",
+  "edits": [
+   [
+    "” මව කීය.",
+    "” පිය රජතෙම කීයේය."
+   ]
+  ],
+  "pali": "දානානි දෙහි කොණ්ඩඤ්ඤ",
+  "reason": "This verse is spoken by the king's father, Vasavatti (4935 තං තං පිතාපි අවච; the king answers him “පියාණෙනි” in 4939); the closing words say the mother spoke, carried over from the same verse at 4933.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 59,
+  "ei": 7,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "දම්වැල්වලින් බැන්දාවූද",
+    "දෙවයන් වහන්ස, අප නොනැසුව මැනව. ඛණ්ඩහාල නම් පුරෝහිතයාට අප දාසයන් කොට දුන මැනව. දම්වැල්වලින් බැන්දාවූද"
+   ]
+  ],
+  "pali": "මා නො දෙව අවධි දාසෙ නො දෙහි ඛණ්ඩහාලස්ස.",
+  "reason": "The verse's first line is not translated; only the second line is given. Wording as the same line in 4941. (A short entry outside the reading list, read with its neighbour.)",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 59,
+  "ei": 8,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "දම්වැලින් බැන්දාවූද,",
+    "දෙවයන් වහන්ස, අප නොනැසුව මැනව. ඛණ්ඩහාල නම් පුරෝහිතයාට අප දාසයන් කොට දුන මැනව. දම්වැලින් බැන්දාවූද,"
+   ]
+  ],
+  "pali": "මා නො දෙව අවධි දාසෙ නො දෙහි ඛණ්ඩහාලස්ස.",
+  "reason": "The verse's first line is not translated; only the second line is given. Wording as the same line in 4941.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 61,
+  "ei": 0,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "දම්වැල්වලින් බැන්දාවූද",
+    "දෙවයන් වහන්ස, අප නොනැසුව මැනව. ඛණ්ඩහාල නම් පුරෝහිතයාට අප දාසයන් කොට දුන මැනව. දම්වැල්වලින් බැන්දාවූද"
+   ]
+  ],
+  "pali": "මා නො දෙව අවධි දාසෙ නො දෙහි ඛණ්ඩහාලස්ස,",
+  "reason": "The verse's first line is not translated; only the second line is given. Wording as the same line in 4956. (A short entry outside the reading list, read with its neighbour.)",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 61,
+  "ei": 1,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "දම්වැලින් බැන්දාවූද,",
+    "දෙවයන් වහන්ස, අප නොනැසුව මැනව. ඛණ්ඩහාල නම් පුරෝහිතයාට අප දාසයන් කොට දුන මැනව. දම්වැලින් බැන්දාවූද,"
+   ]
+  ],
+  "pali": "දෙව අවධි දාසෙ නො දෙහි ඛණ්ඩහාලස්ස,",
+  "reason": "The verse's first line is not translated; only the second line is given. Wording as the same line in 4956.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 67,
+  "ei": 7,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "මහදම්වැලින් බැන්දාවූද අපි ඇතුන්ද අසුන්ද රක්ෂා කරමු.",
+    "දෙවයන් වහන්ස, අප නොනැසුව මැනව. ඛණ්ඩහාල නම් පුරෝහිතයාට අප දාසයන් කොට දුන මැනව."
+   ]
+  ],
+  "pali": "මා නො දෙව අවධි දාසෙ නො දෙහි ඛණ්ඩහාලස්ස,",
+  "reason": "The verse's first line is not translated; in its place stands the second line of the verse before (5028, හත්ථි අස්සෙ ච පාලෙම), which is not in this verse. Wording as the same line in 5028.",
+  "unsure": false,
+  "step": 5
+ },
+ {
+  "pi": 67,
+  "ei": 8,
+  "kind": "clause-missing",
+  "edits": [
+   [
+    "මහදම්වැලින් බැන්දාවූද අපි ඇතුන්ද අසුන්ද රක්ෂා කරමු.",
+    "දෙවයන් වහන්ස, අප නොනැසුව මැනව. ඛණ්ඩහාල නම් පුරෝහිතයාට අප දාසයන් කොට දුන මැනව."
+   ]
+  ],
+  "pali": "මා නො දෙව අවධි දාසෙ නො දෙහි ඛණ්ඩහාලස්ස,",
+  "reason": "The verse's first line is not translated; in its place stands the second line of 5028 (හත්ථි අස්සෙ ච පාලෙම), which is not in this verse. Wording as the same line in 5028.",
+  "unsure": false,
+  "step": 5
+ }
+]

@@ -3387,3 +3387,44 @@ Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā, Therīgāthā, Apadāna a
 
 Left in step 5: 600 entries in 3 files, all the Jātaka (`kn-jat-22` 223, `kn-jat-22-6` 330, `kn-jat-22-10` 47).
 Next run: `kn-jat-22` (the first 150 or so).
+
+## 2026-12-01 (step 5, seventeenth run) — the Jātaka continued: `kn-jat-22` read whole (223 entries; 10 rows), none unsure (step 5 open; 377 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** all 223 listed entries of `kn-jat-22` (the Mahānipāta's Mūgapakkha, Mahājanaka, Sāma, Nimi and Candakumāra
+jātakas, verses 4327–5083), each in full against its Pāli entry; BJT's Sinhala consulted where a word was in doubt.
+More than half are the Candakumāra's verses (4914–5083), model-written throughout (de Zoysa 0.0) and mostly sound.
+
+**Findings** (all `"step": 5`, all sure):
+- 21:3 (4563), clause-missing: සත්තසතා (seven hundred) is not translated; the neighbouring verses 4562 and
+  4564–4567 all have it.
+- 57:2 (4915), clause-missing: සග්ගානං මග්ගං ආචික්ඛ; the word for the way is missing, so the text reads “tell me,
+  who am going to heaven”.
+- 57:9 (4922), wrong-word: the queen එරාවතී stands as “ඒ රාවතී” (that Rāvatī).
+- 59:3 (4938), wrong-person: the father's verse (4935 තං තං පිතාපි අවච; the king answers “පියාණෙනි” in 4939) closes
+  “මව කීය”, carried over from the same verse at 4933.
+- 59:7, 59:8 (4942, 4943) and 61:0, 61:1 (4957, 4958), clause-missing: the first line මා නො දෙව අවධි දාසෙ නො දෙහි
+  ඛණ්ඩහාලස්ස is not translated; only the second line is given. Worded as the same line in 4941 and 4956. 59:7 and
+  61:0 are short entries outside the reading list (not flagged `ai`), read with their neighbours and given rows as
+  the same sure omission.
+- 67:7, 67:8 (5029, 5030), clause-missing: the same first line is missing, and in its place stands the second line of
+  5028 (හත්ථි අස්සෙ ච පාලෙම), which is not in these verses.
+
+**Read and left alone** (not rows by the brief): the Mahājanaka's paired verses (15:6, 15:8; 4492, 4494), where
+de Zoysa gives the refrain හැර … පැවිදි වන්නෙම්ද in the first verse of the pair as well as the second (a
+repetition), and 15:8 has සබ්බාලඞ්කාරභූසිතෙ under 4495; 27:9 (4626) after the commentary's reading of පටිවාමගතං;
+name spellings “වාමහොත්ත” (57:7), “සිඟලා” (57:10), “තිසහ” for නිසභ (58:3), “වාසල” (62:8); 57:7 gives සූර and
+වාමගොත්ත as one prince (BJT's Sinhala as two); 59:5 “කශීරට” for රට්ඨං; 60:0 and 62:10 without a word for කස්මා
+(BJT's Sinhala likewise); 62:9 “පියා සනසව” for සමෙහි පිතරං; 68:6 and 69:0, slips in the added closing words
+(“චන්දකුමරු වැළපුනාය”, “මට කීවාය”); 69:10 without බිලසතං (BJT's Sinhala likewise); 71:5 “සක්දෙව් රජ” for අමනුස්සො
+(the commentary's identification). Seen outside the list and left: 21:1 (4561) “කාමසඤ්ඤො ජනයන්”, a spelling slip in
+de Zoysa's own text.
+
+**Batches.** The per-file batch `kn-jat-22_c6c7fa8` (10 rows) was built; nothing was refused. No batch of the four
+Nikāyas was touched. No collection is finished in this run; the collections of the Suttanipāta, Vimānavatthu,
+Petavatthu, Theragāthā, Therīgāthā, Apadāna and Buddhavaṃsa are waiting for the owner.
+
+Left in step 5: 377 entries in 2 files, both the Jātaka (`kn-jat-22-6` 330, `kn-jat-22-10` 47). Next run:
+`kn-jat-22-6` (the first 150 or so).
