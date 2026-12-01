@@ -1,0 +1,17 @@
+[
+ {
+  "pi": 74,
+  "ei": 7,
+  "kind": "wrong-word",
+  "edits": [
+   [
+    "බළලාගේද",
+    "බල්ලාගේද"
+   ]
+  ],
+  "pali": "භොභුක්කස්ස",
+  "reason": "භොභුක්ක is the dog (BJT's Sinhala: බල්ලාගේත් එළුවාගේත්; the verses before speak of the goat and the dog); the text says “බළලාගේද” (the cat's).",
+  "unsure": false,
+  "step": 5
+ }
+]

@@ -3428,3 +3428,32 @@ Petavatthu, Theragāthā, Therīgāthā, Apadāna and Buddhavaṃsa are waiting 
 
 Left in step 5: 377 entries in 2 files, both the Jātaka (`kn-jat-22-6` 330, `kn-jat-22-10` 47). Next run:
 `kn-jat-22-6` (the first 150 or so).
+
+## 2026-12-01 (step 5, eighteenth run) — the Jātaka continued: `kn-jat-22-6` begun (178 of 330 entries read; 1 row), none unsure (step 5 open; 199 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the first 178 listed entries of `kn-jat-22-6` (pages 4–90:0: scattered verses of the Bhūridatta,
+Mahānāradakassapa and Vidhura jātakas, then the Mahā-Ummagga's verses 5799–5958, model-written throughout,
+de Zoysa 0.0), each in full against its Pāli entry; BJT's Sinhala consulted where a word was in doubt. The Ummagga's
+verses are sound almost everywhere.
+
+**Findings** (`"step": 5`, sure):
+- 74:7 (5814), wrong-word: භොභුක්කස්ස (the dog) stands as “බළලාගේද” (the cat's); the verses before speak of the goat
+  and the dog, and BJT's Sinhala has බල්ලාගේත් එළුවාගේත්.
+
+**Read and left alone** (not rows by the brief): 77:3 (5832), where BJT's typed Pāli closes Senaka's verse with
+Mahosadha's refrain (පඤ්ඤොව සෙය්යො) and both Sinhala texts give Senaka's; 79:3 (5845) without a word for යාවකං
+(barley); 82:2 (5870) “රාත්‍රියෙහි කවරෙකුට කියන ලදද”, loose; 83:10 (5885) “සීයක්” for එකසතං (BJT's Sinhala
+“එක්සියයක්”); 84:4 (5890) with “මෙනුවරින්ද එහි යත්වා” added; 84:10 (5896) “අල්ලාගනු කැමතිවේ” for කාරණත්ථං
+(BJT: මරනු රිසි); the parrot's title spelt “සුච පණ්ඩිත” throughout (85:5 on), beside “ගිරා”; 86:2 (5911) “පළමු
+භාර්‍ය්‍යාව” for දුතියා; 86:11 (5920), where තෙ අමිත්තානං (“for your enemies”) is turned into the two kings' enmity
+(loose, the sense of the wish kept); 87:8 (5929) without the bracketed (වෙදෙහං මිථිලග්ගහං).
+
+**Batches.** None built: `kn-jat-22-6` is not finished (its one finding builds without refusal, checked and the trial
+files removed). No batch of the four Nikāyas was touched. No collection is finished in this run; the collections of the
+Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā, Therīgāthā, Apadāna and Buddhavaṃsa are waiting for the owner.
+
+Left in step 5: 199 entries in 2 files, both the Jātaka (`kn-jat-22-6` 152, `kn-jat-22-10` 47). Next run: the rest of
+`kn-jat-22-6`; the run after that should finish the Jātaka and build its collection.
