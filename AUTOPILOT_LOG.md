@@ -3457,3 +3457,33 @@ Suttanipāta, Vimānavatthu, Petavatthu, Theragāthā, Therīgāthā, Apadāna a
 
 Left in step 5: 199 entries in 2 files, both the Jātaka (`kn-jat-22-6` 152, `kn-jat-22-10` 47). Next run: the rest of
 `kn-jat-22-6`; the run after that should finish the Jātaka and build its collection.
+
+## 2026-12-01 (step 5, nineteenth run) — the Jātaka continued: `kn-jat-22-6` finished (the last 152 of its 330 entries read; 3 more rows, 4 in the file), none unsure (step 5 open; 47 entries to read)
+
+Upstream commit **c6c7fa8** (the pin; `tools/setup.sh` printed it). `analyse.py` and `findings.py` rerun for the twelve
+Khuddaka books; the reading list is unchanged at 3,144 entries. `prompt-v2.md` read.
+
+**Read:** the last 152 listed entries of `kn-jat-22-6` (pages 90:1–102:10: the Mahā-Ummagga's verses 5959–6111, from
+the counsellors in the tunnel house to the Dakarakkhasa questions and the identification; model-written throughout,
+de Zoysa 0.0), each in full against its Pāli entry; BJT's Sinhala consulted where a word was in doubt.
+
+**Findings** (`"step": 5`, sure):
+- 90:11 (5969), wrong-word: න නො සක්කොති මොචෙතුං (“cannot free us”) stands as “නිදන්ට නොහැකිවේ” (cannot sleep);
+  corrected to “මුදාගන්ට”, the file's own form.
+- 93:10 (6008), wrong-number: තිංස මෙ පුරිසනාවුත්යො is thirty-nine thousand (BJT's Sinhala: තිස්නව දහසක්); the text
+  has “තිස් දහසක්”, with nothing for නාවුත්යො.
+- 100:9 (6089), wrong-word: තිඛිණමන්ති (“of keen wisdom”; “සියුම් ප්‍රඥා ඇති” two verses earlier, 6087) stands as
+  “සියුම්වූ පිණ ඇත්තෙක්” (merit).
+
+**Read and left alone** (not rows by the brief): 92:0 (5985) and 93:6 (6004) without a word for උට්ඨෙථ and සෙතා;
+93:1 (5999) the name spelt “උපනාරී” for උපකාරිං; 94:6 (6017) “වෘෂ නම් දුන්න”; 94:7 (6018) “කථා කරන්නේය” in the
+third person; 98:10 (6069) “අප මහෞෂධතෙම මිදුනේය” (a slip for මිදුයේය, the object kept; 6070 has මිදුයේද); 101:4
+(6095) “වළක්වන ලද්දේද” for ලද්ධවාරො (loose; BJT: වාරය ලදුයෙමි), the sense of the charge (shameless, without
+regard) kept; the commentary's additions in brackets or in the closing words throughout.
+
+**Batches.** The per-file batch `kn-jat-22-6_c6c7fa8` (4 rows, none unsure) was built; nothing was refused. No batch of
+the four Nikāyas was touched. No collection is finished in this run; the collections of the Suttanipāta, Vimānavatthu,
+Petavatthu, Theragāthā, Therīgāthā, Apadāna and Buddhavaṃsa are waiting for the owner.
+
+Left in step 5: 47 entries in 1 file (`kn-jat-22-10`). Next run: read it, then build the Jātaka's collection
+(`kn-jat-step5`, all eight files), write its issue text, notify the owner and head the entry "finished".
